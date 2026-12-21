@@ -1,0 +1,4002 @@
+[
+  {
+    "id": 1,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 130 m circular track in the same direction at 10 m/s and 5 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "21 seconds",
+      "B": "36 seconds",
+      "C": "13 seconds",
+      "D": "26 seconds"
+    },
+    "answer": "D",
+    "explanation": "Relative speed (same direction) = 10 − 5 = 5 m/s. Time = 130 / 5 = 26 seconds.",
+    "question_hi": "दो साइकिल चालक 130 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में 10 मीटर/सेकंड और 5 मीटर/सेकंड की चाल से एक साथ चलना शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष चाल (समान दिशा) = 10 − 5 = 5 मीटर/सेकंड। समय = 130 / 5 = 26 सेकंड।"
+  },
+  {
+    "id": 2,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 1000 m race, A beats B by 50 m. If B runs at 5 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "200.0 seconds",
+      "B": "195.0 seconds",
+      "C": "190.0 seconds",
+      "D": "186.0 seconds"
+    },
+    "answer": "C",
+    "explanation": "When A finishes 1000 m, B covers 950 m. Time taken by B to cover 950 m = 950 / 5 = 190.0 seconds, which is A's finish time.",
+    "question_hi": "1000 मीटर की एक दौड़ में, A, B को 50 मीटर से हराता है। यदि B, 5 मीटर/सेकंड की चाल से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 1000 मीटर पूरी करता है, तो B, 950 मीटर तय करता है। B द्वारा 950 मीटर तय करने में लिया गया समय = 950 / 5 = 190.0 सेकंड, जो कि A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 3,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 242 m circular track in opposite directions at 5 m/s and 6 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "17 seconds",
+      "B": "22 seconds",
+      "C": "27 seconds",
+      "D": "44 seconds"
+    },
+    "answer": "B",
+    "explanation": "Relative speed (opposite directions) = 5 + 6 = 11 m/s. Time = 242 / 11 = 22 seconds.",
+    "question_hi": "दो धावक 242 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 5 मीटर/सेकंड और 6 मीटर/सेकंड की चाल से एक साथ दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष चाल (विपरीत दिशाएँ) = 5 + 6 = 11 मीटर/सेकंड। समय = 242 / 11 = 22 सेकंड।"
+  },
+  {
+    "id": 4,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 295 m circular track in the same direction at 13 m/s and 8 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "29 seconds",
+      "B": "54 seconds",
+      "C": "69 seconds",
+      "D": "59 seconds"
+    },
+    "answer": "D",
+    "explanation": "Relative speed (same direction) = 13 − 8 = 5 m/s. Time = 295 / 5 = 59 seconds.",
+    "question_hi": "दो साइकिल चालक 295 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में 13 मीटर/सेकंड और 8 मीटर/सेकंड की चाल से एक साथ चलना शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष चाल (समान दिशा) = 13 − 8 = 5 मीटर/सेकंड। समय = 295 / 5 = 59 सेकंड।"
+  },
+  {
+    "id": 5,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 400 m race, A beats B by 50 m. If B runs at 8 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "50.0 seconds",
+      "B": "48.75 seconds",
+      "C": "39.75 seconds",
+      "D": "43.75 seconds"
+    },
+    "answer": "D",
+    "explanation": "When A finishes 400 m, B covers 350 m. Time taken by B to cover 350 m = 350 / 8 = 43.75 seconds, which is A's finish time.",
+    "question_hi": "400 मीटर की एक दौड़ में, A, B को 50 मीटर से हराता है। यदि B, 8 मीटर/सेकंड की चाल से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 400 मीटर पूरी करता है, तो B, 350 मीटर तय करता है। B द्वारा 350 मीटर तय करने में लिया गया समय = 350 / 8 = 43.75 सेकंड, जो कि A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 6,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 225 m circular track in opposite directions at 5 m/s and 4 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "20 seconds",
+      "B": "50 seconds",
+      "C": "25 seconds",
+      "D": "30 seconds"
+    },
+    "answer": "C",
+    "explanation": "Relative speed (opposite directions) = 5 + 4 = 9 m/s. Time = 225 / 9 = 25 seconds.",
+    "question_hi": "दो धावक 225 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 5 मीटर/सेकंड और 4 मीटर/सेकंड की चाल से एक साथ दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष चाल (विपरीत दिशाएँ) = 5 + 4 = 9 मीटर/सेकंड। समय = 225 / 9 = 25 सेकंड।"
+  },
+  {
+    "id": 7,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 104 m circular track in the same direction at 7 m/s and 5 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "52 seconds",
+      "B": "47 seconds",
+      "C": "26 seconds",
+      "D": "62 seconds"
+    },
+    "answer": "A",
+    "explanation": "Relative speed (same direction) = 7 − 5 = 2 m/s. Time = 104 / 2 = 52 seconds.",
+    "question_hi": "दो साइकिल चालक 104 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में 7 मीटर/सेकंड और 5 मीटर/सेकंड की चाल से एक साथ चलना शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष चाल (समान दिशा) = 7 − 5 = 2 मीटर/सेकंड। समय = 104 / 2 = 52 सेकंड।"
+  },
+  {
+    "id": 8,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 500 m race, A beats B by 40 m. If B runs at 5 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "97.0 seconds",
+      "B": "88.0 seconds",
+      "C": "100.0 seconds",
+      "D": "92.0 seconds"
+    },
+    "answer": "D",
+    "explanation": "When A finishes 500 m, B covers 460 m. Time taken by B to cover 460 m = 460 / 5 = 92.0 seconds, which is A's finish time.",
+    "question_hi": "500 मीटर की एक दौड़ में, A, B को 40 मीटर से हराता है। यदि B, 5 मीटर/सेकंड की चाल से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 500 मीटर पूरी करता है, तो B, 460 मीटर तय करता है। B द्वारा 460 मीटर तय करने में लिया गया समय = 460 / 5 = 92.0 सेकंड, जो कि A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 9,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 374 m circular track in opposite directions at 12 m/s and 5 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "44 seconds",
+      "B": "17 seconds",
+      "C": "27 seconds",
+      "D": "22 seconds"
+    },
+    "answer": "D",
+    "explanation": "Relative speed (opposite directions) = 12 + 5 = 17 m/s. Time = 374 / 17 = 22 seconds.",
+    "question_hi": "दो धावक 374 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 12 मीटर/सेकंड और 5 मीटर/सेकंड की चाल से एक साथ दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष चाल (विपरीत दिशाएँ) = 12 + 5 = 17 मीटर/सेकंड। समय = 374 / 17 = 22 सेकंड।"
+  },
+  {
+    "id": 10,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 312 m circular track in the same direction at 9 m/s and 3 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "62 seconds",
+      "B": "47 seconds",
+      "C": "26 seconds",
+      "D": "52 seconds"
+    },
+    "answer": "D",
+    "explanation": "Relative speed (same direction) = 9 − 3 = 6 m/s. Time = 312 / 6 = 52 seconds.",
+    "question_hi": "दो साइकिल चालक 312 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में 9 मीटर/सेकंड और 3 मीटर/सेकंड की चाल से एक साथ चलना शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष चाल (समान दिशा) = 9 − 3 = 6 मीटर/सेकंड। समय = 312 / 6 = 52 सेकंड।"
+  },
+  {
+    "id": 11,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 200 m race, A beats B by 25 m. If B runs at 4 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "48.75 seconds",
+      "B": "43.75 seconds",
+      "C": "50.0 seconds",
+      "D": "39.75 seconds"
+    },
+    "answer": "B",
+    "explanation": "When A finishes 200 m, B covers 175 m. Time taken by B to cover 175 m = 175 / 4 = 43.75 seconds, which is A's finish time.",
+    "question_hi": "200 मीटर की एक दौड़ में, A, B को 25 मीटर से हराता है। यदि B, 4 मीटर/सेकंड की चाल से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 200 मीटर पूरी करता है, तो B, 175 मीटर तय करता है। B द्वारा 175 मीटर तय करने में लिया गया समय = 175 / 4 = 43.75 सेकंड, जो कि A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 12,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 252 m circular track in opposite directions at 4 m/s and 5 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "56 seconds",
+      "B": "28 seconds",
+      "C": "23 seconds",
+      "D": "33 seconds"
+    },
+    "answer": "B",
+    "explanation": "Relative speed (opposite directions) = 4 + 5 = 9 m/s. Time = 252 / 9 = 28 seconds.",
+    "question_hi": "दो धावक 252 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 4 मीटर/सेकंड और 5 मीटर/सेकंड की चाल से एक साथ दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष चाल (विपरीत दिशाएँ) = 4 + 5 = 9 मीटर/सेकंड। समय = 252 / 9 = 28 सेकंड।"
+  },
+  {
+    "id": 13,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 186 m circular track in the same direction at 9 m/s and 3 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "41 seconds",
+      "B": "26 seconds",
+      "C": "15 seconds",
+      "D": "31 seconds"
+    },
+    "answer": "D",
+    "explanation": "Relative speed (same direction) = 9 − 3 = 6 m/s. Time = 186 / 6 = 31 seconds.",
+    "question_hi": "दो साइकिल चालक 186 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में 9 मीटर/सेकंड और 3 मीटर/सेकंड की चाल से एक साथ चलना शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष चाल (समान दिशा) = 9 − 3 = 6 मीटर/सेकंड। समय = 186 / 6 = 31 सेकंड।"
+  },
+  {
+    "id": 14,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 1000 m race, A beats B by 40 m. If B runs at 8 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "116.0 seconds",
+      "B": "120.0 seconds",
+      "C": "120.0 seconds (1)",
+      "D": "125.0 seconds"
+    },
+    "answer": "B",
+    "explanation": "When A finishes 1000 m, B covers 960 m. Time taken by B to cover 960 m = 960 / 8 = 120.0 seconds, which is A's finish time.",
+    "question_hi": "1000 मीटर की एक दौड़ में, A, B को 40 मीटर से हराता है। यदि B, 8 मीटर/सेकंड की चाल से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 1000 मीटर पूरी करता है, तो B, 960 मीटर तय करता है। B द्वारा 960 मीटर तय करने में लिया गया समय = 960 / 8 = 120.0 सेकंड, जो कि A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 15,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 154 m circular track in opposite directions at 7 m/s and 7 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "11 seconds",
+      "B": "16 seconds",
+      "C": "22 seconds",
+      "D": "6 seconds"
+    },
+    "answer": "A",
+    "explanation": "Relative speed (opposite directions) = 7 + 7 = 14 m/s. Time = 154 / 14 = 11 seconds.",
+    "question_hi": "दो धावक 154 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 7 मीटर/सेकंड और 7 मीटर/सेकंड की चाल से एक साथ दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष चाल (विपरीत दिशाएँ) = 7 + 7 = 14 मीटर/सेकंड। समय = 154 / 14 = 11 सेकंड।"
+  },
+  {
+    "id": 16,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 276 m circular track in the same direction at 10 m/s and 4 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "46 seconds",
+      "B": "56 seconds",
+      "C": "23 seconds",
+      "D": "41 seconds"
+    },
+    "answer": "A",
+    "explanation": "Relative speed (same direction) = 10 − 4 = 6 m/s. Time = 276 / 6 = 46 seconds.",
+    "question_hi": "दो साइकिल चालक 276 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में 10 मीटर/सेकंड और 4 मीटर/सेकंड की चाल से एक साथ चलना शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष चाल (समान दिशा) = 10 − 4 = 6 मीटर/सेकंड। समय = 276 / 6 = 46 सेकंड।"
+  },
+  {
+    "id": 17,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 1000 m race, A beats B by 25 m. If B runs at 4 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "250.0 seconds",
+      "B": "248.75 seconds",
+      "C": "239.75 seconds",
+      "D": "243.75 seconds"
+    },
+    "answer": "D",
+    "explanation": "When A finishes 1000 m, B covers 975 m. Time taken by B to cover 975 m = 975 / 4 = 243.75 seconds, which is A's finish time.",
+    "question_hi": "1000 मीटर की एक दौड़ में, A, B को 25 मीटर से हराता है। यदि B, 4 मीटर/सेकंड की चाल से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 1000 मीटर पूरी करता है, तो B, 975 मीटर तय करता है। B द्वारा 975 मीटर तय करने में लिया गया समय = 975 / 4 = 243.75 सेकंड, जो कि A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 18,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 228 m circular track in opposite directions at 7 m/s and 5 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "38 seconds",
+      "B": "14 seconds",
+      "C": "19 seconds",
+      "D": "24 seconds"
+    },
+    "answer": "C",
+    "explanation": "Relative speed (opposite directions) = 7 + 5 = 12 m/s. Time = 228 / 12 = 19 seconds.",
+    "question_hi": "दो धावक 228 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 7 मीटर/सेकंड और 5 मीटर/सेकंड की चाल से एक साथ दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष चाल (विपरीत दिशाएँ) = 7 + 5 = 12 मीटर/सेकंड। समय = 228 / 12 = 19 सेकंड।"
+  },
+  {
+    "id": 19,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 128 m circular track in the same direction at 11 m/s and 7 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "32 seconds",
+      "B": "16 seconds",
+      "C": "27 seconds",
+      "D": "42 seconds"
+    },
+    "answer": "A",
+    "explanation": "Relative speed (same direction) = 11 − 7 = 4 m/s. Time = 128 / 4 = 32 seconds.",
+    "question_hi": "दो साइकिल चालक 128 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में 11 मीटर/सेकंड और 7 मीटर/सेकंड की चाल से एक साथ चलना शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष चाल (समान दिशा) = 11 − 7 = 4 मीटर/सेकंड। समय = 128 / 4 = 32 सेकंड।"
+  },
+  {
+    "id": 20,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 100 m race, A beats B by 40 m. If B runs at 8 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "12.5 seconds",
+      "B": "7.5 seconds",
+      "C": "3.5 seconds",
+      "D": "7.5 seconds (1)"
+    },
+    "answer": "B",
+    "explanation": "When A finishes 100 m, B covers 60 m. Time taken by B to cover 60 m = 60 / 8 = 7.5 seconds, which is A's finish time.",
+    "question_hi": "100 मीटर की एक दौड़ में, A, B को 40 मीटर से हराता है। यदि B, 8 मीटर/सेकंड की चाल से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 100 मीटर पूरी करता है, तो B, 60 मीटर तय करता है। B द्वारा 60 मीटर तय करने में लिया गया समय = 60 / 8 = 7.5 सेकंड, जो कि A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 21,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 240 m circular track in opposite directions at 10 m/s and 10 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "12 seconds",
+      "B": "17 seconds",
+      "C": "24 seconds",
+      "D": "7 seconds"
+    },
+    "answer": "A",
+    "explanation": "Relative speed (opposite directions) = 10 + 10 = 20 m/s. Time = 240 / 20 = 12 seconds.",
+    "question_hi": "दो धावक 240 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 10 मीटर/सेकंड और 10 मीटर/सेकंड की चाल से एक साथ दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष चाल (विपरीत दिशाएँ) = 10 + 10 = 20 मीटर/सेकंड। समय = 240 / 20 = 12 सेकंड।"
+  },
+  {
+    "id": 22,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 147 m circular track in the same direction at 11 m/s and 8 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "44 seconds",
+      "B": "24 seconds",
+      "C": "49 seconds",
+      "D": "59 seconds"
+    },
+    "answer": "C",
+    "explanation": "Relative speed (same direction) = 11 − 8 = 3 m/s. Time = 147 / 3 = 49 seconds.",
+    "question_hi": "दो साइकिल चालक 147 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में 11 मीटर/सेकंड और 8 मीटर/सेकंड की चाल से एक साथ चलना शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष चाल (समान दिशा) = 11 − 8 = 3 मीटर/सेकंड। समय = 147 / 3 = 49 सेकंड।"
+  },
+  {
+    "id": 23,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 200 m race, A beats B by 40 m. If B runs at 5 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "37.0 seconds",
+      "B": "40.0 seconds",
+      "C": "32.0 seconds",
+      "D": "28.0 seconds"
+    },
+    "answer": "C",
+    "explanation": "When A finishes 200 m, B covers 160 m. Time taken by B to cover 160 m = 160 / 5 = 32.0 seconds, which is A's finish time.",
+    "question_hi": "200 मीटर की एक दौड़ में, A, B को 40 मीटर से हराता है। यदि B, 5 मीटर/सेकंड की चाल से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 200 मीटर पूरी करता है, तो B, 160 मीटर तय करता है। B द्वारा 160 मीटर तय करने में लिया गया समय = 160 / 5 = 32.0 सेकंड, जो कि A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 24,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 190 m circular track in opposite directions at 10 m/s and 9 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "5 seconds",
+      "B": "20 seconds",
+      "C": "10 seconds",
+      "D": "15 seconds"
+    },
+    "answer": "C",
+    "explanation": "Relative speed (opposite directions) = 10 + 9 = 19 m/s. Time = 190 / 19 = 10 seconds.",
+    "question_hi": "दो धावक 190 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 10 मीटर/सेकंड और 9 मीटर/सेकंड की चाल से एक साथ दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष चाल (विपरीत दिशाएँ) = 10 + 9 = 19 मीटर/सेकंड। समय = 190 / 19 = 10 सेकंड।"
+  },
+  {
+    "id": 25,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 132 m circular track in the same direction at 9 m/s and 3 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "17 seconds",
+      "B": "32 seconds",
+      "C": "22 seconds",
+      "D": "11 seconds"
+    },
+    "answer": "C",
+    "explanation": "Relative speed (same direction) = 9 − 3 = 6 m/s. Time = 132 / 6 = 22 seconds.",
+    "question_hi": "दो साइकिल चालक 132 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में 9 मीटर/सेकंड और 3 मीटर/सेकंड की चाल से एक साथ चलना शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष चाल (समान दिशा) = 9 − 3 = 6 मीटर/सेकंड। समय = 132 / 6 = 22 सेकंड।"
+  },
+  {
+    "id": 26,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 100 m race, A beats B by 40 m. If B runs at 8 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "12.5 seconds",
+      "B": "7.5 seconds (1)",
+      "C": "7.5 seconds",
+      "D": "3.5 seconds"
+    },
+    "answer": "C",
+    "explanation": "When A finishes 100 m, B covers 60 m. Time taken by B to cover 60 m = 60 / 8 = 7.5 seconds, which is A's finish time.",
+    "question_hi": "100 मीटर की दौड़ में, A, B को 40 मीटर से हराता है। यदि B, 8 मीटर/सेकंड की गति से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 100 मीटर की दौड़ पूरी करता है, तो B, 60 मीटर की दूरी तय करता है। B द्वारा 60 मीटर की दूरी तय करने में लगा समय = 60 / 8 = 7.5 सेकंड, जो कि A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 27,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 143 m circular track in opposite directions at 8 m/s and 3 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "8 seconds",
+      "B": "18 seconds",
+      "C": "13 seconds",
+      "D": "26 seconds"
+    },
+    "answer": "C",
+    "explanation": "Relative speed (opposite directions) = 8 + 3 = 11 m/s. Time = 143 / 11 = 13 seconds.",
+    "question_hi": "दो धावक एक 143 मीटर लंबे वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 8 मीटर/सेकंड और 3 मीटर/सेकंड की गति से एक साथ दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (विपरीत दिशा) = 8 + 3 = 11 मीटर/सेकंड। समय = 143 / 11 = 13 सेकंड।"
+  },
+  {
+    "id": 28,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 52 m circular track in the same direction at 5 m/s and 3 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "26 seconds",
+      "B": "36 seconds",
+      "C": "13 seconds",
+      "D": "21 seconds"
+    },
+    "answer": "A",
+    "explanation": "Relative speed (same direction) = 5 − 3 = 2 m/s. Time = 52 / 2 = 26 seconds.",
+    "question_hi": "दो साइकिल चालक एक 52 मीटर लंबे वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में 5 मीटर/सेकंड और 3 मीटर/सेकंड की गति से एक साथ चलना शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (समान दिशा) = 5 - 3 = 2 मीटर/सेकंड। समय = 52 / 2 = 26 सेकंड।"
+  },
+  {
+    "id": 29,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 100 m race, A beats B by 40 m. If B runs at 8 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "12.5 seconds",
+      "B": "7.5 seconds",
+      "C": "7.5 seconds (1)",
+      "D": "3.5 seconds"
+    },
+    "answer": "B",
+    "explanation": "When A finishes 100 m, B covers 60 m. Time taken by B to cover 60 m = 60 / 8 = 7.5 seconds, which is A's finish time.",
+    "question_hi": "100 मीटर की दौड़ में, A, B को 40 मीटर से हराता है। यदि B, 8 मीटर/सेकंड की गति से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 100 मीटर की दौड़ पूरी करता है, तो B, 60 मीटर की दूरी तय करता है। B द्वारा 60 मीटर की दूरी तय करने में लगा समय = 60 / 8 = 7.5 सेकंड, जो कि A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 30,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 180 m circular track in opposite directions at 4 m/s and 5 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "15 seconds",
+      "B": "25 seconds",
+      "C": "20 seconds",
+      "D": "40 seconds"
+    },
+    "answer": "C",
+    "explanation": "Relative speed (opposite directions) = 4 + 5 = 9 m/s. Time = 180 / 9 = 20 seconds.",
+    "question_hi": "दो धावक एक 180 मीटर लंबे वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 4 मीटर/सेकंड और 5 मीटर/सेकंड की गति से एक साथ दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (विपरीत दिशा) = 4 + 5 = 9 मीटर/सेकंड। समय = 180 / 9 = 20 सेकंड।"
+  },
+  {
+    "id": 31,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 300 m circular track in the same direction at 15 m/s and 9 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "45 seconds",
+      "B": "50 seconds",
+      "C": "60 seconds",
+      "D": "25 seconds"
+    },
+    "answer": "B",
+    "explanation": "Relative speed (same direction) = 15 − 9 = 6 m/s. Time = 300 / 6 = 50 seconds.",
+    "question_hi": "दो साइकिल चालक एक 300 मीटर लंबे वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में 15 मीटर/सेकंड और 9 मीटर/सेकंड की गति से एक साथ चलना शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (समान दिशा) = 15 - 9 = 6 मीटर/सेकंड। समय = 300 / 6 = 50 सेकंड।"
+  },
+  {
+    "id": 32,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 400 m race, A beats B by 20 m. If B runs at 5 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "81.0 seconds",
+      "B": "72.0 seconds",
+      "C": "76.0 seconds",
+      "D": "80.0 seconds"
+    },
+    "answer": "C",
+    "explanation": "When A finishes 400 m, B covers 380 m. Time taken by B to cover 380 m = 380 / 5 = 76.0 seconds, which is A's finish time.",
+    "question_hi": "400 मीटर की दौड़ में, A, B को 20 मीटर से हराता है। यदि B, 5 मीटर/सेकंड की गति से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 400 मीटर की दौड़ पूरी करता है, तो B, 380 मीटर की दूरी तय करता है। B द्वारा 380 मीटर की दूरी तय करने में लगा समय = 380 / 5 = 76.0 सेकंड, जो कि A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 33,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 429 m circular track in opposite directions at 8 m/s and 3 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "44 seconds",
+      "B": "39 seconds",
+      "C": "78 seconds",
+      "D": "34 seconds"
+    },
+    "answer": "B",
+    "explanation": "Relative speed (opposite directions) = 8 + 3 = 11 m/s. Time = 429 / 11 = 39 seconds.",
+    "question_hi": "दो धावक एक 429 मीटर लंबे वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 8 मीटर/सेकंड और 3 मीटर/सेकंड की गति से एक साथ दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (विपरीत दिशा) = 8 + 3 = 11 मीटर/सेकंड। समय = 429 / 11 = 39 सेकंड।"
+  },
+  {
+    "id": 34,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 246 m circular track in the same direction at 14 m/s and 8 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "36 seconds",
+      "B": "51 seconds",
+      "C": "41 seconds",
+      "D": "20 seconds"
+    },
+    "answer": "C",
+    "explanation": "Relative speed (same direction) = 14 − 8 = 6 m/s. Time = 246 / 6 = 41 seconds.",
+    "question_hi": "दो साइकिल चालक एक 246 मीटर लंबे वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में 14 मीटर/सेकंड और 8 मीटर/सेकंड की गति से एक साथ चलना शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (समान दिशा) = 14 - 8 = 6 मीटर/सेकंड। समय = 246 / 6 = 41 सेकंड।"
+  },
+  {
+    "id": 35,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 400 m race, A beats B by 50 m. If B runs at 8 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "39.75 seconds",
+      "B": "43.75 seconds",
+      "C": "50.0 seconds",
+      "D": "48.75 seconds"
+    },
+    "answer": "B",
+    "explanation": "When A finishes 400 m, B covers 350 m. Time taken by B to cover 350 m = 350 / 8 = 43.75 seconds, which is A's finish time.",
+    "question_hi": "400 मीटर की दौड़ में, A, B को 50 मीटर से हराता है। यदि B, 8 मीटर/सेकंड की गति से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 400 मीटर की दौड़ पूरी करता है, तो B, 350 मीटर की दूरी तय करता है। B द्वारा 350 मीटर की दूरी तय करने में लगा समय = 350 / 8 = 43.75 सेकंड, जो कि A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 36,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 480 m circular track in opposite directions at 8 m/s and 4 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "40 seconds",
+      "B": "80 seconds",
+      "C": "45 seconds",
+      "D": "35 seconds"
+    },
+    "answer": "A",
+    "explanation": "Relative speed (opposite directions) = 8 + 4 = 12 m/s. Time = 480 / 12 = 40 seconds.",
+    "question_hi": "दो धावक एक 480 मीटर लंबे वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 8 मीटर/सेकंड और 4 मीटर/सेकंड की गति से एक साथ दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (विपरीत दिशा) = 8 + 4 = 12 मीटर/सेकंड। समय = 480 / 12 = 40 सेकंड।"
+  },
+  {
+    "id": 37,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 110 m circular track in the same direction at 11 m/s and 9 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "65 seconds",
+      "B": "50 seconds",
+      "C": "27 seconds",
+      "D": "55 seconds"
+    },
+    "answer": "D",
+    "explanation": "Relative speed (same direction) = 11 − 9 = 2 m/s. Time = 110 / 2 = 55 seconds.",
+    "question_hi": "दो साइकिल चालक एक 110 मीटर लंबे वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में 11 मीटर/सेकंड और 9 मीटर/सेकंड की गति से एक साथ चलना शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (समान दिशा) = 11 - 9 = 2 मीटर/सेकंड। समय = 110 / 2 = 55 सेकंड।"
+  },
+  {
+    "id": 38,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 100 m race, A beats B by 25 m. If B runs at 4 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "14.75 seconds",
+      "B": "25.0 seconds",
+      "C": "23.75 seconds",
+      "D": "18.75 seconds"
+    },
+    "answer": "D",
+    "explanation": "When A finishes 100 m, B covers 75 m. Time taken by B to cover 75 m = 75 / 4 = 18.75 seconds, which is A's finish time.",
+    "question_hi": "100 मीटर की दौड़ में, A, B को 25 मीटर से हराता है। यदि B, 4 मीटर/सेकंड की गति से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 100 मीटर की दौड़ पूरी करता है, तो B, 75 मीटर की दूरी तय करता है। B द्वारा 75 मीटर की दूरी तय करने में लगा समय = 75 / 4 = 18.75 सेकंड, जो कि A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 39,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 770 m circular track in opposite directions at 12 m/s and 10 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "30 seconds",
+      "B": "70 seconds",
+      "C": "40 seconds",
+      "D": "35 seconds"
+    },
+    "answer": "D",
+    "explanation": "Relative speed (opposite directions) = 12 + 10 = 22 m/s. Time = 770 / 22 = 35 seconds.",
+    "question_hi": "दो धावक एक 770 मीटर लंबे वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 12 मीटर/सेकंड और 10 मीटर/सेकंड की गति से एक साथ दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (विपरीत दिशा) = 12 + 10 = 22 मीटर/सेकंड। समय = 770 / 22 = 35 सेकंड।"
+  },
+  {
+    "id": 40,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 235 m circular track in the same direction at 11 m/s and 6 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "42 seconds",
+      "B": "23 seconds",
+      "C": "57 seconds",
+      "D": "47 seconds"
+    },
+    "answer": "D",
+    "explanation": "Relative speed (same direction) = 11 − 6 = 5 m/s. Time = 235 / 5 = 47 seconds.",
+    "question_hi": "दो साइकिल चालक एक 235 मीटर लंबे वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में 11 मीटर/सेकंड और 6 मीटर/सेकंड की गति से एक साथ चलना शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (समान दिशा) = 11 - 6 = 5 मीटर/सेकंड। समय = 235 / 5 = 47 सेकंड।"
+  },
+  {
+    "id": 41,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 1000 m race, A beats B by 25 m. If B runs at 4 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "243.75 seconds",
+      "B": "250.0 seconds",
+      "C": "248.75 seconds",
+      "D": "239.75 seconds"
+    },
+    "answer": "A",
+    "explanation": "When A finishes 1000 m, B covers 975 m. Time taken by B to cover 975 m = 975 / 4 = 243.75 seconds, which is A's finish time.",
+    "question_hi": "1000 मीटर की दौड़ में, A, B को 25 मीटर से हराता है। यदि B, 4 मीटर/सेकंड की गति से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 1000 मीटर की दौड़ पूरी करता है, तो B, 975 मीटर की दूरी तय करता है। B द्वारा 975 मीटर की दूरी तय करने में लगा समय = 975 / 4 = 243.75 सेकंड, जो कि A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 42,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 290 m circular track in opposite directions at 7 m/s and 3 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "34 seconds",
+      "B": "24 seconds",
+      "C": "29 seconds",
+      "D": "58 seconds"
+    },
+    "answer": "C",
+    "explanation": "Relative speed (opposite directions) = 7 + 3 = 10 m/s. Time = 290 / 10 = 29 seconds.",
+    "question_hi": "दो धावक एक 290 मीटर लंबे वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 7 मीटर/सेकंड और 3 मीटर/सेकंड की गति से एक साथ दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (विपरीत दिशा) = 7 + 3 = 10 मीटर/सेकंड। समय = 290 / 10 = 29 सेकंड।"
+  },
+  {
+    "id": 43,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 76 m circular track in the same direction at 6 m/s and 4 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "38 seconds",
+      "B": "19 seconds",
+      "C": "33 seconds",
+      "D": "48 seconds"
+    },
+    "answer": "A",
+    "explanation": "Relative speed (same direction) = 6 − 4 = 2 m/s. Time = 76 / 2 = 38 seconds.",
+    "question_hi": "दो साइकिल चालक एक 76 मीटर लंबे वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में 6 मीटर/सेकंड और 4 मीटर/सेकंड की गति से एक साथ चलना शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (समान दिशा) = 6 - 4 = 2 मीटर/सेकंड। समय = 76 / 2 = 38 सेकंड।"
+  },
+  {
+    "id": 44,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 100 m race, A beats B by 50 m. If B runs at 10 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "1 seconds",
+      "B": "10.0 seconds",
+      "C": "5.0 seconds",
+      "D": "5.0 seconds (1)"
+    },
+    "answer": "C",
+    "explanation": "When A finishes 100 m, B covers 50 m. Time taken by B to cover 50 m = 50 / 10 = 5.0 seconds, which is A's finish time.",
+    "question_hi": "100 मीटर की दौड़ में, A, B को 50 मीटर से हराता है। यदि B, 10 मीटर/सेकंड की गति से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 100 मीटर की दौड़ पूरी करता है, तो B, 50 मीटर की दूरी तय करता है। B द्वारा 50 मीटर की दूरी तय करने में लगा समय = 50 / 10 = 5.0 सेकंड, जो कि A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 45,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 507 m circular track in opposite directions at 5 m/s and 8 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "78 seconds",
+      "B": "39 seconds",
+      "C": "34 seconds",
+      "D": "44 seconds"
+    },
+    "answer": "B",
+    "explanation": "Relative speed (opposite directions) = 5 + 8 = 13 m/s. Time = 507 / 13 = 39 seconds.",
+    "question_hi": "दो धावक एक 507 मीटर लंबे वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 5 मीटर/सेकंड और 8 मीटर/सेकंड की गति से एक साथ दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (विपरीत दिशा) = 5 + 8 = 13 मीटर/सेकंड। समय = 507 / 13 = 39 सेकंड।"
+  },
+  {
+    "id": 46,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 180 m circular track in the same direction at 9 m/s and 5 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "22 seconds",
+      "B": "45 seconds",
+      "C": "55 seconds",
+      "D": "40 seconds"
+    },
+    "answer": "B",
+    "explanation": "Relative speed (same direction) = 9 − 5 = 4 m/s. Time = 180 / 4 = 45 seconds.",
+    "question_hi": "दो साइकिल चालक एक 180 मीटर लंबे वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में 9 मीटर/सेकंड और 5 मीटर/सेकंड की गति से एक साथ चलना शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (समान दिशा) = 9 - 5 = 4 मीटर/सेकंड। समय = 180 / 4 = 45 सेकंड।"
+  },
+  {
+    "id": 47,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 100 m race, A beats B by 50 m. If B runs at 5 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "20.0 seconds",
+      "B": "10.0 seconds",
+      "C": "6.0 seconds",
+      "D": "15.0 seconds"
+    },
+    "answer": "B",
+    "explanation": "When A finishes 100 m, B covers 50 m. Time taken by B to cover 50 m = 50 / 5 = 10.0 seconds, which is A's finish time.",
+    "question_hi": "100 मीटर की दौड़ में, A, B को 50 मीटर से हराता है। यदि B, 5 मीटर/सेकंड की गति से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 100 मीटर की दौड़ पूरी करता है, तो B, 50 मीटर की दूरी तय करता है। B द्वारा 50 मीटर की दूरी तय करने में लगा समय = 50 / 5 = 10.0 सेकंड, जो कि A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 48,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 231 m circular track in opposite directions at 11 m/s and 10 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "22 seconds",
+      "B": "16 seconds",
+      "C": "11 seconds",
+      "D": "6 seconds"
+    },
+    "answer": "C",
+    "explanation": "Relative speed (opposite directions) = 11 + 10 = 21 m/s. Time = 231 / 21 = 11 seconds.",
+    "question_hi": "दो धावक एक 231 मीटर लंबे वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 11 मीटर/सेकंड और 10 मीटर/सेकंड की गति से एक साथ दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (विपरीत दिशा) = 11 + 10 = 21 मीटर/सेकंड। समय = 231 / 21 = 11 सेकंड।"
+  },
+  {
+    "id": 49,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 148 m circular track in the same direction at 9 m/s and 5 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "32 seconds",
+      "B": "47 seconds",
+      "C": "18 seconds",
+      "D": "37 seconds"
+    },
+    "answer": "D",
+    "explanation": "Relative speed (same direction) = 9 − 5 = 4 m/s. Time = 148 / 4 = 37 seconds.",
+    "question_hi": "दो साइकिल चालक एक 148 मीटर लंबे वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में 9 मीटर/सेकंड और 5 मीटर/सेकंड की गति से एक साथ चलना शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (समान दिशा) = 9 - 5 = 4 मीटर/सेकंड। समय = 148 / 4 = 37 सेकंड।"
+  },
+  {
+    "id": 50,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 200 m race, A beats B by 50 m. If B runs at 8 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "23.75 seconds",
+      "B": "25.0 seconds",
+      "C": "14.75 seconds",
+      "D": "18.75 seconds"
+    },
+    "answer": "D",
+    "explanation": "When A finishes 200 m, B covers 150 m. Time taken by B to cover 150 m = 150 / 8 = 18.75 seconds, which is A's finish time.",
+    "question_hi": "200 मीटर की दौड़ में, A, B को 50 मीटर से हराता है। यदि B, 8 मीटर/सेकंड की गति से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 200 मीटर की दौड़ पूरी करता है, तो B, 150 मीटर की दूरी तय करता है। B द्वारा 150 मीटर की दूरी तय करने में लगा समय = 150 / 8 = 18.75 सेकंड, जो कि A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 51,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 204 m circular track in opposite directions at 11 m/s and 6 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "7 seconds",
+      "B": "12 seconds",
+      "C": "24 seconds",
+      "D": "17 seconds"
+    },
+    "answer": "B",
+    "explanation": "Relative speed (opposite directions) = 11 + 6 = 17 m/s. Time = 204 / 17 = 12 seconds.",
+    "question_hi": "दो धावक 204 मीटर लंबे वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 11 मीटर/सेकंड और 6 मीटर/सेकंड की गति से एक साथ दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (विपरीत दिशा) = 11 + 6 = 17 मीटर/सेकंड। समय = 204 / 17 = 12 सेकंड।"
+  },
+  {
+    "id": 52,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 48 m circular track in the same direction at 8 m/s and 6 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "12 seconds",
+      "B": "34 seconds",
+      "C": "24 seconds",
+      "D": "19 seconds"
+    },
+    "answer": "C",
+    "explanation": "Relative speed (same direction) = 8 − 6 = 2 m/s. Time = 48 / 2 = 24 seconds.",
+    "question_hi": "दो साइकिल चालक 48 मीटर लंबे वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में 8 मीटर/सेकंड और 6 मीटर/सेकंड की गति से एक साथ चलना शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (समान दिशा) = 8 - 6 = 2 मीटर/सेकंड। समय = 48 / 2 = 24 सेकंड।"
+  },
+  {
+    "id": 53,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 500 m race, A beats B by 40 m. If B runs at 8 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "57.5 seconds (1)",
+      "B": "57.5 seconds",
+      "C": "62.5 seconds",
+      "D": "53.5 seconds"
+    },
+    "answer": "B",
+    "explanation": "When A finishes 500 m, B covers 460 m. Time taken by B to cover 460 m = 460 / 8 = 57.5 seconds, which is A's finish time.",
+    "question_hi": "500 मीटर की दौड़ में, A, B को 40 मीटर से हराता है। यदि B, 8 मीटर/सेकंड की गति से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 500 मीटर पूरा करता है, तो B, 460 मीटर तय करता है। B द्वारा 460 मीटर तय करने में लिया गया समय = 460 / 8 = 57.5 सेकंड, जो A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 54,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 247 m circular track in opposite directions at 12 m/s and 7 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "13 seconds",
+      "B": "18 seconds",
+      "C": "8 seconds",
+      "D": "26 seconds"
+    },
+    "answer": "A",
+    "explanation": "Relative speed (opposite directions) = 12 + 7 = 19 m/s. Time = 247 / 19 = 13 seconds.",
+    "question_hi": "दो धावक 247 मीटर लंबे वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 12 मीटर/सेकंड और 7 मीटर/सेकंड की गति से एक साथ दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (विपरीत दिशा) = 12 + 7 = 19 मीटर/सेकंड। समय = 247 / 19 = 13 सेकंड।"
+  },
+  {
+    "id": 55,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 111 m circular track in the same direction at 7 m/s and 4 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "32 seconds",
+      "B": "47 seconds",
+      "C": "37 seconds",
+      "D": "18 seconds"
+    },
+    "answer": "C",
+    "explanation": "Relative speed (same direction) = 7 − 4 = 3 m/s. Time = 111 / 3 = 37 seconds.",
+    "question_hi": "दो साइकिल चालक 111 मीटर लंबे वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में 7 मीटर/सेकंड और 4 मीटर/सेकंड की गति से एक साथ चलना शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (समान दिशा) = 7 - 4 = 3 मीटर/सेकंड। समय = 111 / 3 = 37 सेकंड।"
+  },
+  {
+    "id": 56,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 200 m race, A beats B by 20 m. If B runs at 5 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "40.0 seconds",
+      "B": "32.0 seconds",
+      "C": "36.0 seconds",
+      "D": "41.0 seconds"
+    },
+    "answer": "C",
+    "explanation": "When A finishes 200 m, B covers 180 m. Time taken by B to cover 180 m = 180 / 5 = 36.0 seconds, which is A's finish time.",
+    "question_hi": "200 मीटर की दौड़ में, A, B को 20 मीटर से हराता है। यदि B, 5 मीटर/सेकंड की गति से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 200 मीटर पूरा करता है, तो B, 180 मीटर तय करता है। B द्वारा 180 मीटर तय करने में लिया गया समय = 180 / 5 = 36.0 सेकंड, जो A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 57,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 627 m circular track in opposite directions at 10 m/s and 9 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "38 seconds",
+      "B": "66 seconds",
+      "C": "33 seconds",
+      "D": "28 seconds"
+    },
+    "answer": "C",
+    "explanation": "Relative speed (opposite directions) = 10 + 9 = 19 m/s. Time = 627 / 19 = 33 seconds.",
+    "question_hi": "दो धावक 627 मीटर लंबे वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 10 मीटर/सेकंड और 9 मीटर/सेकंड की गति से एक साथ दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (विपरीत दिशा) = 10 + 9 = 19 मीटर/सेकंड। समय = 627 / 19 = 33 सेकंड।"
+  },
+  {
+    "id": 58,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 135 m circular track in the same direction at 11 m/s and 8 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "22 seconds",
+      "B": "55 seconds",
+      "C": "45 seconds",
+      "D": "40 seconds"
+    },
+    "answer": "C",
+    "explanation": "Relative speed (same direction) = 11 − 8 = 3 m/s. Time = 135 / 3 = 45 seconds.",
+    "question_hi": "दो साइकिल चालक 135 मीटर लंबे वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में 11 मीटर/सेकंड और 8 मीटर/सेकंड की गति से एक साथ चलना शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (समान दिशा) = 11 - 8 = 3 मीटर/सेकंड। समय = 135 / 3 = 45 सेकंड।"
+  },
+  {
+    "id": 59,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 500 m race, A beats B by 50 m. If B runs at 5 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "90.0 seconds",
+      "B": "86.0 seconds",
+      "C": "100.0 seconds",
+      "D": "95.0 seconds"
+    },
+    "answer": "A",
+    "explanation": "When A finishes 500 m, B covers 450 m. Time taken by B to cover 450 m = 450 / 5 = 90.0 seconds, which is A's finish time.",
+    "question_hi": "500 मीटर की दौड़ में, A, B को 50 मीटर से हराता है। यदि B, 5 मीटर/सेकंड की गति से दौड़ता है, तो A को दौड़ पूरा करने में कितना समय लगता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 500 मीटर पूरा करता है, तो B, 450 मीटर तय करता है। B द्वारा 450 मीटर तय करने में लिया गया समय = 450 / 5 = 90.0 सेकंड, जो A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 60,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 400 m circular track in opposite directions at 6 m/s and 4 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "45 seconds",
+      "B": "35 seconds",
+      "C": "80 seconds",
+      "D": "40 seconds"
+    },
+    "answer": "D",
+    "explanation": "Relative speed (opposite directions) = 6 + 4 = 10 m/s. Time = 400 / 10 = 40 seconds.",
+    "question_hi": "दो धावक 400 मीटर लंबे वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 6 मीटर/सेकंड और 4 मीटर/सेकंड की गति से एक साथ दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (विपरीत दिशा) = 6 + 4 = 10 मीटर/सेकंड। समय = 400 / 10 = 40 सेकंड।"
+  },
+  {
+    "id": 61,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 188 m circular track in the same direction at 8 m/s and 4 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "57 seconds",
+      "B": "23 seconds",
+      "C": "42 seconds",
+      "D": "47 seconds"
+    },
+    "answer": "D",
+    "explanation": "Relative speed (same direction) = 8 − 4 = 4 m/s. Time = 188 / 4 = 47 seconds.",
+    "question_hi": "दो साइकिल चालक 188 मीटर लंबे वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में 8 मीटर/सेकंड और 4 मीटर/सेकंड की गति से एक साथ चलना शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (समान दिशा) = 8 - 4 = 4 मीटर/सेकंड। समय = 188 / 4 = 47 सेकंड।"
+  },
+  {
+    "id": 62,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 100 m race, A beats B by 40 m. If B runs at 10 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "2.0 seconds",
+      "B": "11.0 seconds",
+      "C": "10.0 seconds",
+      "D": "6.0 seconds"
+    },
+    "answer": "D",
+    "explanation": "When A finishes 100 m, B covers 60 m. Time taken by B to cover 60 m = 60 / 10 = 6.0 seconds, which is A's finish time.",
+    "question_hi": "100 मीटर की दौड़ में, A, B को 40 मीटर से हराता है। यदि B, 10 मीटर/सेकंड की गति से दौड़ता है, तो A को दौड़ पूरा करने में कितना समय लगता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 100 मीटर पूरा करता है, तो B, 60 मीटर तय करता है। B द्वारा 60 मीटर तय करने में लिया गया समय = 60 / 10 = 6.0 सेकंड, जो A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 63,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 375 m circular track in opposite directions at 8 m/s and 7 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "20 seconds",
+      "B": "50 seconds",
+      "C": "30 seconds",
+      "D": "25 seconds"
+    },
+    "answer": "D",
+    "explanation": "Relative speed (opposite directions) = 8 + 7 = 15 m/s. Time = 375 / 15 = 25 seconds.",
+    "question_hi": "दो धावक 375 मीटर लंबे वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 8 मीटर/सेकंड और 7 मीटर/सेकंड की गति से एक साथ दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (विपरीत दिशा) = 8 + 7 = 15 मीटर/सेकंड। समय = 375 / 15 = 25 सेकंड।"
+  },
+  {
+    "id": 64,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 141 m circular track in the same direction at 10 m/s and 7 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "42 seconds",
+      "B": "23 seconds",
+      "C": "47 seconds",
+      "D": "57 seconds"
+    },
+    "answer": "C",
+    "explanation": "Relative speed (same direction) = 10 − 7 = 3 m/s. Time = 141 / 3 = 47 seconds.",
+    "question_hi": "दो साइकिल चालक 141 मीटर लंबे वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में 10 मीटर/सेकंड और 7 मीटर/सेकंड की गति से एक साथ चलना शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (समान दिशा) = 10 - 7 = 3 मीटर/सेकंड। समय = 141 / 3 = 47 सेकंड।"
+  },
+  {
+    "id": 65,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 100 m race, A beats B by 40 m. If B runs at 5 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "17.0 seconds",
+      "B": "20.0 seconds",
+      "C": "12.0 seconds",
+      "D": "8.0 seconds"
+    },
+    "answer": "C",
+    "explanation": "When A finishes 100 m, B covers 60 m. Time taken by B to cover 60 m = 60 / 5 = 12.0 seconds, which is A's finish time.",
+    "question_hi": "100 मीटर की दौड़ में, A, B को 40 मीटर से हराता है। यदि B, 5 मीटर/सेकंड की गति से दौड़ता है, तो A को दौड़ पूरा करने में कितना समय लगता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 100 मीटर पूरा करता है, तो B, 60 मीटर तय करता है। B द्वारा 60 मीटर तय करने में लिया गया समय = 60 / 5 = 12.0 सेकंड, जो A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 66,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 160 m circular track in opposite directions at 5 m/s and 5 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "32 seconds",
+      "B": "11 seconds",
+      "C": "16 seconds",
+      "D": "21 seconds"
+    },
+    "answer": "C",
+    "explanation": "Relative speed (opposite directions) = 5 + 5 = 10 m/s. Time = 160 / 10 = 16 seconds.",
+    "question_hi": "दो धावक 160 मीटर लंबे वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 5 मीटर/सेकंड और 5 मीटर/सेकंड की गति से एक साथ दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (विपरीत दिशा) = 5 + 5 = 10 मीटर/सेकंड। समय = 160 / 10 = 16 सेकंड।"
+  },
+  {
+    "id": 67,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 85 m circular track in the same direction at 9 m/s and 4 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "27 seconds",
+      "B": "8 seconds",
+      "C": "17 seconds",
+      "D": "12 seconds"
+    },
+    "answer": "C",
+    "explanation": "Relative speed (same direction) = 9 − 4 = 5 m/s. Time = 85 / 5 = 17 seconds.",
+    "question_hi": "दो साइकिल चालक 85 मीटर लंबे वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में 9 मीटर/सेकंड और 4 मीटर/सेकंड की गति से एक साथ चलना शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (समान दिशा) = 9 - 4 = 5 मीटर/सेकंड। समय = 85 / 5 = 17 सेकंड।"
+  },
+  {
+    "id": 68,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 500 m race, A beats B by 20 m. If B runs at 5 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "101.0 seconds",
+      "B": "100.0 seconds",
+      "C": "92.0 seconds",
+      "D": "96.0 seconds"
+    },
+    "answer": "D",
+    "explanation": "When A finishes 500 m, B covers 480 m. Time taken by B to cover 480 m = 480 / 5 = 96.0 seconds, which is A's finish time.",
+    "question_hi": "500 मीटर की दौड़ में, A, B को 20 मीटर से हराता है। यदि B, 5 मीटर/सेकंड की गति से दौड़ता है, तो A को दौड़ पूरा करने में कितना समय लगता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 500 मीटर पूरा करता है, तो B, 480 मीटर तय करता है। B द्वारा 480 मीटर तय करने में लिया गया समय = 480 / 5 = 96.0 सेकंड, जो A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 69,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 544 m circular track in opposite directions at 10 m/s and 7 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "27 seconds",
+      "B": "64 seconds",
+      "C": "32 seconds",
+      "D": "37 seconds"
+    },
+    "answer": "C",
+    "explanation": "Relative speed (opposite directions) = 10 + 7 = 17 m/s. Time = 544 / 17 = 32 seconds.",
+    "question_hi": "दो धावक 544 मीटर लंबे वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 10 मीटर/सेकंड और 7 मीटर/सेकंड की गति से एक साथ दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (विपरीत दिशा) = 10 + 7 = 17 मीटर/सेकंड। समय = 544 / 17 = 32 सेकंड।"
+  },
+  {
+    "id": 70,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 90 m circular track in the same direction at 11 m/s and 6 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "28 seconds",
+      "B": "18 seconds",
+      "C": "13 seconds",
+      "D": "9 seconds"
+    },
+    "answer": "B",
+    "explanation": "Relative speed (same direction) = 11 − 6 = 5 m/s. Time = 90 / 5 = 18 seconds.",
+    "question_hi": "दो साइकिल चालक 90 मीटर लंबे वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में 11 मीटर/सेकंड और 6 मीटर/सेकंड की गति से एक साथ चलना शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (समान दिशा) = 11 - 6 = 5 मीटर/सेकंड। समय = 90 / 5 = 18 सेकंड।"
+  },
+  {
+    "id": 71,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 400 m race, A beats B by 20 m. If B runs at 8 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "47.5 seconds",
+      "B": "43.5 seconds",
+      "C": "50.0 seconds",
+      "D": "52.5 seconds"
+    },
+    "answer": "A",
+    "explanation": "When A finishes 400 m, B covers 380 m. Time taken by B to cover 380 m = 380 / 8 = 47.5 seconds, which is A's finish time.",
+    "question_hi": "400 मीटर की दौड़ में, A, B को 20 मीटर से हराता है। यदि B, 8 मीटर/सेकंड की गति से दौड़ता है, तो A को दौड़ पूरा करने में कितना समय लगता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 400 मीटर पूरा करता है, तो B, 380 मीटर तय करता है। B द्वारा 380 मीटर तय करने में लिया गया समय = 380 / 8 = 47.5 सेकंड, जो A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 72,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 320 m circular track in opposite directions at 10 m/s and 6 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "25 seconds",
+      "B": "15 seconds",
+      "C": "40 seconds",
+      "D": "20 seconds"
+    },
+    "answer": "D",
+    "explanation": "Relative speed (opposite directions) = 10 + 6 = 16 m/s. Time = 320 / 16 = 20 seconds.",
+    "question_hi": "दो धावक 320 मीटर लंबे वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 10 मीटर/सेकंड और 6 मीटर/सेकंड की गति से एक साथ दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (विपरीत दिशा) = 10 + 6 = 16 मीटर/सेकंड। समय = 320 / 16 = 20 सेकंड।"
+  },
+  {
+    "id": 73,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 114 m circular track in the same direction at 5 m/s and 3 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "28 seconds",
+      "B": "67 seconds",
+      "C": "57 seconds",
+      "D": "52 seconds"
+    },
+    "answer": "C",
+    "explanation": "Relative speed (same direction) = 5 − 3 = 2 m/s. Time = 114 / 2 = 57 seconds.",
+    "question_hi": "दो साइकिल चालक 114 मीटर लंबे वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में 5 मीटर/सेकंड और 3 मीटर/सेकंड की गति से एक साथ चलना शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (समान दिशा) = 5 - 3 = 2 मीटर/सेकंड। समय = 114 / 2 = 57 सेकंड।"
+  },
+  {
+    "id": 74,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 500 m race, A beats B by 40 m. If B runs at 4 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "120.0 seconds",
+      "B": "125.0 seconds",
+      "C": "115.0 seconds",
+      "D": "111.0 seconds"
+    },
+    "answer": "C",
+    "explanation": "When A finishes 500 m, B covers 460 m. Time taken by B to cover 460 m = 460 / 4 = 115.0 seconds, which is A's finish time.",
+    "question_hi": "500 मीटर की दौड़ में, A, B को 40 मीटर से हराता है। यदि B, 4 मीटर/सेकंड की गति से दौड़ता है, तो A को दौड़ पूरा करने में कितना समय लगता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 500 मीटर पूरा करता है, तो B, 460 मीटर तय करता है। B द्वारा 460 मीटर तय करने में लिया गया समय = 460 / 4 = 115.0 सेकंड, जो A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 75,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 380 m circular track in opposite directions at 11 m/s and 8 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "25 seconds",
+      "B": "40 seconds",
+      "C": "20 seconds",
+      "D": "15 seconds"
+    },
+    "answer": "C",
+    "explanation": "Relative speed (opposite directions) = 11 + 8 = 19 m/s. Time = 380 / 19 = 20 seconds.",
+    "question_hi": "दो धावक 380 मीटर लंबे वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 11 मीटर/सेकंड और 8 मीटर/सेकंड की गति से एक साथ दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (विपरीत दिशा) = 11 + 8 = 19 मीटर/सेकंड। समय = 380 / 19 = 20 सेकंड।"
+  },
+  {
+    "id": 76,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 116 m circular track in the same direction at 10 m/s and 8 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "58 seconds",
+      "B": "53 seconds",
+      "C": "29 seconds",
+      "D": "68 seconds"
+    },
+    "answer": "A",
+    "explanation": "Relative speed (same direction) = 10 − 8 = 2 m/s. Time = 116 / 2 = 58 seconds.",
+    "question_hi": "दो साइकिल चालक 116 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में 10 मीटर/सेकंड और 8 मीटर/सेकंड की गति से चलना शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (समान दिशा) = 10 - 8 = 2 मीटर/सेकंड। समय = 116 / 2 = 58 सेकंड।"
+  },
+  {
+    "id": 77,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 400 m race, A beats B by 40 m. If B runs at 5 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "68.0 seconds",
+      "B": "80.0 seconds",
+      "C": "72.0 seconds",
+      "D": "77.0 seconds"
+    },
+    "answer": "C",
+    "explanation": "When A finishes 400 m, B covers 360 m. Time taken by B to cover 360 m = 360 / 5 = 72.0 seconds, which is A's finish time.",
+    "question_hi": "400 मीटर की दौड़ में, A, B को 40 मीटर से हराता है। यदि B, 5 मीटर/सेकंड की गति से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 400 मीटर पूरा करता है, तो B, 360 मीटर तय करता है। B द्वारा 360 मीटर तय करने में लिया गया समय = 360 / 5 = 72.0 सेकंड, जो A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 78,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 126 m circular track in opposite directions at 5 m/s and 4 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "19 seconds",
+      "B": "9 seconds",
+      "C": "28 seconds",
+      "D": "14 seconds"
+    },
+    "answer": "D",
+    "explanation": "Relative speed (opposite directions) = 5 + 4 = 9 m/s. Time = 126 / 9 = 14 seconds.",
+    "question_hi": "दो धावक 126 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 5 मीटर/सेकंड और 4 मीटर/सेकंड की गति से एक साथ दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (विपरीत दिशा) = 5 + 4 = 9 मीटर/सेकंड। समय = 126 / 9 = 14 सेकंड।"
+  },
+  {
+    "id": 79,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 105 m circular track in the same direction at 9 m/s and 4 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "10 seconds",
+      "B": "31 seconds",
+      "C": "16 seconds",
+      "D": "21 seconds"
+    },
+    "answer": "D",
+    "explanation": "Relative speed (same direction) = 9 − 4 = 5 m/s. Time = 105 / 5 = 21 seconds.",
+    "question_hi": "दो साइकिल चालक 105 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में 9 मीटर/सेकंड और 4 मीटर/सेकंड की गति से चलना शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (समान दिशा) = 9 - 4 = 5 मीटर/सेकंड। समय = 105 / 5 = 21 सेकंड।"
+  },
+  {
+    "id": 80,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 400 m race, A beats B by 50 m. If B runs at 5 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "66.0 seconds",
+      "B": "75.0 seconds",
+      "C": "70.0 seconds",
+      "D": "80.0 seconds"
+    },
+    "answer": "C",
+    "explanation": "When A finishes 400 m, B covers 350 m. Time taken by B to cover 350 m = 350 / 5 = 70.0 seconds, which is A's finish time.",
+    "question_hi": "400 मीटर की दौड़ में, A, B को 50 मीटर से हराता है। यदि B, 5 मीटर/सेकंड की गति से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 400 मीटर पूरा करता है, तो B, 350 मीटर तय करता है। B द्वारा 350 मीटर तय करने में लिया गया समय = 350 / 5 = 70.0 सेकंड, जो A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 81,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 432 m circular track in opposite directions at 7 m/s and 9 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "27 seconds",
+      "B": "32 seconds",
+      "C": "54 seconds",
+      "D": "22 seconds"
+    },
+    "answer": "A",
+    "explanation": "Relative speed (opposite directions) = 7 + 9 = 16 m/s. Time = 432 / 16 = 27 seconds.",
+    "question_hi": "दो धावक 432 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 7 मीटर/सेकंड और 9 मीटर/सेकंड की गति से एक साथ दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (विपरीत दिशा) = 7 + 9 = 16 मीटर/सेकंड। समय = 432 / 16 = 27 सेकंड।"
+  },
+  {
+    "id": 82,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 275 m circular track in the same direction at 10 m/s and 5 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "50 seconds",
+      "B": "27 seconds",
+      "C": "65 seconds",
+      "D": "55 seconds"
+    },
+    "answer": "D",
+    "explanation": "Relative speed (same direction) = 10 − 5 = 5 m/s. Time = 275 / 5 = 55 seconds.",
+    "question_hi": "दो साइकिल चालक 275 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में 10 मीटर/सेकंड और 5 मीटर/सेकंड की गति से चलना शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (समान दिशा) = 10 - 5 = 5 मीटर/सेकंड। समय = 275 / 5 = 55 सेकंड।"
+  },
+  {
+    "id": 83,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 500 m race, A beats B by 50 m. If B runs at 4 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "112.5 seconds",
+      "B": "108.5 seconds",
+      "C": "117.5 seconds",
+      "D": "125.0 seconds"
+    },
+    "answer": "A",
+    "explanation": "When A finishes 500 m, B covers 450 m. Time taken by B to cover 450 m = 450 / 4 = 112.5 seconds, which is A's finish time.",
+    "question_hi": "500 मीटर की दौड़ में, A, B को 50 मीटर से हराता है। यदि B, 4 मीटर/सेकंड की गति से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 500 मीटर पूरा करता है, तो B, 450 मीटर तय करता है। B द्वारा 450 मीटर तय करने में लिया गया समय = 450 / 4 = 112.5 सेकंड, जो A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 84,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 143 m circular track in opposite directions at 6 m/s and 7 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "16 seconds",
+      "B": "22 seconds",
+      "C": "6 seconds",
+      "D": "11 seconds"
+    },
+    "answer": "D",
+    "explanation": "Relative speed (opposite directions) = 6 + 7 = 13 m/s. Time = 143 / 13 = 11 seconds.",
+    "question_hi": "दो धावक 143 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 6 मीटर/सेकंड और 7 मीटर/सेकंड की गति से एक साथ दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (विपरीत दिशा) = 6 + 7 = 13 मीटर/सेकंड। समय = 143 / 13 = 11 सेकंड।"
+  },
+  {
+    "id": 85,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 230 m circular track in the same direction at 13 m/s and 8 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "41 seconds",
+      "B": "56 seconds",
+      "C": "23 seconds",
+      "D": "46 seconds"
+    },
+    "answer": "D",
+    "explanation": "Relative speed (same direction) = 13 − 8 = 5 m/s. Time = 230 / 5 = 46 seconds.",
+    "question_hi": "दो साइकिल चालक 230 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में 13 मीटर/सेकंड और 8 मीटर/सेकंड की गति से चलना शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (समान दिशा) = 13 - 8 = 5 मीटर/सेकंड। समय = 230 / 5 = 46 सेकंड।"
+  },
+  {
+    "id": 86,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 1000 m race, A beats B by 50 m. If B runs at 10 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "95.0 seconds",
+      "B": "100.0 seconds",
+      "C": "91.0 seconds",
+      "D": "95.0 seconds (1)"
+    },
+    "answer": "A",
+    "explanation": "When A finishes 1000 m, B covers 950 m. Time taken by B to cover 950 m = 950 / 10 = 95.0 seconds, which is A's finish time.",
+    "question_hi": "1000 मीटर की दौड़ में, A, B को 50 मीटर से हराता है। यदि B, 10 मीटर/सेकंड की गति से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 1000 मीटर पूरा करता है, तो B, 950 मीटर तय करता है। B द्वारा 950 मीटर तय करने में लिया गया समय = 950 / 10 = 95.0 सेकंड, जो A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 87,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 120 m circular track in opposite directions at 7 m/s and 5 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "20 seconds",
+      "B": "10 seconds",
+      "C": "5 seconds",
+      "D": "15 seconds"
+    },
+    "answer": "B",
+    "explanation": "Relative speed (opposite directions) = 7 + 5 = 12 m/s. Time = 120 / 12 = 10 seconds.",
+    "question_hi": "दो धावक 120 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 7 मीटर/सेकंड और 5 मीटर/सेकंड की गति से एक साथ दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (विपरीत दिशा) = 7 + 5 = 12 मीटर/सेकंड। समय = 120 / 12 = 10 सेकंड।"
+  },
+  {
+    "id": 88,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 94 m circular track in the same direction at 9 m/s and 7 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "47 seconds",
+      "B": "57 seconds",
+      "C": "42 seconds",
+      "D": "23 seconds"
+    },
+    "answer": "A",
+    "explanation": "Relative speed (same direction) = 9 − 7 = 2 m/s. Time = 94 / 2 = 47 seconds.",
+    "question_hi": "दो साइकिल चालक 94 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में 9 मीटर/सेकंड और 7 मीटर/सेकंड की गति से चलना शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (समान दिशा) = 9 - 7 = 2 मीटर/सेकंड। समय = 94 / 2 = 47 सेकंड।"
+  },
+  {
+    "id": 89,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 400 m race, A beats B by 25 m. If B runs at 8 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "50.0 seconds",
+      "B": "46.88 seconds",
+      "C": "42.88 seconds",
+      "D": "51.88 seconds"
+    },
+    "answer": "B",
+    "explanation": "When A finishes 400 m, B covers 375 m. Time taken by B to cover 375 m = 375 / 8 = 46.88 seconds, which is A's finish time.",
+    "question_hi": "400 मीटर की दौड़ में, A, B को 25 मीटर से हराता है। यदि B, 8 मीटर/सेकंड की गति से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 400 मीटर पूरा करता है, तो B, 375 मीटर तय करता है। B द्वारा 375 मीटर तय करने में लिया गया समय = 375 / 8 = 46.88 सेकंड, जो A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 90,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 132 m circular track in opposite directions at 6 m/s and 6 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "6 seconds",
+      "B": "11 seconds",
+      "C": "22 seconds",
+      "D": "16 seconds"
+    },
+    "answer": "B",
+    "explanation": "Relative speed (opposite directions) = 6 + 6 = 12 m/s. Time = 132 / 12 = 11 seconds.",
+    "question_hi": "दो धावक 132 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 6 मीटर/सेकंड और 6 मीटर/सेकंड की गति से एक साथ दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (विपरीत दिशा) = 6 + 6 = 12 मीटर/सेकंड। समय = 132 / 12 = 11 सेकंड।"
+  },
+  {
+    "id": 91,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 96 m circular track in the same direction at 11 m/s and 8 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "27 seconds",
+      "B": "32 seconds",
+      "C": "16 seconds",
+      "D": "42 seconds"
+    },
+    "answer": "B",
+    "explanation": "Relative speed (same direction) = 11 − 8 = 3 m/s. Time = 96 / 3 = 32 seconds.",
+    "question_hi": "दो साइकिल चालक 96 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में 11 मीटर/सेकंड और 8 मीटर/सेकंड की गति से चलना शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (समान दिशा) = 11 - 8 = 3 मीटर/सेकंड। समय = 96 / 3 = 32 सेकंड।"
+  },
+  {
+    "id": 92,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 200 m race, A beats B by 25 m. If B runs at 4 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "39.75 seconds",
+      "B": "50.0 seconds",
+      "C": "48.75 seconds",
+      "D": "43.75 seconds"
+    },
+    "answer": "D",
+    "explanation": "When A finishes 200 m, B covers 175 m. Time taken by B to cover 175 m = 175 / 4 = 43.75 seconds, which is A's finish time.",
+    "question_hi": "200 मीटर की दौड़ में, A, B को 25 मीटर से हराता है। यदि B, 4 मीटर/सेकंड की गति से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 200 मीटर पूरा करता है, तो B, 175 मीटर तय करता है। B द्वारा 175 मीटर तय करने में लिया गया समय = 175 / 4 = 43.75 सेकंड, जो A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 93,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 204 m circular track in opposite directions at 9 m/s and 8 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "17 seconds",
+      "B": "12 seconds",
+      "C": "24 seconds",
+      "D": "7 seconds"
+    },
+    "answer": "B",
+    "explanation": "Relative speed (opposite directions) = 9 + 8 = 17 m/s. Time = 204 / 17 = 12 seconds.",
+    "question_hi": "दो धावक 204 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 9 मीटर/सेकंड और 8 मीटर/सेकंड की गति से एक साथ दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (विपरीत दिशा) = 9 + 8 = 17 मीटर/सेकंड। समय = 204 / 17 = 12 सेकंड।"
+  },
+  {
+    "id": 94,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 198 m circular track in the same direction at 12 m/s and 6 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "43 seconds",
+      "B": "16 seconds",
+      "C": "33 seconds",
+      "D": "28 seconds"
+    },
+    "answer": "C",
+    "explanation": "Relative speed (same direction) = 12 − 6 = 6 m/s. Time = 198 / 6 = 33 seconds.",
+    "question_hi": "दो साइकिल चालक 198 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में 12 मीटर/सेकंड और 6 मीटर/सेकंड की गति से चलना शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (समान दिशा) = 12 - 6 = 6 मीटर/सेकंड। समय = 198 / 6 = 33 सेकंड।"
+  },
+  {
+    "id": 95,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 400 m race, A beats B by 25 m. If B runs at 8 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "51.88 seconds",
+      "B": "46.88 seconds",
+      "C": "42.88 seconds",
+      "D": "50.0 seconds"
+    },
+    "answer": "B",
+    "explanation": "When A finishes 400 m, B covers 375 m. Time taken by B to cover 375 m = 375 / 8 = 46.88 seconds, which is A's finish time.",
+    "question_hi": "400 मीटर की दौड़ में, A, B को 25 मीटर से हराता है। यदि B, 8 मीटर/सेकंड की गति से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 400 मीटर पूरा करता है, तो B, 375 मीटर तय करता है। B द्वारा 375 मीटर तय करने में लिया गया समय = 375 / 8 = 46.88 सेकंड, जो A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 96,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 528 m circular track in opposite directions at 12 m/s and 4 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "33 seconds",
+      "B": "38 seconds",
+      "C": "28 seconds",
+      "D": "66 seconds"
+    },
+    "answer": "A",
+    "explanation": "Relative speed (opposite directions) = 12 + 4 = 16 m/s. Time = 528 / 16 = 33 seconds.",
+    "question_hi": "दो धावक 528 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 12 मीटर/सेकंड और 4 मीटर/सेकंड की गति से एक साथ दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (विपरीत दिशा) = 12 + 4 = 16 मीटर/सेकंड। समय = 528 / 16 = 33 सेकंड।"
+  },
+  {
+    "id": 97,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 300 m circular track in the same direction at 15 m/s and 9 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "45 seconds",
+      "B": "50 seconds",
+      "C": "25 seconds",
+      "D": "60 seconds"
+    },
+    "answer": "B",
+    "explanation": "Relative speed (same direction) = 15 − 9 = 6 m/s. Time = 300 / 6 = 50 seconds.",
+    "question_hi": "दो साइकिल चालक 300 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में 15 मीटर/सेकंड और 9 मीटर/सेकंड की गति से चलना शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (समान दिशा) = 15 - 9 = 6 मीटर/सेकंड। समय = 300 / 6 = 50 सेकंड।"
+  },
+  {
+    "id": 98,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 400 m race, A beats B by 40 m. If B runs at 5 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "77.0 seconds",
+      "B": "80.0 seconds",
+      "C": "72.0 seconds",
+      "D": "68.0 seconds"
+    },
+    "answer": "C",
+    "explanation": "When A finishes 400 m, B covers 360 m. Time taken by B to cover 360 m = 360 / 5 = 72.0 seconds, which is A's finish time.",
+    "question_hi": "400 मीटर की दौड़ में, A, B को 40 मीटर से हराता है। यदि B, 5 मीटर/सेकंड की गति से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 400 मीटर पूरा करता है, तो B, 360 मीटर तय करता है। B द्वारा 360 मीटर तय करने में लिया गया समय = 360 / 5 = 72.0 सेकंड, जो A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 99,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 336 m circular track in opposite directions at 7 m/s and 9 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "16 seconds",
+      "B": "21 seconds",
+      "C": "42 seconds",
+      "D": "26 seconds"
+    },
+    "answer": "B",
+    "explanation": "Relative speed (opposite directions) = 7 + 9 = 16 m/s. Time = 336 / 16 = 21 seconds.",
+    "question_hi": "दो धावक 336 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 7 मीटर/सेकंड और 9 मीटर/सेकंड की गति से एक साथ दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (विपरीत दिशा) = 7 + 9 = 16 मीटर/सेकंड। समय = 336 / 16 = 21 सेकंड।"
+  },
+  {
+    "id": 100,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 132 m circular track in the same direction at 9 m/s and 6 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "22 seconds",
+      "B": "39 seconds",
+      "C": "44 seconds",
+      "D": "54 seconds"
+    },
+    "answer": "C",
+    "explanation": "Relative speed (same direction) = 9 − 6 = 3 m/s. Time = 132 / 3 = 44 seconds.",
+    "question_hi": "दो साइकिल चालक 132 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में 9 मीटर/सेकंड और 6 मीटर/सेकंड की गति से चलना शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (समान दिशा) = 9 - 6 = 3 मीटर/सेकंड। समय = 132 / 3 = 44 सेकंड।"
+  },
+  {
+    "id": 101,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 1000 m race, A beats B by 50 m. If B runs at 5 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "186.0 seconds",
+      "B": "200.0 seconds",
+      "C": "190.0 seconds",
+      "D": "195.0 seconds"
+    },
+    "answer": "C",
+    "explanation": "When A finishes 1000 m, B covers 950 m. Time taken by B to cover 950 m = 950 / 5 = 190.0 seconds, which is A's finish time.",
+    "question_hi": "1000 मीटर की दौड़ में, A, B को 50 मीटर से हराता है। यदि B, 5 मीटर/सेकंड की गति से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगेगा?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 1000 मीटर की दौड़ पूरी करता है, तो B, 950 मीटर की दूरी तय करता है। B द्वारा 950 मीटर की दूरी तय करने में लगा समय = 950 / 5 = 190.0 सेकंड, जो कि A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 102,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 396 m circular track in opposite directions at 6 m/s and 5 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "41 seconds",
+      "B": "36 seconds",
+      "C": "31 seconds",
+      "D": "72 seconds"
+    },
+    "answer": "B",
+    "explanation": "Relative speed (opposite directions) = 6 + 5 = 11 m/s. Time = 396 / 11 = 36 seconds.",
+    "question_hi": "दो धावक एक 396 मीटर लंबे वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 6 मीटर/सेकंड और 5 मीटर/सेकंड की गति से एक साथ दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (विपरीत दिशा) = 6 + 5 = 11 मीटर/सेकंड। समय = 396 / 11 = 36 सेकंड।"
+  },
+  {
+    "id": 103,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 57 m circular track in the same direction at 6 m/s and 3 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "14 seconds",
+      "B": "29 seconds",
+      "C": "19 seconds",
+      "D": "9 seconds"
+    },
+    "answer": "C",
+    "explanation": "Relative speed (same direction) = 6 − 3 = 3 m/s. Time = 57 / 3 = 19 seconds.",
+    "question_hi": "दो साइकिल चालक एक 57 मीटर लंबे वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में 6 मीटर/सेकंड और 3 मीटर/सेकंड की गति से एक साथ चलना शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (समान दिशा) = 6 - 3 = 3 मीटर/सेकंड। समय = 57 / 3 = 19 सेकंड।"
+  },
+  {
+    "id": 104,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 500 m race, A beats B by 20 m. If B runs at 5 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "100.0 seconds",
+      "B": "92.0 seconds",
+      "C": "101.0 seconds",
+      "D": "96.0 seconds"
+    },
+    "answer": "D",
+    "explanation": "When A finishes 500 m, B covers 480 m. Time taken by B to cover 480 m = 480 / 5 = 96.0 seconds, which is A's finish time.",
+    "question_hi": "500 मीटर की दौड़ में, A, B को 20 मीटर से हराता है। यदि B, 5 मीटर/सेकंड की गति से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगेगा?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 500 मीटर की दौड़ पूरी करता है, तो B, 480 मीटर की दूरी तय करता है। B द्वारा 480 मीटर की दूरी तय करने में लगा समय = 480 / 5 = 96.0 सेकंड, जो कि A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 105,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 190 m circular track in opposite directions at 10 m/s and 9 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "15 seconds",
+      "B": "5 seconds",
+      "C": "20 seconds",
+      "D": "10 seconds"
+    },
+    "answer": "D",
+    "explanation": "Relative speed (opposite directions) = 10 + 9 = 19 m/s. Time = 190 / 19 = 10 seconds.",
+    "question_hi": "दो धावक एक 190 मीटर लंबे वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 10 मीटर/सेकंड और 9 मीटर/सेकंड की गति से एक साथ दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (विपरीत दिशा) = 10 + 9 = 19 मीटर/सेकंड। समय = 190 / 19 = 10 सेकंड।"
+  },
+  {
+    "id": 106,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 60 m circular track in the same direction at 7 m/s and 4 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "30 seconds",
+      "B": "10 seconds",
+      "C": "20 seconds",
+      "D": "15 seconds"
+    },
+    "answer": "C",
+    "explanation": "Relative speed (same direction) = 7 − 4 = 3 m/s. Time = 60 / 3 = 20 seconds.",
+    "question_hi": "दो साइकिल चालक एक 60 मीटर लंबे वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में 7 मीटर/सेकंड और 4 मीटर/सेकंड की गति से एक साथ चलना शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (समान दिशा) = 7 - 4 = 3 मीटर/सेकंड। समय = 60 / 3 = 20 सेकंड।"
+  },
+  {
+    "id": 107,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 100 m race, A beats B by 20 m. If B runs at 8 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "12.5 seconds",
+      "B": "15.0 seconds",
+      "C": "6.0 seconds",
+      "D": "10.0 seconds"
+    },
+    "answer": "D",
+    "explanation": "When A finishes 100 m, B covers 80 m. Time taken by B to cover 80 m = 80 / 8 = 10.0 seconds, which is A's finish time.",
+    "question_hi": "100 मीटर की दौड़ में, A, B को 20 मीटर से हराता है। यदि B, 8 मीटर/सेकंड की गति से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगेगा?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 100 मीटर की दौड़ पूरी करता है, तो B, 80 मीटर की दूरी तय करता है। B द्वारा 80 मीटर की दूरी तय करने में लगा समय = 80 / 8 = 10.0 सेकंड, जो कि A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 108,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 756 m circular track in opposite directions at 11 m/s and 10 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "36 seconds",
+      "B": "31 seconds",
+      "C": "72 seconds",
+      "D": "41 seconds"
+    },
+    "answer": "A",
+    "explanation": "Relative speed (opposite directions) = 11 + 10 = 21 m/s. Time = 756 / 21 = 36 seconds.",
+    "question_hi": "दो धावक एक 756 मीटर लंबे वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 11 मीटर/सेकंड और 10 मीटर/सेकंड की गति से एक साथ दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (विपरीत दिशा) = 11 + 10 = 21 मीटर/सेकंड। समय = 756 / 21 = 36 सेकंड।"
+  },
+  {
+    "id": 109,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 90 m circular track in the same direction at 9 m/s and 6 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "15 seconds",
+      "B": "40 seconds",
+      "C": "25 seconds",
+      "D": "30 seconds"
+    },
+    "answer": "D",
+    "explanation": "Relative speed (same direction) = 9 − 6 = 3 m/s. Time = 90 / 3 = 30 seconds.",
+    "question_hi": "दो साइकिल चालक एक 90 मीटर लंबे वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में 9 मीटर/सेकंड और 6 मीटर/सेकंड की गति से एक साथ चलना शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (समान दिशा) = 9 - 6 = 3 मीटर/सेकंड। समय = 90 / 3 = 30 सेकंड।"
+  },
+  {
+    "id": 110,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 1000 m race, A beats B by 20 m. If B runs at 4 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "241.0 seconds",
+      "B": "250.0 seconds",
+      "C": "245.0 seconds (1)",
+      "D": "245.0 seconds"
+    },
+    "answer": "D",
+    "explanation": "When A finishes 1000 m, B covers 980 m. Time taken by B to cover 980 m = 980 / 4 = 245.0 seconds, which is A's finish time.",
+    "question_hi": "1000 मीटर की दौड़ में, A, B को 20 मीटर से हराता है। यदि B, 4 मीटर/सेकंड की गति से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगेगा?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 1000 मीटर की दौड़ पूरी करता है, तो B, 980 मीटर की दूरी तय करता है। B द्वारा 980 मीटर की दूरी तय करने में लगा समय = 980 / 4 = 245.0 सेकंड, जो कि A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 111,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 196 m circular track in opposite directions at 5 m/s and 9 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "19 seconds",
+      "B": "9 seconds",
+      "C": "28 seconds",
+      "D": "14 seconds"
+    },
+    "answer": "D",
+    "explanation": "Relative speed (opposite directions) = 5 + 9 = 14 m/s. Time = 196 / 14 = 14 seconds.",
+    "question_hi": "दो धावक एक 196 मीटर लंबे वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 5 मीटर/सेकंड और 9 मीटर/सेकंड की गति से एक साथ दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (विपरीत दिशा) = 5 + 9 = 14 मीटर/सेकंड। समय = 196 / 14 = 14 सेकंड।"
+  },
+  {
+    "id": 112,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 195 m circular track in the same direction at 9 m/s and 4 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "39 seconds",
+      "B": "34 seconds",
+      "C": "19 seconds",
+      "D": "49 seconds"
+    },
+    "answer": "A",
+    "explanation": "Relative speed (same direction) = 9 − 4 = 5 m/s. Time = 195 / 5 = 39 seconds.",
+    "question_hi": "दो साइकिल चालक एक 195 मीटर लंबे वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में 9 मीटर/सेकंड और 4 मीटर/सेकंड की गति से एक साथ चलना शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (समान दिशा) = 9 - 4 = 5 मीटर/सेकंड। समय = 195 / 5 = 39 सेकंड।"
+  },
+  {
+    "id": 113,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 200 m race, A beats B by 50 m. If B runs at 4 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "50.0 seconds",
+      "B": "42.5 seconds",
+      "C": "37.5 seconds",
+      "D": "33.5 seconds"
+    },
+    "answer": "C",
+    "explanation": "When A finishes 200 m, B covers 150 m. Time taken by B to cover 150 m = 150 / 4 = 37.5 seconds, which is A's finish time.",
+    "question_hi": "200 मीटर की दौड़ में, A, B को 50 मीटर से हराता है। यदि B, 4 मीटर/सेकंड की गति से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगेगा?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 200 मीटर की दौड़ पूरी करता है, तो B, 150 मीटर की दूरी तय करता है। B द्वारा 150 मीटर की दूरी तय करने में लगा समय = 150 / 4 = 37.5 सेकंड, जो कि A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 114,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 440 m circular track in opposite directions at 7 m/s and 4 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "80 seconds",
+      "B": "40 seconds",
+      "C": "45 seconds",
+      "D": "35 seconds"
+    },
+    "answer": "B",
+    "explanation": "Relative speed (opposite directions) = 7 + 4 = 11 m/s. Time = 440 / 11 = 40 seconds.",
+    "question_hi": "दो धावक एक 440 मीटर लंबे वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 7 मीटर/सेकंड और 4 मीटर/सेकंड की गति से एक साथ दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (विपरीत दिशा) = 7 + 4 = 11 मीटर/सेकंड। समय = 440 / 11 = 40 सेकंड।"
+  },
+  {
+    "id": 115,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 88 m circular track in the same direction at 11 m/s and 7 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "32 seconds",
+      "B": "11 seconds",
+      "C": "22 seconds",
+      "D": "17 seconds"
+    },
+    "answer": "C",
+    "explanation": "Relative speed (same direction) = 11 − 7 = 4 m/s. Time = 88 / 4 = 22 seconds.",
+    "question_hi": "दो साइकिल चालक एक 88 मीटर लंबे वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में 11 मीटर/सेकंड और 7 मीटर/सेकंड की गति से एक साथ चलना शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (समान दिशा) = 11 - 7 = 4 मीटर/सेकंड। समय = 88 / 4 = 22 सेकंड।"
+  },
+  {
+    "id": 116,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 1000 m race, A beats B by 25 m. If B runs at 5 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "195.0 seconds",
+      "B": "200.0 seconds",
+      "C": "191.0 seconds",
+      "D": "195.0 seconds (1)"
+    },
+    "answer": "A",
+    "explanation": "When A finishes 1000 m, B covers 975 m. Time taken by B to cover 975 m = 975 / 5 = 195.0 seconds, which is A's finish time.",
+    "question_hi": "1000 मीटर की दौड़ में, A, B को 25 मीटर से हराता है। यदि B, 5 मीटर/सेकंड की गति से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगेगा?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 1000 मीटर की दौड़ पूरी करता है, तो B, 975 मीटर की दूरी तय करता है। B द्वारा 975 मीटर की दूरी तय करने में लगा समय = 975 / 5 = 195.0 सेकंड, जो कि A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 117,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 210 m circular track in opposite directions at 6 m/s and 9 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "14 seconds",
+      "B": "19 seconds",
+      "C": "28 seconds",
+      "D": "9 seconds"
+    },
+    "answer": "A",
+    "explanation": "Relative speed (opposite directions) = 6 + 9 = 15 m/s. Time = 210 / 15 = 14 seconds.",
+    "question_hi": "दो धावक एक 210 मीटर लंबे वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 6 मीटर/सेकंड और 9 मीटर/सेकंड की गति से एक साथ दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (विपरीत दिशा) = 6 + 9 = 15 मीटर/सेकंड। समय = 210 / 15 = 14 सेकंड।"
+  },
+  {
+    "id": 118,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 64 m circular track in the same direction at 7 m/s and 5 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "32 seconds",
+      "B": "42 seconds",
+      "C": "27 seconds",
+      "D": "16 seconds"
+    },
+    "answer": "A",
+    "explanation": "Relative speed (same direction) = 7 − 5 = 2 m/s. Time = 64 / 2 = 32 seconds.",
+    "question_hi": "दो साइकिल चालक एक 64 मीटर लंबे वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में 7 मीटर/सेकंड और 5 मीटर/सेकंड की गति से एक साथ चलना शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (समान दिशा) = 7 - 5 = 2 मीटर/सेकंड। समय = 64 / 2 = 32 सेकंड।"
+  },
+  {
+    "id": 119,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 400 m race, A beats B by 20 m. If B runs at 4 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "95.0 seconds (1)",
+      "B": "95.0 seconds",
+      "C": "91.0 seconds",
+      "D": "100.0 seconds"
+    },
+    "answer": "B",
+    "explanation": "When A finishes 400 m, B covers 380 m. Time taken by B to cover 380 m = 380 / 4 = 95.0 seconds, which is A's finish time.",
+    "question_hi": "400 मीटर की दौड़ में, A, B को 20 मीटर से हराता है। यदि B, 4 मीटर/सेकंड की गति से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगेगा?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 400 मीटर की दौड़ पूरी करता है, तो B, 380 मीटर की दूरी तय करता है। B द्वारा 380 मीटर की दूरी तय करने में लगा समय = 380 / 4 = 95.0 सेकंड, जो कि A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 120,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 308 m circular track in opposite directions at 9 m/s and 5 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "22 seconds",
+      "B": "27 seconds",
+      "C": "17 seconds",
+      "D": "44 seconds"
+    },
+    "answer": "A",
+    "explanation": "Relative speed (opposite directions) = 9 + 5 = 14 m/s. Time = 308 / 14 = 22 seconds.",
+    "question_hi": "दो धावक एक 308 मीटर लंबे वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 9 मीटर/सेकंड और 5 मीटर/सेकंड की गति से एक साथ दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (विपरीत दिशा) = 9 + 5 = 14 मीटर/सेकंड। समय = 308 / 14 = 22 सेकंड।"
+  },
+  {
+    "id": 121,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 44 m circular track in the same direction at 11 m/s and 9 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "22 seconds",
+      "B": "32 seconds",
+      "C": "17 seconds",
+      "D": "11 seconds"
+    },
+    "answer": "A",
+    "explanation": "Relative speed (same direction) = 11 − 9 = 2 m/s. Time = 44 / 2 = 22 seconds.",
+    "question_hi": "दो साइकिल चालक एक 44 मीटर लंबे वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में 11 मीटर/सेकंड और 9 मीटर/सेकंड की गति से एक साथ चलना शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (समान दिशा) = 11 - 9 = 2 मीटर/सेकंड। समय = 44 / 2 = 22 सेकंड।"
+  },
+  {
+    "id": 122,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 200 m race, A beats B by 20 m. If B runs at 8 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "27.5 seconds",
+      "B": "18.5 seconds",
+      "C": "22.5 seconds",
+      "D": "25.0 seconds"
+    },
+    "answer": "C",
+    "explanation": "When A finishes 200 m, B covers 180 m. Time taken by B to cover 180 m = 180 / 8 = 22.5 seconds, which is A's finish time.",
+    "question_hi": "200 मीटर की दौड़ में, A, B को 20 मीटर से हराता है। यदि B, 8 मीटर/सेकंड की गति से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगेगा?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 200 मीटर की दौड़ पूरी करता है, तो B, 180 मीटर की दूरी तय करता है। B द्वारा 180 मीटर की दूरी तय करने में लगा समय = 180 / 8 = 22.5 सेकंड, जो कि A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 123,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 425 m circular track in opposite directions at 9 m/s and 8 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "25 seconds",
+      "B": "20 seconds",
+      "C": "30 seconds",
+      "D": "50 seconds"
+    },
+    "answer": "A",
+    "explanation": "Relative speed (opposite directions) = 9 + 8 = 17 m/s. Time = 425 / 17 = 25 seconds.",
+    "question_hi": "दो धावक एक 425 मीटर लंबे वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 9 मीटर/सेकंड और 8 मीटर/सेकंड की गति से एक साथ दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (विपरीत दिशा) = 9 + 8 = 17 मीटर/सेकंड। समय = 425 / 17 = 25 सेकंड।"
+  },
+  {
+    "id": 124,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 92 m circular track in the same direction at 11 m/s and 7 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "23 seconds",
+      "B": "18 seconds",
+      "C": "11 seconds",
+      "D": "33 seconds"
+    },
+    "answer": "A",
+    "explanation": "Relative speed (same direction) = 11 − 7 = 4 m/s. Time = 92 / 4 = 23 seconds.",
+    "question_hi": "दो साइकिल चालक एक 92 मीटर लंबे वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में 11 मीटर/सेकंड और 7 मीटर/सेकंड की गति से एक साथ चलना शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष गति (समान दिशा) = 11 - 7 = 4 मीटर/सेकंड। समय = 92 / 4 = 23 सेकंड।"
+  },
+  {
+    "id": 125,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 1000 m race, A beats B by 50 m. If B runs at 10 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "91.0 seconds",
+      "B": "95.0 seconds",
+      "C": "95.0 seconds (1)",
+      "D": "100.0 seconds"
+    },
+    "answer": "B",
+    "explanation": "When A finishes 1000 m, B covers 950 m. Time taken by B to cover 950 m = 950 / 10 = 95.0 seconds, which is A's finish time.",
+    "question_hi": "1000 मीटर की दौड़ में, A, B को 50 मीटर से हराता है। यदि B, 10 मीटर/सेकंड की गति से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगेगा?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 1000 मीटर की दौड़ पूरी करता है, तो B, 950 मीटर की दूरी तय करता है। B द्वारा 950 मीटर की दूरी तय करने में लगा समय = 950 / 10 = 95.0 सेकंड, जो कि A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 126,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 512 m circular track in opposite directions at 10 m/s and 6 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "27 seconds",
+      "B": "37 seconds",
+      "C": "64 seconds",
+      "D": "32 seconds"
+    },
+    "answer": "D",
+    "explanation": "Relative speed (opposite directions) = 10 + 6 = 16 m/s. Time = 512 / 16 = 32 seconds.",
+    "question_hi": "दो धावक 512 m के वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 10 m/s और 6 m/s की चाल से एक साथ दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष चाल (विपरीत दिशाएँ) = 10 + 6 = 16 m/s। समय = 512 / 16 = 32 सेकंड।"
+  },
+  {
+    "id": 127,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 48 m circular track in the same direction at 6 m/s and 3 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "16 seconds",
+      "B": "26 seconds",
+      "C": "8 seconds",
+      "D": "11 seconds"
+    },
+    "answer": "A",
+    "explanation": "Relative speed (same direction) = 6 − 3 = 3 m/s. Time = 48 / 3 = 16 seconds.",
+    "question_hi": "दो साइकिल चालक 48 m के वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में 6 m/s और 3 m/s की चाल से एक साथ शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष चाल (एक ही दिशा) = 6 − 3 = 3 m/s। समय = 48 / 3 = 16 सेकंड।"
+  },
+  {
+    "id": 128,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 200 m race, A beats B by 20 m. If B runs at 4 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "45.0 seconds (1)",
+      "B": "45.0 seconds",
+      "C": "50.0 seconds",
+      "D": "41.0 seconds"
+    },
+    "answer": "B",
+    "explanation": "When A finishes 200 m, B covers 180 m. Time taken by B to cover 180 m = 180 / 4 = 45.0 seconds, which is A's finish time.",
+    "question_hi": "200 m की दौड़ में, A, B को 20 m से हराता है। यदि B, 4 m/s की चाल से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 200 m पूरी करता है, तो B, 180 m तय करता है। B द्वारा 180 m तय करने में लिया गया समय = 180 / 4 = 45.0 सेकंड, जो कि A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 129,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 252 m circular track in opposite directions at 8 m/s and 10 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "19 seconds",
+      "B": "9 seconds",
+      "C": "14 seconds",
+      "D": "28 seconds"
+    },
+    "answer": "C",
+    "explanation": "Relative speed (opposite directions) = 8 + 10 = 18 m/s. Time = 252 / 18 = 14 seconds.",
+    "question_hi": "दो धावक 252 m के वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 8 m/s और 10 m/s की चाल से एक साथ दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष चाल (विपरीत दिशाएँ) = 8 + 10 = 18 m/s। समय = 252 / 18 = 14 सेकंड।"
+  },
+  {
+    "id": 130,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 54 m circular track in the same direction at 12 m/s and 9 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "9 seconds",
+      "B": "13 seconds",
+      "C": "18 seconds",
+      "D": "28 seconds"
+    },
+    "answer": "C",
+    "explanation": "Relative speed (same direction) = 12 − 9 = 3 m/s. Time = 54 / 3 = 18 seconds.",
+    "question_hi": "दो साइकिल चालक 54 m के वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में 12 m/s और 9 m/s की चाल से एक साथ शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष चाल (एक ही दिशा) = 12 − 9 = 3 m/s। समय = 54 / 3 = 18 सेकंड।"
+  },
+  {
+    "id": 131,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 500 m race, A beats B by 20 m. If B runs at 10 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "50.0 seconds",
+      "B": "44.0 seconds",
+      "C": "48.0 seconds",
+      "D": "53.0 seconds"
+    },
+    "answer": "C",
+    "explanation": "When A finishes 500 m, B covers 480 m. Time taken by B to cover 480 m = 480 / 10 = 48.0 seconds, which is A's finish time.",
+    "question_hi": "500 m की दौड़ में, A, B को 20 m से हराता है। यदि B, 10 m/s की चाल से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 500 m पूरी करता है, तो B, 480 m तय करता है। B द्वारा 480 m तय करने में लिया गया समय = 480 / 10 = 48.0 सेकंड, जो कि A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 132,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 540 m circular track in opposite directions at 5 m/s and 10 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "72 seconds",
+      "B": "31 seconds",
+      "C": "36 seconds",
+      "D": "41 seconds"
+    },
+    "answer": "C",
+    "explanation": "Relative speed (opposite directions) = 5 + 10 = 15 m/s. Time = 540 / 15 = 36 seconds.",
+    "question_hi": "दो धावक 540 m के वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 5 m/s और 10 m/s की चाल से एक साथ दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष चाल (विपरीत दिशाएँ) = 5 + 10 = 15 m/s। समय = 540 / 15 = 36 सेकंड।"
+  },
+  {
+    "id": 133,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 60 m circular track in the same direction at 8 m/s and 5 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "10 seconds",
+      "B": "15 seconds",
+      "C": "20 seconds",
+      "D": "30 seconds"
+    },
+    "answer": "C",
+    "explanation": "Relative speed (same direction) = 8 − 5 = 3 m/s. Time = 60 / 3 = 20 seconds.",
+    "question_hi": "दो साइकिल चालक 60 m के वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में 8 m/s और 5 m/s की चाल से एक साथ शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष चाल (एक ही दिशा) = 8 − 5 = 3 m/s। समय = 60 / 3 = 20 सेकंड।"
+  },
+  {
+    "id": 134,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 1000 m race, A beats B by 50 m. If B runs at 5 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "195.0 seconds",
+      "B": "190.0 seconds",
+      "C": "186.0 seconds",
+      "D": "200.0 seconds"
+    },
+    "answer": "B",
+    "explanation": "When A finishes 1000 m, B covers 950 m. Time taken by B to cover 950 m = 950 / 5 = 190.0 seconds, which is A's finish time.",
+    "question_hi": "1000 m की दौड़ में, A, B को 50 m से हराता है। यदि B, 5 m/s की चाल से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 1000 m पूरी करता है, तो B, 950 m तय करता है। B द्वारा 950 m तय करने में लिया गया समय = 950 / 5 = 190.0 सेकंड, जो कि A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 135,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 475 m circular track in opposite directions at 12 m/s and 7 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "25 seconds",
+      "B": "30 seconds",
+      "C": "20 seconds",
+      "D": "50 seconds"
+    },
+    "answer": "A",
+    "explanation": "Relative speed (opposite directions) = 12 + 7 = 19 m/s. Time = 475 / 19 = 25 seconds.",
+    "question_hi": "दो धावक 475 m के वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 12 m/s और 7 m/s की चाल से एक साथ दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष चाल (विपरीत दिशाएँ) = 12 + 7 = 19 m/s। समय = 475 / 19 = 25 सेकंड।"
+  },
+  {
+    "id": 136,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 66 m circular track in the same direction at 8 m/s and 6 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "43 seconds",
+      "B": "28 seconds",
+      "C": "16 seconds",
+      "D": "33 seconds"
+    },
+    "answer": "D",
+    "explanation": "Relative speed (same direction) = 8 − 6 = 2 m/s. Time = 66 / 2 = 33 seconds.",
+    "question_hi": "दो साइकिल चालक 66 m के वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में 8 m/s और 6 m/s की चाल से एक साथ शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष चाल (एक ही दिशा) = 8 − 6 = 2 m/s। समय = 66 / 2 = 33 सेकंड।"
+  },
+  {
+    "id": 137,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 100 m race, A beats B by 25 m. If B runs at 5 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "15.0 seconds (1)",
+      "B": "11.0 seconds",
+      "C": "20.0 seconds",
+      "D": "15.0 seconds"
+    },
+    "answer": "D",
+    "explanation": "When A finishes 100 m, B covers 75 m. Time taken by B to cover 75 m = 75 / 5 = 15.0 seconds, which is A's finish time.",
+    "question_hi": "100 m की दौड़ में, A, B को 25 m से हराता है। यदि B, 5 m/s की चाल से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 100 m पूरी करता है, तो B, 75 m तय करता है। B द्वारा 75 m तय करने में लिया गया समय = 75 / 5 = 15.0 सेकंड, जो कि A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 138,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 702 m circular track in opposite directions at 11 m/s and 7 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "44 seconds",
+      "B": "39 seconds",
+      "C": "78 seconds",
+      "D": "34 seconds"
+    },
+    "answer": "B",
+    "explanation": "Relative speed (opposite directions) = 11 + 7 = 18 m/s. Time = 702 / 18 = 39 seconds.",
+    "question_hi": "दो धावक 702 m के वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 11 m/s और 7 m/s की चाल से एक साथ दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष चाल (विपरीत दिशाएँ) = 11 + 7 = 18 m/s। समय = 702 / 18 = 39 सेकंड।"
+  },
+  {
+    "id": 139,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 96 m circular track in the same direction at 9 m/s and 6 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "16 seconds",
+      "B": "42 seconds",
+      "C": "27 seconds",
+      "D": "32 seconds"
+    },
+    "answer": "D",
+    "explanation": "Relative speed (same direction) = 9 − 6 = 3 m/s. Time = 96 / 3 = 32 seconds.",
+    "question_hi": "दो साइकिल चालक 96 m के वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में 9 m/s और 6 m/s की चाल से एक साथ शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष चाल (एक ही दिशा) = 9 − 6 = 3 m/s। समय = 96 / 3 = 32 सेकंड।"
+  },
+  {
+    "id": 140,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 200 m race, A beats B by 25 m. If B runs at 10 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "22.5 seconds",
+      "B": "20.0 seconds",
+      "C": "13.5 seconds",
+      "D": "17.5 seconds"
+    },
+    "answer": "D",
+    "explanation": "When A finishes 200 m, B covers 175 m. Time taken by B to cover 175 m = 175 / 10 = 17.5 seconds, which is A's finish time.",
+    "question_hi": "200 m की दौड़ में, A, B को 25 m से हराता है। यदि B, 10 m/s की चाल से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 200 m पूरी करता है, तो B, 175 m तय करता है। B द्वारा 175 m तय करने में लिया गया समय = 175 / 10 = 17.5 सेकंड, जो कि A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 141,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 360 m circular track in opposite directions at 6 m/s and 4 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "36 seconds",
+      "B": "31 seconds",
+      "C": "41 seconds",
+      "D": "72 seconds"
+    },
+    "answer": "A",
+    "explanation": "Relative speed (opposite directions) = 6 + 4 = 10 m/s. Time = 360 / 10 = 36 seconds.",
+    "question_hi": "दो धावक 360 m के वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 6 m/s और 4 m/s की चाल से एक साथ दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष चाल (विपरीत दिशाएँ) = 6 + 4 = 10 m/s। समय = 360 / 10 = 36 सेकंड।"
+  },
+  {
+    "id": 142,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 195 m circular track in the same direction at 13 m/s and 8 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "34 seconds",
+      "B": "19 seconds",
+      "C": "39 seconds",
+      "D": "49 seconds"
+    },
+    "answer": "C",
+    "explanation": "Relative speed (same direction) = 13 − 8 = 5 m/s. Time = 195 / 5 = 39 seconds.",
+    "question_hi": "दो साइकिल चालक 195 m के वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में 13 m/s और 8 m/s की चाल से एक साथ शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष चाल (एक ही दिशा) = 13 − 8 = 5 m/s। समय = 195 / 5 = 39 सेकंड।"
+  },
+  {
+    "id": 143,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 500 m race, A beats B by 25 m. If B runs at 8 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "62.5 seconds",
+      "B": "64.38 seconds",
+      "C": "55.38 seconds",
+      "D": "59.38 seconds"
+    },
+    "answer": "D",
+    "explanation": "When A finishes 500 m, B covers 475 m. Time taken by B to cover 475 m = 475 / 8 = 59.38 seconds, which is A's finish time.",
+    "question_hi": "500 m की दौड़ में, A, B को 25 m से हराता है। यदि B, 8 m/s की चाल से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 500 m पूरी करता है, तो B, 475 m तय करता है। B द्वारा 475 m तय करने में लिया गया समय = 475 / 8 = 59.38 सेकंड, जो कि A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 144,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 170 m circular track in opposite directions at 9 m/s and 8 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "5 seconds",
+      "B": "10 seconds",
+      "C": "20 seconds",
+      "D": "15 seconds"
+    },
+    "answer": "B",
+    "explanation": "Relative speed (opposite directions) = 9 + 8 = 17 m/s. Time = 170 / 17 = 10 seconds.",
+    "question_hi": "दो धावक 170 m के वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 9 m/s और 8 m/s की चाल से एक साथ दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष चाल (विपरीत दिशाएँ) = 9 + 8 = 17 m/s। समय = 170 / 17 = 10 सेकंड।"
+  },
+  {
+    "id": 145,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 38 m circular track in the same direction at 9 m/s and 7 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "9 seconds",
+      "B": "19 seconds",
+      "C": "14 seconds",
+      "D": "29 seconds"
+    },
+    "answer": "B",
+    "explanation": "Relative speed (same direction) = 9 − 7 = 2 m/s. Time = 38 / 2 = 19 seconds.",
+    "question_hi": "दो साइकिल चालक 38 m के वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में 9 m/s और 7 m/s की चाल से एक साथ शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष चाल (एक ही दिशा) = 9 − 7 = 2 m/s। समय = 38 / 2 = 19 सेकंड।"
+  },
+  {
+    "id": 146,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 400 m race, A beats B by 25 m. If B runs at 5 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "71.0 seconds",
+      "B": "80.0 seconds",
+      "C": "75.0 seconds (1)",
+      "D": "75.0 seconds"
+    },
+    "answer": "D",
+    "explanation": "When A finishes 400 m, B covers 375 m. Time taken by B to cover 375 m = 375 / 5 = 75.0 seconds, which is A's finish time.",
+    "question_hi": "400 m की दौड़ में, A, B को 25 m से हराता है। यदि B, 5 m/s की चाल से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 400 m पूरी करता है, तो B, 375 m तय करता है। B द्वारा 375 m तय करने में लिया गया समय = 375 / 5 = 75.0 सेकंड, जो कि A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 147,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 224 m circular track in opposite directions at 5 m/s and 3 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "33 seconds",
+      "B": "23 seconds",
+      "C": "28 seconds",
+      "D": "56 seconds"
+    },
+    "answer": "C",
+    "explanation": "Relative speed (opposite directions) = 5 + 3 = 8 m/s. Time = 224 / 8 = 28 seconds.",
+    "question_hi": "दो धावक 224 m के वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 5 m/s और 3 m/s की चाल से एक साथ दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष चाल (विपरीत दिशाएँ) = 5 + 3 = 8 m/s। समय = 224 / 8 = 28 सेकंड।"
+  },
+  {
+    "id": 148,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 68 m circular track in the same direction at 7 m/s and 5 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "17 seconds",
+      "B": "29 seconds",
+      "C": "44 seconds",
+      "D": "34 seconds"
+    },
+    "answer": "D",
+    "explanation": "Relative speed (same direction) = 7 − 5 = 2 m/s. Time = 68 / 2 = 34 seconds.",
+    "question_hi": "दो साइकिल चालक 68 m के वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में 7 m/s और 5 m/s की चाल से एक साथ शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष चाल (एक ही दिशा) = 7 − 5 = 2 m/s। समय = 68 / 2 = 34 सेकंड।"
+  },
+  {
+    "id": 149,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 500 m race, A beats B by 25 m. If B runs at 8 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "59.38 seconds",
+      "B": "62.5 seconds",
+      "C": "64.38 seconds",
+      "D": "55.38 seconds"
+    },
+    "answer": "A",
+    "explanation": "When A finishes 500 m, B covers 475 m. Time taken by B to cover 475 m = 475 / 8 = 59.38 seconds, which is A's finish time.",
+    "question_hi": "500 m की दौड़ में, A, B को 25 m से हराता है। यदि B, 8 m/s की चाल से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 500 m पूरी करता है, तो B, 475 m तय करता है। B द्वारा 475 m तय करने में लिया गया समय = 475 / 8 = 59.38 सेकंड, जो कि A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 150,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 200 m circular track in opposite directions at 6 m/s and 4 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "25 seconds",
+      "B": "20 seconds",
+      "C": "15 seconds",
+      "D": "40 seconds"
+    },
+    "answer": "B",
+    "explanation": "Relative speed (opposite directions) = 6 + 4 = 10 m/s. Time = 200 / 10 = 20 seconds.",
+    "question_hi": "दो धावक 200 m के वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 6 m/s और 4 m/s की चाल से एक साथ दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष चाल (विपरीत दिशाएँ) = 6 + 4 = 10 m/s। समय = 200 / 10 = 20 सेकंड।"
+  },
+  {
+    "id": 151,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 48 m circular track in the same direction at 10 m/s and 7 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "11 seconds",
+      "B": "16 seconds",
+      "C": "26 seconds",
+      "D": "8 seconds"
+    },
+    "answer": "B",
+    "explanation": "Relative speed (same direction) = 10 − 7 = 3 m/s. Time = 48 / 3 = 16 seconds.",
+    "question_hi": "दो साइकिल चालक 48 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में 10 मीटर/सेकंड और 7 मीटर/सेकंड की चाल से एक साथ चलना शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष चाल (एक ही दिशा में) = 10 − 7 = 3 मीटर/सेकंड। समय = 48 / 3 = 16 सेकंड।"
+  },
+  {
+    "id": 152,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 400 m race, A beats B by 25 m. If B runs at 5 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "80.0 seconds",
+      "B": "71.0 seconds",
+      "C": "75.0 seconds",
+      "D": "75.0 seconds (1)"
+    },
+    "answer": "C",
+    "explanation": "When A finishes 400 m, B covers 375 m. Time taken by B to cover 375 m = 375 / 5 = 75.0 seconds, which is A's finish time.",
+    "question_hi": "400 मीटर की दौड़ में, A, B को 25 मीटर से हराता है। यदि B, 5 मीटर/सेकंड की चाल से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 400 मीटर पूरी करता है, तब B, 375 मीटर तय करता है। B द्वारा 375 मीटर तय करने में लिया गया समय = 375 / 5 = 75.0 सेकंड, जो कि A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 153,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 455 m circular track in opposite directions at 7 m/s and 6 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "70 seconds",
+      "B": "35 seconds",
+      "C": "30 seconds",
+      "D": "40 seconds"
+    },
+    "answer": "B",
+    "explanation": "Relative speed (opposite directions) = 7 + 6 = 13 m/s. Time = 455 / 13 = 35 seconds.",
+    "question_hi": "दो धावक 455 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 7 मीटर/सेकंड और 6 मीटर/सेकंड की चाल से एक साथ दौड़ना शुरू करते हैं। वे कितने समय बाद पहली बार मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष चाल (विपरीत दिशाओं में) = 7 + 6 = 13 मीटर/सेकंड। समय = 455 / 13 = 35 सेकंड।"
+  },
+  {
+    "id": 154,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 318 m circular track in the same direction at 13 m/s and 7 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "26 seconds",
+      "B": "53 seconds",
+      "C": "63 seconds",
+      "D": "48 seconds"
+    },
+    "answer": "B",
+    "explanation": "Relative speed (same direction) = 13 − 7 = 6 m/s. Time = 318 / 6 = 53 seconds.",
+    "question_hi": "दो साइकिल चालक 318 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में 13 मीटर/सेकंड और 7 मीटर/सेकंड की चाल से एक साथ चलना शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष चाल (एक ही दिशा में) = 13 − 7 = 6 मीटर/सेकंड। समय = 318 / 6 = 53 सेकंड।"
+  },
+  {
+    "id": 155,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 400 m race, A beats B by 40 m. If B runs at 8 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "41.0 seconds",
+      "B": "50.0 seconds",
+      "C": "45.0 seconds",
+      "D": "45.0 seconds (1)"
+    },
+    "answer": "C",
+    "explanation": "When A finishes 400 m, B covers 360 m. Time taken by B to cover 360 m = 360 / 8 = 45.0 seconds, which is A's finish time.",
+    "question_hi": "400 मीटर की दौड़ में, A, B को 40 मीटर से हराता है। यदि B, 8 मीटर/सेकंड की चाल से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 400 मीटर पूरी करता है, तब B, 360 मीटर तय करता है। B द्वारा 360 मीटर तय करने में लिया गया समय = 360 / 8 = 45.0 सेकंड, जो कि A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 156,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 377 m circular track in opposite directions at 7 m/s and 6 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "24 seconds",
+      "B": "34 seconds",
+      "C": "58 seconds",
+      "D": "29 seconds"
+    },
+    "answer": "D",
+    "explanation": "Relative speed (opposite directions) = 7 + 6 = 13 m/s. Time = 377 / 13 = 29 seconds.",
+    "question_hi": "दो धावक 377 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 7 मीटर/सेकंड और 6 मीटर/सेकंड की चाल से एक साथ दौड़ना शुरू करते हैं। वे कितने समय बाद पहली बार मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष चाल (विपरीत दिशाओं में) = 7 + 6 = 13 मीटर/सेकंड। समय = 377 / 13 = 29 सेकंड।"
+  },
+  {
+    "id": 157,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 48 m circular track in the same direction at 5 m/s and 3 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "34 seconds",
+      "B": "24 seconds",
+      "C": "12 seconds",
+      "D": "19 seconds"
+    },
+    "answer": "B",
+    "explanation": "Relative speed (same direction) = 5 − 3 = 2 m/s. Time = 48 / 2 = 24 seconds.",
+    "question_hi": "दो साइकिल चालक 48 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में 5 मीटर/सेकंड और 3 मीटर/सेकंड की चाल से एक साथ चलना शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष चाल (एक ही दिशा में) = 5 − 3 = 2 मीटर/सेकंड। समय = 48 / 2 = 24 सेकंड।"
+  },
+  {
+    "id": 158,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 500 m race, A beats B by 20 m. If B runs at 10 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "44.0 seconds",
+      "B": "50.0 seconds",
+      "C": "48.0 seconds",
+      "D": "53.0 seconds"
+    },
+    "answer": "C",
+    "explanation": "When A finishes 500 m, B covers 480 m. Time taken by B to cover 480 m = 480 / 10 = 48.0 seconds, which is A's finish time.",
+    "question_hi": "500 मीटर की दौड़ में, A, B को 20 मीटर से हराता है। यदि B, 10 मीटर/सेकंड की चाल से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 500 मीटर पूरी करता है, तब B, 480 मीटर तय करता है। B द्वारा 480 मीटर तय करने में लिया गया समय = 480 / 10 = 48.0 सेकंड, जो कि A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 159,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 180 m circular track in opposite directions at 6 m/s and 4 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "36 seconds",
+      "B": "18 seconds",
+      "C": "23 seconds",
+      "D": "13 seconds"
+    },
+    "answer": "B",
+    "explanation": "Relative speed (opposite directions) = 6 + 4 = 10 m/s. Time = 180 / 10 = 18 seconds.",
+    "question_hi": "दो धावक 180 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 6 मीटर/सेकंड और 4 मीटर/सेकंड की चाल से एक साथ दौड़ना शुरू करते हैं। वे कितने समय बाद पहली बार मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष चाल (विपरीत दिशाओं में) = 6 + 4 = 10 मीटर/सेकंड। समय = 180 / 10 = 18 सेकंड।"
+  },
+  {
+    "id": 160,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 180 m circular track in the same direction at 6 m/s and 3 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "60 seconds",
+      "B": "55 seconds",
+      "C": "70 seconds",
+      "D": "30 seconds"
+    },
+    "answer": "A",
+    "explanation": "Relative speed (same direction) = 6 − 3 = 3 m/s. Time = 180 / 3 = 60 seconds.",
+    "question_hi": "दो साइकिल चालक 180 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में 6 मीटर/सेकंड और 3 मीटर/सेकंड की चाल से एक साथ चलना शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष चाल (एक ही दिशा में) = 6 − 3 = 3 मीटर/सेकंड। समय = 180 / 3 = 60 सेकंड।"
+  },
+  {
+    "id": 161,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 400 m race, A beats B by 50 m. If B runs at 5 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "66.0 seconds",
+      "B": "80.0 seconds",
+      "C": "75.0 seconds",
+      "D": "70.0 seconds"
+    },
+    "answer": "D",
+    "explanation": "When A finishes 400 m, B covers 350 m. Time taken by B to cover 350 m = 350 / 5 = 70.0 seconds, which is A's finish time.",
+    "question_hi": "400 मीटर की दौड़ में, A, B को 50 मीटर से हराता है। यदि B, 5 मीटर/सेकंड की चाल से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 400 मीटर पूरी करता है, तब B, 350 मीटर तय करता है। B द्वारा 350 मीटर तय करने में लिया गया समय = 350 / 5 = 70.0 सेकंड, जो कि A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 162,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 444 m circular track in opposite directions at 4 m/s and 8 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "37 seconds",
+      "B": "74 seconds",
+      "C": "42 seconds",
+      "D": "32 seconds"
+    },
+    "answer": "A",
+    "explanation": "Relative speed (opposite directions) = 4 + 8 = 12 m/s. Time = 444 / 12 = 37 seconds.",
+    "question_hi": "दो धावक 444 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 4 मीटर/सेकंड और 8 मीटर/सेकंड की चाल से एक साथ दौड़ना शुरू करते हैं। वे कितने समय बाद पहली बार मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष चाल (विपरीत दिशाओं में) = 4 + 8 = 12 मीटर/सेकंड। समय = 444 / 12 = 37 सेकंड।"
+  },
+  {
+    "id": 163,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 348 m circular track in the same direction at 15 m/s and 9 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "58 seconds",
+      "B": "53 seconds",
+      "C": "29 seconds",
+      "D": "68 seconds"
+    },
+    "answer": "A",
+    "explanation": "Relative speed (same direction) = 15 − 9 = 6 m/s. Time = 348 / 6 = 58 seconds.",
+    "question_hi": "दो साइकिल चालक 348 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में 15 मीटर/सेकंड और 9 मीटर/सेकंड की चाल से एक साथ चलना शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष चाल (एक ही दिशा में) = 15 − 9 = 6 मीटर/सेकंड। समय = 348 / 6 = 58 सेकंड।"
+  },
+  {
+    "id": 164,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 1000 m race, A beats B by 40 m. If B runs at 8 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "120.0 seconds (1)",
+      "B": "125.0 seconds",
+      "C": "116.0 seconds",
+      "D": "120.0 seconds"
+    },
+    "answer": "D",
+    "explanation": "When A finishes 1000 m, B covers 960 m. Time taken by B to cover 960 m = 960 / 8 = 120.0 seconds, which is A's finish time.",
+    "question_hi": "1000 मीटर की दौड़ में, A, B को 40 मीटर से हराता है। यदि B, 8 मीटर/सेकंड की चाल से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 1000 मीटर पूरी करता है, तब B, 960 मीटर तय करता है। B द्वारा 960 मीटर तय करने में लिया गया समय = 960 / 8 = 120.0 सेकंड, जो कि A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 165,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 396 m circular track in opposite directions at 12 m/s and 10 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "23 seconds",
+      "B": "36 seconds",
+      "C": "13 seconds",
+      "D": "18 seconds"
+    },
+    "answer": "D",
+    "explanation": "Relative speed (opposite directions) = 12 + 10 = 22 m/s. Time = 396 / 22 = 18 seconds.",
+    "question_hi": "दो धावक 396 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 12 मीटर/सेकंड और 10 मीटर/सेकंड की चाल से एक साथ दौड़ना शुरू करते हैं। वे कितने समय बाद पहली बार मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष चाल (विपरीत दिशाओं में) = 12 + 10 = 22 मीटर/सेकंड। समय = 396 / 22 = 18 सेकंड।"
+  },
+  {
+    "id": 166,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 177 m circular track in the same direction at 11 m/s and 8 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "69 seconds",
+      "B": "54 seconds",
+      "C": "29 seconds",
+      "D": "59 seconds"
+    },
+    "answer": "D",
+    "explanation": "Relative speed (same direction) = 11 − 8 = 3 m/s. Time = 177 / 3 = 59 seconds.",
+    "question_hi": "दो साइकिल चालक 177 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में 11 मीटर/सेकंड और 8 मीटर/सेकंड की चाल से एक साथ चलना शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष चाल (एक ही दिशा में) = 11 − 8 = 3 मीटर/सेकंड। समय = 177 / 3 = 59 सेकंड।"
+  },
+  {
+    "id": 167,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 400 m race, A beats B by 50 m. If B runs at 5 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "80.0 seconds",
+      "B": "75.0 seconds",
+      "C": "70.0 seconds",
+      "D": "66.0 seconds"
+    },
+    "answer": "C",
+    "explanation": "When A finishes 400 m, B covers 350 m. Time taken by B to cover 350 m = 350 / 5 = 70.0 seconds, which is A's finish time.",
+    "question_hi": "400 मीटर की दौड़ में, A, B को 50 मीटर से हराता है। यदि B, 5 मीटर/सेकंड की चाल से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 400 मीटर पूरी करता है, तब B, 350 मीटर तय करता है। B द्वारा 350 मीटर तय करने में लिया गया समय = 350 / 5 = 70.0 सेकंड, जो कि A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 168,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 620 m circular track in opposite directions at 10 m/s and 10 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "62 seconds",
+      "B": "26 seconds",
+      "C": "36 seconds",
+      "D": "31 seconds"
+    },
+    "answer": "D",
+    "explanation": "Relative speed (opposite directions) = 10 + 10 = 20 m/s. Time = 620 / 20 = 31 seconds.",
+    "question_hi": "दो धावक 620 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 10 मीटर/सेकंड और 10 मीटर/सेकंड की चाल से एक साथ दौड़ना शुरू करते हैं। वे कितने समय बाद पहली बार मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष चाल (विपरीत दिशाओं में) = 10 + 10 = 20 मीटर/सेकंड। समय = 620 / 20 = 31 सेकंड।"
+  },
+  {
+    "id": 169,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 264 m circular track in the same direction at 12 m/s and 6 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "54 seconds",
+      "B": "39 seconds",
+      "C": "22 seconds",
+      "D": "44 seconds"
+    },
+    "answer": "D",
+    "explanation": "Relative speed (same direction) = 12 − 6 = 6 m/s. Time = 264 / 6 = 44 seconds.",
+    "question_hi": "दो साइकिल चालक 264 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में 12 मीटर/सेकंड और 6 मीटर/सेकंड की चाल से एक साथ चलना शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष चाल (एक ही दिशा में) = 12 − 6 = 6 मीटर/सेकंड। समय = 264 / 6 = 44 सेकंड।"
+  },
+  {
+    "id": 170,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 100 m race, A beats B by 50 m. If B runs at 10 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "5.0 seconds",
+      "B": "1 seconds",
+      "C": "5.0 seconds (1)",
+      "D": "10.0 seconds"
+    },
+    "answer": "A",
+    "explanation": "When A finishes 100 m, B covers 50 m. Time taken by B to cover 50 m = 50 / 10 = 5.0 seconds, which is A's finish time.",
+    "question_hi": "100 मीटर की दौड़ में, A, B को 50 मीटर से हराता है। यदि B, 10 मीटर/सेकंड की चाल से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 100 मीटर पूरी करता है, तब B, 50 मीटर तय करता है। B द्वारा 50 मीटर तय करने में लिया गया समय = 50 / 10 = 5.0 सेकंड, जो कि A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 171,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 260 m circular track in opposite directions at 5 m/s and 8 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "15 seconds",
+      "B": "25 seconds",
+      "C": "20 seconds",
+      "D": "40 seconds"
+    },
+    "answer": "C",
+    "explanation": "Relative speed (opposite directions) = 5 + 8 = 13 m/s. Time = 260 / 13 = 20 seconds.",
+    "question_hi": "दो धावक 260 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 5 मीटर/सेकंड और 8 मीटर/सेकंड की चाल से एक साथ दौड़ना शुरू करते हैं। वे कितने समय बाद पहली बार मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष चाल (विपरीत दिशाओं में) = 5 + 8 = 13 मीटर/सेकंड। समय = 260 / 13 = 20 सेकंड।"
+  },
+  {
+    "id": 172,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 176 m circular track in the same direction at 7 m/s and 3 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "54 seconds",
+      "B": "22 seconds",
+      "C": "39 seconds",
+      "D": "44 seconds"
+    },
+    "answer": "D",
+    "explanation": "Relative speed (same direction) = 7 − 3 = 4 m/s. Time = 176 / 4 = 44 seconds.",
+    "question_hi": "दो साइकिल चालक 176 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में 7 मीटर/सेकंड और 3 मीटर/सेकंड की चाल से एक साथ चलना शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष चाल (एक ही दिशा में) = 7 − 3 = 4 मीटर/सेकंड। समय = 176 / 4 = 44 सेकंड।"
+  },
+  {
+    "id": 173,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 500 m race, A beats B by 25 m. If B runs at 5 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "100.0 seconds",
+      "B": "95.0 seconds",
+      "C": "95.0 seconds (1)",
+      "D": "91.0 seconds"
+    },
+    "answer": "B",
+    "explanation": "When A finishes 500 m, B covers 475 m. Time taken by B to cover 475 m = 475 / 5 = 95.0 seconds, which is A's finish time.",
+    "question_hi": "500 मीटर की दौड़ में, A, B को 25 मीटर से हराता है। यदि B, 5 मीटर/सेकंड की चाल से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 500 मीटर पूरी करता है, तब B, 475 मीटर तय करता है। B द्वारा 475 मीटर तय करने में लिया गया समय = 475 / 5 = 95.0 सेकंड, जो कि A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 174,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 507 m circular track in opposite directions at 10 m/s and 3 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "39 seconds",
+      "B": "78 seconds",
+      "C": "44 seconds",
+      "D": "34 seconds"
+    },
+    "answer": "A",
+    "explanation": "Relative speed (opposite directions) = 10 + 3 = 13 m/s. Time = 507 / 13 = 39 seconds.",
+    "question_hi": "दो धावक 507 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 10 मीटर/सेकंड और 3 मीटर/सेकंड की चाल से एक साथ दौड़ना शुरू करते हैं। वे कितने समय बाद पहली बार मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष चाल (विपरीत दिशाओं में) = 10 + 3 = 13 मीटर/सेकंड। समय = 507 / 13 = 39 सेकंड।"
+  },
+  {
+    "id": 175,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 56 m circular track in the same direction at 6 m/s and 4 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "14 seconds",
+      "B": "38 seconds",
+      "C": "23 seconds",
+      "D": "28 seconds"
+    },
+    "answer": "D",
+    "explanation": "Relative speed (same direction) = 6 − 4 = 2 m/s. Time = 56 / 2 = 28 seconds.",
+    "question_hi": "दो साइकिल चालक 56 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से एक ही दिशा में 6 मीटर/सेकंड और 4 मीटर/सेकंड की चाल से एक साथ चलना शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सापेक्ष चाल (एक ही दिशा में) = 6 − 4 = 2 मीटर/सेकंड। समय = 56 / 2 = 28 सेकंड।"
+  },
+  {
+    "id": 176,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 400 m race, A beats B by 40 m. If B runs at 5 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "80.0 seconds",
+      "B": "77.0 seconds",
+      "C": "68.0 seconds",
+      "D": "72.0 seconds"
+    },
+    "answer": "D",
+    "explanation": "When A finishes 400 m, B covers 360 m. Time taken by B to cover 360 m = 360 / 5 = 72.0 seconds, which is A's finish time.",
+    "question_hi": "400 मीटर की दौड़ में, A, B को 40 मीटर से हराता है। यदि B, 5 मीटर/सेकंड की गति से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 400 मीटर पूरी करता है, तब B, 360 मीटर तय करता है। B द्वारा 360 मीटर तय करने में लिया गया समय = 360 / 5 = 72.0 सेकंड, जो कि A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 177,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 204 m circular track in opposite directions at 8 m/s and 9 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "12 seconds",
+      "B": "17 seconds",
+      "C": "24 seconds",
+      "D": "7 seconds"
+    },
+    "answer": "A",
+    "explanation": "Relative speed (opposite directions) = 8 + 9 = 17 m/s. Time = 204 / 17 = 12 seconds.",
+    "question_hi": "दो धावक 204 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 8 मीटर/सेकंड और 9 मीटर/सेकंड की गति से एक साथ दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "आपेक्षित गति (विपरीत दिशाएँ) = 8 + 9 = 17 मीटर/सेकंड। समय = 204 / 17 = 12 सेकंड।"
+  },
+  {
+    "id": 178,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 240 m circular track in the same direction at 14 m/s and 9 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "48 seconds",
+      "B": "24 seconds",
+      "C": "43 seconds",
+      "D": "58 seconds"
+    },
+    "answer": "A",
+    "explanation": "Relative speed (same direction) = 14 − 9 = 5 m/s. Time = 240 / 5 = 48 seconds.",
+    "question_hi": "दो साइकिल चालक 240 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से समान दिशा में 14 मीटर/सेकंड और 9 मीटर/सेकंड की गति से एक साथ चलना शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "आपेक्षित गति (समान दिशा) = 14 − 9 = 5 मीटर/सेकंड। समय = 240 / 5 = 48 सेकंड।"
+  },
+  {
+    "id": 179,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 200 m race, A beats B by 20 m. If B runs at 4 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "45.0 seconds",
+      "B": "41.0 seconds",
+      "C": "50.0 seconds",
+      "D": "45.0 seconds (1)"
+    },
+    "answer": "A",
+    "explanation": "When A finishes 200 m, B covers 180 m. Time taken by B to cover 180 m = 180 / 4 = 45.0 seconds, which is A's finish time.",
+    "question_hi": "200 मीटर की दौड़ में, A, B को 20 मीटर से हराता है। यदि B, 4 मीटर/सेकंड की गति से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 200 मीटर पूरी करता है, तब B, 180 मीटर तय करता है। B द्वारा 180 मीटर तय करने में लिया गया समय = 180 / 4 = 45.0 सेकंड, जो कि A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 180,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 252 m circular track in opposite directions at 6 m/s and 6 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "21 seconds",
+      "B": "16 seconds",
+      "C": "26 seconds",
+      "D": "42 seconds"
+    },
+    "answer": "A",
+    "explanation": "Relative speed (opposite directions) = 6 + 6 = 12 m/s. Time = 252 / 12 = 21 seconds.",
+    "question_hi": "दो धावक 252 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 6 मीटर/सेकंड और 6 मीटर/सेकंड की गति से एक साथ दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "आपेक्षित गति (विपरीत दिशाएँ) = 6 + 6 = 12 मीटर/सेकंड। समय = 252 / 12 = 21 सेकंड।"
+  },
+  {
+    "id": 181,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 177 m circular track in the same direction at 10 m/s and 7 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "59 seconds",
+      "B": "54 seconds",
+      "C": "69 seconds",
+      "D": "29 seconds"
+    },
+    "answer": "A",
+    "explanation": "Relative speed (same direction) = 10 − 7 = 3 m/s. Time = 177 / 3 = 59 seconds.",
+    "question_hi": "दो साइकिल चालक 177 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से समान दिशा में 10 मीटर/सेकंड और 7 मीटर/सेकंड की गति से एक साथ चलना शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "आपेक्षित गति (समान दिशा) = 10 − 7 = 3 मीटर/सेकंड। समय = 177 / 3 = 59 सेकंड।"
+  },
+  {
+    "id": 182,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 100 m race, A beats B by 25 m. If B runs at 4 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "18.75 seconds",
+      "B": "23.75 seconds",
+      "C": "14.75 seconds",
+      "D": "25.0 seconds"
+    },
+    "answer": "A",
+    "explanation": "When A finishes 100 m, B covers 75 m. Time taken by B to cover 75 m = 75 / 4 = 18.75 seconds, which is A's finish time.",
+    "question_hi": "100 मीटर की दौड़ में, A, B को 25 मीटर से हराता है। यदि B, 4 मीटर/सेकंड की गति से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 100 मीटर पूरी करता है, तब B, 75 मीटर तय करता है। B द्वारा 75 मीटर तय करने में लिया गया समय = 75 / 4 = 18.75 सेकंड, जो कि A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 183,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 342 m circular track in opposite directions at 4 m/s and 5 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "33 seconds",
+      "B": "43 seconds",
+      "C": "38 seconds",
+      "D": "76 seconds"
+    },
+    "answer": "C",
+    "explanation": "Relative speed (opposite directions) = 4 + 5 = 9 m/s. Time = 342 / 9 = 38 seconds.",
+    "question_hi": "दो धावक 342 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 4 मीटर/सेकंड और 5 मीटर/सेकंड की गति से एक साथ दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "आपेक्षित गति (विपरीत दिशाएँ) = 4 + 5 = 9 मीटर/सेकंड। समय = 342 / 9 = 38 सेकंड।"
+  },
+  {
+    "id": 184,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 88 m circular track in the same direction at 13 m/s and 9 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "17 seconds",
+      "B": "22 seconds",
+      "C": "32 seconds",
+      "D": "11 seconds"
+    },
+    "answer": "B",
+    "explanation": "Relative speed (same direction) = 13 − 9 = 4 m/s. Time = 88 / 4 = 22 seconds.",
+    "question_hi": "दो साइकिल चालक 88 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से समान दिशा में 13 मीटर/सेकंड और 9 मीटर/सेकंड की गति से एक साथ चलना शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "आपेक्षित गति (समान दिशा) = 13 − 9 = 4 मीटर/सेकंड। समय = 88 / 4 = 22 सेकंड।"
+  },
+  {
+    "id": 185,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 500 m race, A beats B by 25 m. If B runs at 10 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "50.0 seconds",
+      "B": "52.5 seconds",
+      "C": "43.5 seconds",
+      "D": "47.5 seconds"
+    },
+    "answer": "D",
+    "explanation": "When A finishes 500 m, B covers 475 m. Time taken by B to cover 475 m = 475 / 10 = 47.5 seconds, which is A's finish time.",
+    "question_hi": "500 मीटर की दौड़ में, A, B को 25 मीटर से हराता है। यदि B, 10 मीटर/सेकंड की गति से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 500 मीटर पूरी करता है, तब B, 475 मीटर तय करता है। B द्वारा 475 मीटर तय करने में लिया गया समय = 475 / 10 = 47.5 सेकंड, जो कि A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 186,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 512 m circular track in opposite directions at 7 m/s and 9 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "32 seconds",
+      "B": "64 seconds",
+      "C": "27 seconds",
+      "D": "37 seconds"
+    },
+    "answer": "A",
+    "explanation": "Relative speed (opposite directions) = 7 + 9 = 16 m/s. Time = 512 / 16 = 32 seconds.",
+    "question_hi": "दो धावक 512 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 7 मीटर/सेकंड और 9 मीटर/सेकंड की गति से एक साथ दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "आपेक्षित गति (विपरीत दिशाएँ) = 7 + 9 = 16 मीटर/सेकंड। समय = 512 / 16 = 32 सेकंड।"
+  },
+  {
+    "id": 187,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 112 m circular track in the same direction at 8 m/s and 4 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "14 seconds",
+      "B": "28 seconds",
+      "C": "23 seconds",
+      "D": "38 seconds"
+    },
+    "answer": "B",
+    "explanation": "Relative speed (same direction) = 8 − 4 = 4 m/s. Time = 112 / 4 = 28 seconds.",
+    "question_hi": "दो साइकिल चालक 112 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से समान दिशा में 8 मीटर/सेकंड और 4 मीटर/सेकंड की गति से एक साथ चलना शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "आपेक्षित गति (समान दिशा) = 8 − 4 = 4 मीटर/सेकंड। समय = 112 / 4 = 28 सेकंड।"
+  },
+  {
+    "id": 188,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 400 m race, A beats B by 40 m. If B runs at 4 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "86.0 seconds",
+      "B": "90.0 seconds",
+      "C": "100.0 seconds",
+      "D": "95.0 seconds"
+    },
+    "answer": "B",
+    "explanation": "When A finishes 400 m, B covers 360 m. Time taken by B to cover 360 m = 360 / 4 = 90.0 seconds, which is A's finish time.",
+    "question_hi": "400 मीटर की दौड़ में, A, B को 40 मीटर से हराता है। यदि B, 4 मीटर/सेकंड की गति से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 400 मीटर पूरी करता है, तब B, 360 मीटर तय करता है। B द्वारा 360 मीटर तय करने में लिया गया समय = 360 / 4 = 90.0 सेकंड, जो कि A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 189,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 483 m circular track in opposite directions at 11 m/s and 10 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "23 seconds",
+      "B": "18 seconds",
+      "C": "28 seconds",
+      "D": "46 seconds"
+    },
+    "answer": "A",
+    "explanation": "Relative speed (opposite directions) = 11 + 10 = 21 m/s. Time = 483 / 21 = 23 seconds.",
+    "question_hi": "दो धावक 483 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 11 मीटर/सेकंड और 10 मीटर/सेकंड की गति से एक साथ दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "आपेक्षित गति (विपरीत दिशाएँ) = 11 + 10 = 21 मीटर/सेकंड। समय = 483 / 21 = 23 सेकंड।"
+  },
+  {
+    "id": 190,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 252 m circular track in the same direction at 15 m/s and 9 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "52 seconds",
+      "B": "21 seconds",
+      "C": "42 seconds",
+      "D": "37 seconds"
+    },
+    "answer": "C",
+    "explanation": "Relative speed (same direction) = 15 − 9 = 6 m/s. Time = 252 / 6 = 42 seconds.",
+    "question_hi": "दो साइकिल चालक 252 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से समान दिशा में 15 मीटर/सेकंड और 9 मीटर/सेकंड की गति से एक साथ चलना शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "आपेक्षित गति (समान दिशा) = 15 − 9 = 6 मीटर/सेकंड। समय = 252 / 6 = 42 सेकंड।"
+  },
+  {
+    "id": 191,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 500 m race, A beats B by 50 m. If B runs at 8 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "52.25 seconds",
+      "B": "56.25 seconds",
+      "C": "61.25 seconds",
+      "D": "62.5 seconds"
+    },
+    "answer": "B",
+    "explanation": "When A finishes 500 m, B covers 450 m. Time taken by B to cover 450 m = 450 / 8 = 56.25 seconds, which is A's finish time.",
+    "question_hi": "500 मीटर की दौड़ में, A, B को 50 मीटर से हराता है। यदि B, 8 मीटर/सेकंड की गति से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 500 मीटर पूरी करता है, तब B, 450 मीटर तय करता है। B द्वारा 450 मीटर तय करने में लिया गया समय = 450 / 8 = 56.25 सेकंड, जो कि A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 192,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 462 m circular track in opposite directions at 12 m/s and 9 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "22 seconds",
+      "B": "27 seconds",
+      "C": "44 seconds",
+      "D": "17 seconds"
+    },
+    "answer": "A",
+    "explanation": "Relative speed (opposite directions) = 12 + 9 = 21 m/s. Time = 462 / 21 = 22 seconds.",
+    "question_hi": "दो धावक 462 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 12 मीटर/सेकंड और 9 मीटर/सेकंड की गति से एक साथ दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "आपेक्षित गति (विपरीत दिशाएँ) = 12 + 9 = 21 मीटर/सेकंड। समय = 462 / 21 = 22 सेकंड।"
+  },
+  {
+    "id": 193,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 236 m circular track in the same direction at 12 m/s and 8 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "69 seconds",
+      "B": "54 seconds",
+      "C": "29 seconds",
+      "D": "59 seconds"
+    },
+    "answer": "D",
+    "explanation": "Relative speed (same direction) = 12 − 8 = 4 m/s. Time = 236 / 4 = 59 seconds.",
+    "question_hi": "दो साइकिल चालक 236 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से समान दिशा में 12 मीटर/सेकंड और 8 मीटर/सेकंड की गति से एक साथ चलना शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "आपेक्षित गति (समान दिशा) = 12 − 8 = 4 मीटर/सेकंड। समय = 236 / 4 = 59 सेकंड।"
+  },
+  {
+    "id": 194,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 100 m race, A beats B by 20 m. If B runs at 10 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "13.0 seconds",
+      "B": "4.0 seconds",
+      "C": "10.0 seconds",
+      "D": "8.0 seconds"
+    },
+    "answer": "D",
+    "explanation": "When A finishes 100 m, B covers 80 m. Time taken by B to cover 80 m = 80 / 10 = 8.0 seconds, which is A's finish time.",
+    "question_hi": "100 मीटर की दौड़ में, A, B को 20 मीटर से हराता है। यदि B, 10 मीटर/सेकंड की गति से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 100 मीटर पूरी करता है, तब B, 80 मीटर तय करता है। B द्वारा 80 मीटर तय करने में लिया गया समय = 80 / 10 = 8.0 सेकंड, जो कि A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 195,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 434 m circular track in opposite directions at 11 m/s and 3 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "62 seconds",
+      "B": "31 seconds",
+      "C": "36 seconds",
+      "D": "26 seconds"
+    },
+    "answer": "B",
+    "explanation": "Relative speed (opposite directions) = 11 + 3 = 14 m/s. Time = 434 / 14 = 31 seconds.",
+    "question_hi": "दो धावक 434 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 11 मीटर/सेकंड और 3 मीटर/सेकंड की गति से एक साथ दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "आपेक्षित गति (विपरीत दिशाएँ) = 11 + 3 = 14 मीटर/सेकंड। समय = 434 / 14 = 31 सेकंड।"
+  },
+  {
+    "id": 196,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 250 m circular track in the same direction at 9 m/s and 4 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "60 seconds",
+      "B": "45 seconds",
+      "C": "50 seconds",
+      "D": "25 seconds"
+    },
+    "answer": "C",
+    "explanation": "Relative speed (same direction) = 9 − 4 = 5 m/s. Time = 250 / 5 = 50 seconds.",
+    "question_hi": "दो साइकिल चालक 250 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से समान दिशा में 9 मीटर/सेकंड और 4 मीटर/सेकंड की गति से एक साथ चलना शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "आपेक्षित गति (समान दिशा) = 9 − 4 = 5 मीटर/सेकंड। समय = 250 / 5 = 50 सेकंड।"
+  },
+  {
+    "id": 197,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 500 m race, A beats B by 20 m. If B runs at 8 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "60.0 seconds",
+      "B": "65.0 seconds",
+      "C": "62.5 seconds",
+      "D": "56.0 seconds"
+    },
+    "answer": "A",
+    "explanation": "When A finishes 500 m, B covers 480 m. Time taken by B to cover 480 m = 480 / 8 = 60.0 seconds, which is A's finish time.",
+    "question_hi": "500 मीटर की दौड़ में, A, B को 20 मीटर से हराता है। यदि B, 8 मीटर/सेकंड की गति से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 500 मीटर पूरी करता है, तब B, 480 मीटर तय करता है। B द्वारा 480 मीटर तय करने में लिया गया समय = 480 / 8 = 60.0 सेकंड, जो कि A का दौड़ पूरा करने का समय है।"
+  },
+  {
+    "id": 198,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two runners start simultaneously from the same point on a 420 m circular track in opposite directions at 4 m/s and 8 m/s. After how much time will they meet for the first time?",
+    "options": {
+      "A": "35 seconds",
+      "B": "70 seconds",
+      "C": "30 seconds",
+      "D": "40 seconds"
+    },
+    "answer": "A",
+    "explanation": "Relative speed (opposite directions) = 4 + 8 = 12 m/s. Time = 420 / 12 = 35 seconds.",
+    "question_hi": "दो धावक 420 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से विपरीत दिशाओं में 4 मीटर/सेकंड और 8 मीटर/सेकंड की गति से एक साथ दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "आपेक्षित गति (विपरीत दिशाएँ) = 4 + 8 = 12 मीटर/सेकंड। समय = 420 / 12 = 35 सेकंड।"
+  },
+  {
+    "id": 199,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "Two cyclists start together from the same point on a 136 m circular track in the same direction at 9 m/s and 5 m/s. When will they meet for the first time?",
+    "options": {
+      "A": "44 seconds",
+      "B": "34 seconds",
+      "C": "29 seconds",
+      "D": "17 seconds"
+    },
+    "answer": "B",
+    "explanation": "Relative speed (same direction) = 9 − 5 = 4 m/s. Time = 136 / 4 = 34 seconds.",
+    "question_hi": "दो साइकिल चालक 136 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से समान दिशा में 9 मीटर/सेकंड और 5 मीटर/सेकंड की गति से एक साथ चलना शुरू करते हैं। वे पहली बार कब मिलेंगे?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "आपेक्षित गति (समान दिशा) = 9 − 5 = 4 मीटर/सेकंड। समय = 136 / 4 = 34 सेकंड।"
+  },
+  {
+    "id": 200,
+    "section": "Quantitative Aptitude",
+    "topic": "Races & Circular Track Motion",
+    "question": "In a 100 m race, A beats B by 50 m. If B runs at 4 m/s, how much time does A take to complete the race?",
+    "options": {
+      "A": "25.0 seconds",
+      "B": "17.5 seconds",
+      "C": "8.5 seconds",
+      "D": "12.5 seconds"
+    },
+    "answer": "D",
+    "explanation": "When A finishes 100 m, B covers 50 m. Time taken by B to cover 50 m = 50 / 4 = 12.5 seconds, which is A's finish time.",
+    "question_hi": "100 मीटर की दौड़ में, A, B को 50 मीटर से हराता है। यदि B, 4 मीटर/सेकंड की गति से दौड़ता है, तो A को दौड़ पूरी करने में कितना समय लगता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जब A, 100 मीटर पूरी करता है, तब B, 50 मीटर तय करता है। B द्वारा 50 मीटर तय करने में लिया गया समय = 50 / 4 = 12.5 सेकंड, जो कि A का दौड़ पूरा करने का समय है।"
+  }
+]

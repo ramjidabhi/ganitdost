@@ -1,0 +1,4002 @@
+[
+  {
+    "id": 1,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 2. Marvel, 5. Matrix, 1. Market, 4. Match, 3. Master",
+    "options": {
+      "A": "2, 1, 3, 4, 5",
+      "B": "1, 2, 3, 5, 4",
+      "C": "5, 4, 3, 2, 1",
+      "D": "1, 2, 3, 4, 5"
+    },
+    "answer": "D",
+    "explanation": "Sorting alphabetically gives: Market, Marvel, Master, Match, Matrix, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 2. Marvel, 5. Matrix, 1. Market, 4. Match, 3. Master",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णानुक्रम में व्यवस्थित करने पर: Market, Marvel, Master, Match, Matrix, जो 1, 2, 3, 4, 5 के क्रम से मेल खाता है।"
+  },
+  {
+    "id": 2,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 2. Manufacturing, 3. Packaging, 4. Distribution, 5. Retail, 1. Raw Material",
+    "options": {
+      "A": "1, 2, 3, 4, 5",
+      "B": "2, 1, 3, 4, 5",
+      "C": "1, 2, 3, 5, 4",
+      "D": "5, 4, 3, 2, 1"
+    },
+    "answer": "A",
+    "explanation": "Standard supply-chain sequence. Correct order: Raw Material -> Manufacturing -> Packaging -> Distribution -> Retail (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 2. Manufacturing, 3. Packaging, 4. Distribution, 5. Retail, 1. Raw Material",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "मानक आपूर्ति-श्रृंखला क्रम। सही क्रम: Raw Material -> Manufacturing -> Packaging -> Distribution -> Retail (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 3,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'PREPARATION' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "RATION",
+      "B": "PARTNER",
+      "C": "PARENT",
+      "D": "REPEAT"
+    },
+    "answer": "B",
+    "explanation": "Checking letter availability in 'PREPARATION': 'PARTNER' requires a letter (or frequency) not present in 'PREPARATION'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'PREPARATION' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है (प्रत्येक अक्षर का उपयोग उतनी ही बार किया जा सकता है जितनी बार वह शब्द में आता है)?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'PREPARATION' में अक्षरों की उपलब्धता की जाँच करने पर: 'PARTNER' के लिए एक ऐसे अक्षर (या आवृत्ति) की आवश्यकता होती है जो 'PREPARATION' में मौजूद नहीं है।"
+  },
+  {
+    "id": 4,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 5. Platform, 2. Plant, 3. Plastic, 4. Plate, 1. Planet",
+    "options": {
+      "A": "5, 4, 3, 2, 1",
+      "B": "1, 2, 3, 5, 4",
+      "C": "1, 2, 3, 4, 5",
+      "D": "2, 1, 3, 4, 5"
+    },
+    "answer": "C",
+    "explanation": "Sorting alphabetically gives: Planet, Plant, Plastic, Plate, Platform, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 5. Platform, 2. Plant, 3. Plastic, 4. Plate, 1. Planet",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णानुक्रम में व्यवस्थित करने पर: Planet, Plant, Plastic, Plate, Platform, जो 1, 2, 3, 4, 5 के क्रम से मेल खाता है।"
+  },
+  {
+    "id": 5,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 3. Door, 2. Lock, 1. Key, 5. Switch On, 4. Room",
+    "options": {
+      "A": "5, 4, 3, 2, 1",
+      "B": "1, 2, 3, 5, 4",
+      "C": "2, 1, 3, 4, 5",
+      "D": "1, 2, 3, 4, 5"
+    },
+    "answer": "D",
+    "explanation": "Logical order of entering a room. Correct order: Key -> Lock -> Door -> Room -> Switch On (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 3. Door, 2. Lock, 1. Key, 5. Switch On, 4. Room",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "कमरे में प्रवेश करने का तार्किक क्रम। सही क्रम: Key -> Lock -> Door -> Room -> Switch On (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 6,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'ARCHITECTURE' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "REACT",
+      "B": "CREATE",
+      "C": "TEACHER",
+      "D": "CHART"
+    },
+    "answer": "C",
+    "explanation": "Checking letter availability in 'ARCHITECTURE': 'TEACHER' requires a letter (or frequency) not present in 'ARCHITECTURE'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'ARCHITECTURE' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है (प्रत्येक अक्षर का उपयोग उतनी ही बार किया जा सकता है जितनी बार वह शब्द में आता है)?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'ARCHITECTURE' में अक्षरों की उपलब्धता की जाँच करने पर: 'TEACHER' के लिए एक ऐसे अक्षर (या आवृत्ति) की आवश्यकता होती है जो 'ARCHITECTURE' में मौजूद नहीं है।"
+  },
+  {
+    "id": 7,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 3. Brisk, 4. Broad, 5. Broken, 1. Bright, 2. Bring",
+    "options": {
+      "A": "5, 4, 3, 2, 1",
+      "B": "1, 2, 3, 4, 5",
+      "C": "2, 1, 3, 4, 5",
+      "D": "1, 2, 3, 5, 4"
+    },
+    "answer": "B",
+    "explanation": "Sorting alphabetically gives: Bright, Bring, Brisk, Broad, Broken, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 3. Brisk, 4. Broad, 5. Broken, 1. Bright, 2. Bring",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णानुक्रम में व्यवस्थित करने पर: Bright, Bring, Brisk, Broad, Broken, जो 1, 2, 3, 4, 5 के क्रम से मेल खाता है।"
+  },
+  {
+    "id": 8,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 4. Fruit, 5. Harvest, 1. Seed, 2. Plant, 3. Flower",
+    "options": {
+      "A": "1, 2, 3, 5, 4",
+      "B": "5, 4, 3, 2, 1",
+      "C": "2, 1, 3, 4, 5",
+      "D": "1, 2, 3, 4, 5"
+    },
+    "answer": "D",
+    "explanation": "Natural growth cycle from planting a seed to harvesting. Correct order: Seed -> Plant -> Flower -> Fruit -> Harvest (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 4. Fruit, 5. Harvest, 1. Seed, 2. Plant, 3. Flower",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "बीज बोने से लेकर कटाई तक का प्राकृतिक विकास चक्र। सही क्रम: Seed -> Plant -> Flower -> Fruit -> Harvest (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 9,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'ARCHITECTURE' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "CHART",
+      "B": "REACT",
+      "C": "TEACHER",
+      "D": "CREATE"
+    },
+    "answer": "C",
+    "explanation": "Checking letter availability in 'ARCHITECTURE': 'TEACHER' requires a letter (or frequency) not present in 'ARCHITECTURE'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'ARCHITECTURE' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है (प्रत्येक अक्षर का उपयोग उतनी ही बार किया जा सकता है जितनी बार वह शब्द में आता है)?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'ARCHITECTURE' में अक्षरों की उपलब्धता की जाँच करने पर: 'TEACHER' के लिए एक ऐसे अक्षर (या आवृत्ति) की आवश्यकता होती है जो 'ARCHITECTURE' में मौजूद नहीं है।"
+  },
+  {
+    "id": 10,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 3. Crest, 4. Crew, 2. Credit, 1. Create, 5. Cricket",
+    "options": {
+      "A": "1, 2, 3, 4, 5",
+      "B": "5, 4, 3, 2, 1",
+      "C": "2, 1, 3, 4, 5",
+      "D": "1, 2, 3, 5, 4"
+    },
+    "answer": "A",
+    "explanation": "Sorting alphabetically gives: Create, Credit, Crest, Crew, Cricket, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 3. Crest, 4. Crew, 2. Credit, 1. Create, 5. Cricket",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णानुक्रम में व्यवस्थित करने पर: Create, Credit, Crest, Crew, Cricket, जो 1, 2, 3, 4, 5 के क्रम से मेल खाता है।"
+  },
+  {
+    "id": 11,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 2. Taluka, 3. District, 4. State, 5. Country, 1. Village",
+    "options": {
+      "A": "5, 4, 3, 2, 1",
+      "B": "1, 2, 3, 5, 4",
+      "C": "1, 2, 3, 4, 5",
+      "D": "2, 1, 3, 4, 5"
+    },
+    "answer": "C",
+    "explanation": "Ascending order of administrative hierarchy. Correct order: Village -> Taluka -> District -> State -> Country (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 2. Taluka, 3. District, 4. State, 5. Country, 1. Village",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "प्रशासनिक पदानुक्रम का आरोही क्रम। सही क्रम: Village -> Taluka -> District -> State -> Country (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 12,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'ADMINISTRATION' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "RATION",
+      "B": "MINISTER",
+      "C": "STRAIN",
+      "D": "STATION"
+    },
+    "answer": "B",
+    "explanation": "Checking letter availability in 'ADMINISTRATION': 'MINISTER' requires a letter (or frequency) not present in 'ADMINISTRATION'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'ADMINISTRATION' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है (प्रत्येक अक्षर का उपयोग उतनी ही बार किया जा सकता है जितनी बार वह शब्द में आता है)?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'ADMINISTRATION' में अक्षरों की उपलब्धता की जाँच करने पर: 'MINISTER' के लिए एक ऐसे अक्षर (या आवृत्ति) की आवश्यकता होती है जो 'ADMINISTRATION' में मौजूद नहीं है।"
+  },
+  {
+    "id": 13,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 2. Credit, 5. Cricket, 3. Crest, 1. Create, 4. Crew",
+    "options": {
+      "A": "1, 2, 3, 4, 5",
+      "B": "2, 1, 3, 4, 5",
+      "C": "1, 2, 3, 5, 4",
+      "D": "5, 4, 3, 2, 1"
+    },
+    "answer": "A",
+    "explanation": "Sorting alphabetically gives: Create, Credit, Crest, Crew, Cricket, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 2. Credit, 5. Cricket, 3. Crest, 1. Create, 4. Crew",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णानुक्रम में व्यवस्थित करने पर: Create, Credit, Crest, Crew, Cricket, जो 1, 2, 3, 4, 5 के क्रम से मेल खाता है।"
+  },
+  {
+    "id": 14,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 5. Appointment, 1. Application, 3. Interview, 2. Exam, 4. Selection",
+    "options": {
+      "A": "5, 4, 3, 2, 1",
+      "B": "1, 2, 3, 4, 5",
+      "C": "1, 2, 3, 5, 4",
+      "D": "2, 1, 3, 4, 5"
+    },
+    "answer": "B",
+    "explanation": "Standard chronological recruitment process. Correct order: Application -> Exam -> Interview -> Selection -> Appointment (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 5. Appointment, 1. Application, 3. Interview, 2. Exam, 4. Selection",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "मानक कालानुक्रमिक भर्ती प्रक्रिया। सही क्रम: Application -> Exam -> Interview -> Selection -> Appointment (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 15,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'ADMINISTRATION' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "MINISTER",
+      "B": "RATION",
+      "C": "STATION",
+      "D": "STRAIN"
+    },
+    "answer": "A",
+    "explanation": "Checking letter availability in 'ADMINISTRATION': 'MINISTER' requires a letter (or frequency) not present in 'ADMINISTRATION'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'ADMINISTRATION' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है (प्रत्येक अक्षर का उपयोग उतनी ही बार किया जा सकता है जितनी बार वह शब्द में आता है)?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'ADMINISTRATION' में अक्षरों की उपलब्धता की जाँच करने पर: 'MINISTER' के लिए एक ऐसे अक्षर (या आवृत्ति) की आवश्यकता होती है जो 'ADMINISTRATION' में मौजूद नहीं है।"
+  },
+  {
+    "id": 16,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 2. Mandate, 3. Manner, 1. Manage, 5. Manual, 4. Mansion",
+    "options": {
+      "A": "1, 2, 3, 5, 4",
+      "B": "1, 2, 3, 4, 5",
+      "C": "5, 4, 3, 2, 1",
+      "D": "2, 1, 3, 4, 5"
+    },
+    "answer": "B",
+    "explanation": "Sorting alphabetically gives: Manage, Mandate, Manner, Mansion, Manual, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 2. Mandate, 3. Manner, 1. Manage, 5. Manual, 4. Mansion",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णानुक्रम में व्यवस्थित करने पर: Manage, Mandate, Manner, Mansion, Manual, जो 1, 2, 3, 4, 5 के क्रम से मेल खाता है।"
+  },
+  {
+    "id": 17,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 1. Application, 5. Appointment, 4. Selection, 3. Interview, 2. Exam",
+    "options": {
+      "A": "1, 2, 3, 4, 5",
+      "B": "1, 2, 3, 5, 4",
+      "C": "2, 1, 3, 4, 5",
+      "D": "5, 4, 3, 2, 1"
+    },
+    "answer": "A",
+    "explanation": "Standard chronological recruitment process. Correct order: Application -> Exam -> Interview -> Selection -> Appointment (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 1. Application, 5. Appointment, 4. Selection, 3. Interview, 2. Exam",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "मानक कालानुक्रमिक भर्ती प्रक्रिया। सही क्रम: Application -> Exam -> Interview -> Selection -> Appointment (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 18,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'ENVIRONMENT' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "MENTOR",
+      "B": "ENTER",
+      "C": "MOVEMENT",
+      "D": "MINOR"
+    },
+    "answer": "C",
+    "explanation": "Checking letter availability in 'ENVIRONMENT': 'MOVEMENT' requires a letter (or frequency) not present in 'ENVIRONMENT'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'ENVIRONMENT' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है (प्रत्येक अक्षर का उपयोग उतनी ही बार किया जा सकता है जितनी बार वह शब्द में आता है)?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'ENVIRONMENT' में अक्षरों की उपलब्धता की जाँच करने पर: 'MOVEMENT' के लिए एक ऐसे अक्षर (या आवृत्ति) की आवश्यकता होती है जो 'ENVIRONMENT' में मौजूद नहीं है।"
+  },
+  {
+    "id": 19,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 3. Nature, 1. Nation, 5. Navigate, 4. Naval, 2. Native",
+    "options": {
+      "A": "1, 2, 3, 4, 5",
+      "B": "2, 1, 3, 4, 5",
+      "C": "1, 2, 3, 5, 4",
+      "D": "5, 4, 3, 2, 1"
+    },
+    "answer": "A",
+    "explanation": "Sorting alphabetically gives: Nation, Native, Nature, Naval, Navigate, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 3. Nature, 1. Nation, 5. Navigate, 4. Naval, 2. Native",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णानुक्रम में व्यवस्थित करने पर: Nation, Native, Nature, Naval, Navigate, जो 1, 2, 3, 4, 5 के क्रम से मेल खाता है।"
+  },
+  {
+    "id": 20,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 5. Recovery, 3. Prescription, 2. Diagnosis, 1. Consultation, 4. Medicine",
+    "options": {
+      "A": "1, 2, 3, 4, 5",
+      "B": "1, 2, 3, 5, 4",
+      "C": "5, 4, 3, 2, 1",
+      "D": "2, 1, 3, 4, 5"
+    },
+    "answer": "A",
+    "explanation": "Logical sequence of medical treatment. Correct order: Consultation -> Diagnosis -> Prescription -> Medicine -> Recovery (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 5. Recovery, 3. Prescription, 2. Diagnosis, 1. Consultation, 4. Medicine",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "चिकित्सीय उपचार का तार्किक क्रम। सही क्रम: Consultation -> Diagnosis -> Prescription -> Medicine -> Recovery (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 21,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'EXAMINATION' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "ANIMATE",
+      "B": "TAXI",
+      "C": "MOTION",
+      "D": "NATION"
+    },
+    "answer": "A",
+    "explanation": "Checking letter availability in 'EXAMINATION': 'ANIMATE' requires a letter (or frequency) not present in 'EXAMINATION'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'EXAMINATION' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है (प्रत्येक अक्षर का उपयोग उतनी ही बार किया जा सकता है जितनी बार वह शब्द में आता है)?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'EXAMINATION' में अक्षरों की उपलब्धता की जाँच करने पर: 'ANIMATE' के लिए एक ऐसे अक्षर (या आवृत्ति) की आवश्यकता होती है जो 'EXAMINATION' में मौजूद नहीं है।"
+  },
+  {
+    "id": 22,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 3. Manner, 2. Mandate, 4. Mansion, 5. Manual, 1. Manage",
+    "options": {
+      "A": "5, 4, 3, 2, 1",
+      "B": "1, 2, 3, 5, 4",
+      "C": "2, 1, 3, 4, 5",
+      "D": "1, 2, 3, 4, 5"
+    },
+    "answer": "D",
+    "explanation": "Sorting alphabetically gives: Manage, Mandate, Manner, Mansion, Manual, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 3. Manner, 2. Mandate, 4. Mansion, 5. Manual, 1. Manage",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णानुक्रम में व्यवस्थित करने पर: Manage, Mandate, Manner, Mansion, Manual, जो 1, 2, 3, 4, 5 के क्रम से मेल खाता है।"
+  },
+  {
+    "id": 23,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 4. State, 2. Taluka, 3. District, 1. Village, 5. Country",
+    "options": {
+      "A": "5, 4, 3, 2, 1",
+      "B": "2, 1, 3, 4, 5",
+      "C": "1, 2, 3, 5, 4",
+      "D": "1, 2, 3, 4, 5"
+    },
+    "answer": "D",
+    "explanation": "Ascending order of administrative hierarchy. Correct order: Village -> Taluka -> District -> State -> Country (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 4. State, 2. Taluka, 3. District, 1. Village, 5. Country",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "प्रशासनिक पदानुक्रम का आरोही क्रम। सही क्रम: Village -> Taluka -> District -> State -> Country (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 24,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'PREPARATION' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "RATION",
+      "B": "PARTNER",
+      "C": "PARENT",
+      "D": "REPEAT"
+    },
+    "answer": "B",
+    "explanation": "Checking letter availability in 'PREPARATION': 'PARTNER' requires a letter (or frequency) not present in 'PREPARATION'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'PREPARATION' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है (प्रत्येक अक्षर का उपयोग उतनी ही बार किया जा सकता है जितनी बार वह शब्द में आता है)?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'PREPARATION' में अक्षरों की उपलब्धता की जाँच करने पर: 'PARTNER' के लिए एक ऐसे अक्षर (या आवृत्ति) की आवश्यकता होती है जो 'PREPARATION' में मौजूद नहीं है।"
+  },
+  {
+    "id": 25,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 4. Broad, 1. Bright, 2. Bring, 3. Brisk, 5. Broken",
+    "options": {
+      "A": "2, 1, 3, 4, 5",
+      "B": "5, 4, 3, 2, 1",
+      "C": "1, 2, 3, 4, 5",
+      "D": "1, 2, 3, 5, 4"
+    },
+    "answer": "C",
+    "explanation": "Sorting alphabetically gives: Bright, Bring, Brisk, Broad, Broken, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 4. Broad, 1. Bright, 2. Bring, 3. Brisk, 5. Broken",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णानुक्रम में व्यवस्थित करने पर: Bright, Bring, Brisk, Broad, Broken, जो 1, 2, 3, 4, 5 के क्रम से मेल खाता है।"
+  },
+  {
+    "id": 26,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 5. Switch On, 2. Lock, 4. Room, 3. Door, 1. Key",
+    "options": {
+      "A": "2, 1, 3, 4, 5",
+      "B": "5, 4, 3, 2, 1",
+      "C": "1, 2, 3, 5, 4",
+      "D": "1, 2, 3, 4, 5"
+    },
+    "answer": "D",
+    "explanation": "Logical order of entering a room. Correct order: Key -> Lock -> Door -> Room -> Switch On (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 5. स्विच ऑन, 2. ताला, 4. कमरा, 3. दरवाजा, 1. चाबी",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "कमरे में प्रवेश करने का तार्किक क्रम। सही क्रम: चाबी -> ताला -> दरवाजा -> कमरा -> स्विच ऑन (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 27,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'ENVIRONMENT' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "MINOR",
+      "B": "MENTOR",
+      "C": "ENTER",
+      "D": "MOVEMENT"
+    },
+    "answer": "D",
+    "explanation": "Checking letter availability in 'ENVIRONMENT': 'MOVEMENT' requires a letter (or frequency) not present in 'ENVIRONMENT'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'ENVIRONMENT' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है (प्रत्येक अक्षर का उपयोग उतनी ही बार किया जा सकता है जितनी बार वह शब्द में आता है)?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'ENVIRONMENT' में अक्षरों की उपलब्धता की जाँच: 'MOVEMENT' के लिए ऐसे अक्षर (या आवृत्ति) की आवश्यकता होती है जो 'ENVIRONMENT' में मौजूद नहीं है।"
+  },
+  {
+    "id": 28,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 1. Prepare, 5. Pretend, 4. Press, 3. Preserve, 2. Present",
+    "options": {
+      "A": "5, 4, 3, 2, 1",
+      "B": "1, 2, 3, 4, 5",
+      "C": "1, 2, 3, 5, 4",
+      "D": "2, 1, 3, 4, 5"
+    },
+    "answer": "B",
+    "explanation": "Sorting alphabetically gives: Prepare, Present, Preserve, Press, Pretend, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 1. Prepare, 5. Pretend, 4. Press, 3. Preserve, 2. Present",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णानुक्रम में व्यवस्थित करने पर: Prepare, Present, Preserve, Press, Pretend, जो 1, 2, 3, 4, 5 के क्रम से मेल खाता है।"
+  },
+  {
+    "id": 29,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 5. Country, 3. District, 1. Village, 4. State, 2. Taluka",
+    "options": {
+      "A": "1, 2, 3, 5, 4",
+      "B": "2, 1, 3, 4, 5",
+      "C": "5, 4, 3, 2, 1",
+      "D": "1, 2, 3, 4, 5"
+    },
+    "answer": "D",
+    "explanation": "Ascending order of administrative hierarchy. Correct order: Village -> Taluka -> District -> State -> Country (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 5. देश, 3. जिला, 1. गाँव, 4. राज्य, 2. तालुका",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "प्रशासनिक पदानुक्रम का आरोही क्रम। सही क्रम: गाँव -> तालुका -> जिला -> राज्य -> देश (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 30,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'ENVIRONMENT' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "MOVEMENT",
+      "B": "ENTER",
+      "C": "MENTOR",
+      "D": "MINOR"
+    },
+    "answer": "A",
+    "explanation": "Checking letter availability in 'ENVIRONMENT': 'MOVEMENT' requires a letter (or frequency) not present in 'ENVIRONMENT'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'ENVIRONMENT' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'ENVIRONMENT' में अक्षरों की उपलब्धता की जाँच: 'MOVEMENT' के लिए ऐसे अक्षर (या आवृत्ति) की आवश्यकता होती है जो 'ENVIRONMENT' में मौजूद नहीं है।"
+  },
+  {
+    "id": 31,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 1. Create, 2. Credit, 4. Crew, 5. Cricket, 3. Crest",
+    "options": {
+      "A": "1, 2, 3, 5, 4",
+      "B": "2, 1, 3, 4, 5",
+      "C": "5, 4, 3, 2, 1",
+      "D": "1, 2, 3, 4, 5"
+    },
+    "answer": "D",
+    "explanation": "Sorting alphabetically gives: Create, Credit, Crest, Crew, Cricket, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 1. Create, 2. Credit, 4. Crew, 5. Cricket, 3. Crest",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णानुक्रम में व्यवस्थित करने पर: Create, Credit, Crest, Crew, Cricket, जो 1, 2, 3, 4, 5 के क्रम से मेल खाता है।"
+  },
+  {
+    "id": 32,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 2. Taluka, 4. State, 3. District, 1. Village, 5. Country",
+    "options": {
+      "A": "1, 2, 3, 4, 5",
+      "B": "5, 4, 3, 2, 1",
+      "C": "1, 2, 3, 5, 4",
+      "D": "2, 1, 3, 4, 5"
+    },
+    "answer": "A",
+    "explanation": "Ascending order of administrative hierarchy. Correct order: Village -> Taluka -> District -> State -> Country (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 2. तालुका, 4. राज्य, 3. जिला, 1. गाँव, 5. देश",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "प्रशासनिक पदानुक्रम का आरोही क्रम। सही क्रम: गाँव -> तालुका -> जिला -> राज्य -> देश (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 33,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'ENVIRONMENT' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "MOVEMENT",
+      "B": "ENTER",
+      "C": "MENTOR",
+      "D": "MINOR"
+    },
+    "answer": "A",
+    "explanation": "Checking letter availability in 'ENVIRONMENT': 'MOVEMENT' requires a letter (or frequency) not present in 'ENVIRONMENT'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'ENVIRONMENT' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'ENVIRONMENT' में अक्षरों की उपलब्धता की जाँच: 'MOVEMENT' के लिए ऐसे अक्षर (या आवृत्ति) की आवश्यकता होती है जो 'ENVIRONMENT' में मौजूद नहीं है।"
+  },
+  {
+    "id": 34,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 4. Silver, 3. Silent, 2. Signify, 1. Signal, 5. Similar",
+    "options": {
+      "A": "5, 4, 3, 2, 1",
+      "B": "2, 1, 3, 4, 5",
+      "C": "1, 2, 3, 5, 4",
+      "D": "1, 2, 3, 4, 5"
+    },
+    "answer": "D",
+    "explanation": "Sorting alphabetically gives: Signal, Signify, Silent, Silver, Similar, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 4. Silver, 3. Silent, 2. Signify, 1. Signal, 5. Similar",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णानुक्रम में व्यवस्थित करने पर: Signal, Signify, Silent, Silver, Similar, जो 1, 2, 3, 4, 5 के क्रम से मेल खाता है।"
+  },
+  {
+    "id": 35,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 3. Stream, 5. Ocean, 4. River, 2. Rain, 1. Cloud",
+    "options": {
+      "A": "2, 1, 3, 4, 5",
+      "B": "1, 2, 3, 5, 4",
+      "C": "5, 4, 3, 2, 1",
+      "D": "1, 2, 3, 4, 5"
+    },
+    "answer": "D",
+    "explanation": "Logical progression of the water cycle. Correct order: Cloud -> Rain -> Stream -> River -> Ocean (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 3. जलधारा, 5. महासागर, 4. नदी, 2. वर्षा, 1. बादल",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जल चक्र का तार्किक क्रम। सही क्रम: बादल -> वर्षा -> जलधारा -> नदी -> महासागर (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 36,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'COMMUNICATION' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "COUNTRY",
+      "B": "NATION",
+      "C": "CAUTION",
+      "D": "ACTION"
+    },
+    "answer": "A",
+    "explanation": "Checking letter availability in 'COMMUNICATION': 'COUNTRY' requires a letter (or frequency) not present in 'COMMUNICATION'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'COMMUNICATION' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'COMMUNICATION' में अक्षरों की उपलब्धता की जाँच: 'COUNTRY' के लिए ऐसे अक्षर (या आवृत्ति) की आवश्यकता होती है जो 'COMMUNICATION' में मौजूद नहीं है।"
+  },
+  {
+    "id": 37,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 4. Chase, 3. Chart, 2. Charm, 5. Cheap, 1. Charge",
+    "options": {
+      "A": "2, 1, 3, 4, 5",
+      "B": "5, 4, 3, 2, 1",
+      "C": "1, 2, 3, 4, 5",
+      "D": "1, 2, 3, 5, 4"
+    },
+    "answer": "C",
+    "explanation": "Sorting alphabetically gives: Charge, Charm, Chart, Chase, Cheap, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 4. Chase, 3. Chart, 2. Charm, 5. Cheap, 1. Charge",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णानुक्रम में व्यवस्थित करने पर: Charge, Charm, Chart, Chase, Cheap, जो 1, 2, 3, 4, 5 के क्रम से मेल खाता है।"
+  },
+  {
+    "id": 38,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 4. Room, 2. Lock, 1. Key, 3. Door, 5. Switch On",
+    "options": {
+      "A": "2, 1, 3, 4, 5",
+      "B": "5, 4, 3, 2, 1",
+      "C": "1, 2, 3, 5, 4",
+      "D": "1, 2, 3, 4, 5"
+    },
+    "answer": "D",
+    "explanation": "Logical order of entering a room. Correct order: Key -> Lock -> Door -> Room -> Switch On (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 4. कमरा, 2. ताला, 1. चाबी, 3. दरवाजा, 5. स्विच ऑन",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "कमरे में प्रवेश करने का तार्किक क्रम। सही क्रम: चाबी -> ताला -> दरवाजा -> कमरा -> स्विच ऑन (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 39,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'ENVIRONMENT' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "MINOR",
+      "B": "ENTER",
+      "C": "MENTOR",
+      "D": "MOVEMENT"
+    },
+    "answer": "D",
+    "explanation": "Checking letter availability in 'ENVIRONMENT': 'MOVEMENT' requires a letter (or frequency) not present in 'ENVIRONMENT'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'ENVIRONMENT' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'ENVIRONMENT' में अक्षरों की उपलब्धता की जाँच: 'MOVEMENT' के लिए ऐसे अक्षर (या आवृत्ति) की आवश्यकता होती है जो 'ENVIRONMENT' में मौजूद नहीं है।"
+  },
+  {
+    "id": 40,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 3. Strength, 1. Stream, 2. Street, 5. Stretch, 4. Stress",
+    "options": {
+      "A": "2, 1, 3, 4, 5",
+      "B": "1, 2, 3, 5, 4",
+      "C": "1, 2, 3, 4, 5",
+      "D": "5, 4, 3, 2, 1"
+    },
+    "answer": "C",
+    "explanation": "Sorting alphabetically gives: Stream, Street, Strength, Stress, Stretch, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 3. Strength, 1. Stream, 2. Street, 5. Stretch, 4. Stress",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णानुक्रम में व्यवस्थित करने पर: Stream, Street, Strength, Stress, Stretch, जो 1, 2, 3, 4, 5 के क्रम से मेल खाता है।"
+  },
+  {
+    "id": 41,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 1. Village, 2. Taluka, 3. District, 4. State, 5. Country",
+    "options": {
+      "A": "2, 1, 3, 4, 5",
+      "B": "5, 4, 3, 2, 1",
+      "C": "1, 2, 3, 5, 4",
+      "D": "1, 2, 3, 4, 5"
+    },
+    "answer": "D",
+    "explanation": "Ascending order of administrative hierarchy. Correct order: Village -> Taluka -> District -> State -> Country (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 1. गाँव, 2. तालुका, 3. जिला, 4. राज्य, 5. देश",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "प्रशासनिक पदानुक्रम का आरोही क्रम। सही क्रम: गाँव -> तालुका -> जिला -> राज्य -> देश (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 42,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'COMMUNICATION' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "COUNTRY",
+      "B": "ACTION",
+      "C": "NATION",
+      "D": "CAUTION"
+    },
+    "answer": "A",
+    "explanation": "Checking letter availability in 'COMMUNICATION': 'COUNTRY' requires a letter (or frequency) not present in 'COMMUNICATION'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'COMMUNICATION' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'COMMUNICATION' में अक्षरों की उपलब्धता की जाँच: 'COUNTRY' के लिए ऐसे अक्षर (या आवृत्ति) की आवश्यकता होती है जो 'COMMUNICATION' में मौजूद नहीं है।"
+  },
+  {
+    "id": 43,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 5. Navigate, 3. Nature, 2. Native, 4. Naval, 1. Nation",
+    "options": {
+      "A": "2, 1, 3, 4, 5",
+      "B": "1, 2, 3, 4, 5",
+      "C": "5, 4, 3, 2, 1",
+      "D": "1, 2, 3, 5, 4"
+    },
+    "answer": "B",
+    "explanation": "Sorting alphabetically gives: Nation, Native, Nature, Naval, Navigate, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 5. Navigate, 3. Nature, 2. Native, 4. Naval, 1. Nation",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णानुक्रम में व्यवस्थित करने पर: Nation, Native, Nature, Naval, Navigate, जो 1, 2, 3, 4, 5 के क्रम से मेल खाता है।"
+  },
+  {
+    "id": 44,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 2. Exam, 4. Selection, 3. Interview, 1. Application, 5. Appointment",
+    "options": {
+      "A": "5, 4, 3, 2, 1",
+      "B": "1, 2, 3, 4, 5",
+      "C": "1, 2, 3, 5, 4",
+      "D": "2, 1, 3, 4, 5"
+    },
+    "answer": "B",
+    "explanation": "Standard chronological recruitment process. Correct order: Application -> Exam -> Interview -> Selection -> Appointment (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 2. परीक्षा, 4. चयन, 3. साक्षात्कार, 1. आवेदन, 5. नियुक्ति",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "मानक भर्ती प्रक्रिया का कालानुक्रमिक क्रम। सही क्रम: आवेदन -> परीक्षा -> साक्षात्कार -> चयन -> नियुक्ति (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 45,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'COMMUNICATION' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "NATION",
+      "B": "ACTION",
+      "C": "CAUTION",
+      "D": "COUNTRY"
+    },
+    "answer": "D",
+    "explanation": "Checking letter availability in 'COMMUNICATION': 'COUNTRY' requires a letter (or frequency) not present in 'COMMUNICATION'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'COMMUNICATION' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'COMMUNICATION' में अक्षरों की उपलब्धता की जाँच: 'COUNTRY' के लिए ऐसे अक्षर (या आवृत्ति) की आवश्यकता होती है जो 'COMMUNICATION' में मौजूद नहीं है।"
+  },
+  {
+    "id": 46,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 4. Silver, 1. Signal, 3. Silent, 5. Similar, 2. Signify",
+    "options": {
+      "A": "1, 2, 3, 4, 5",
+      "B": "5, 4, 3, 2, 1",
+      "C": "2, 1, 3, 4, 5",
+      "D": "1, 2, 3, 5, 4"
+    },
+    "answer": "A",
+    "explanation": "Sorting alphabetically gives: Signal, Signify, Silent, Silver, Similar, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 4. Silver, 1. Signal, 3. Silent, 5. Similar, 2. Signify",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णानुक्रम में व्यवस्थित करने पर: Signal, Signify, Silent, Silver, Similar, जो 1, 2, 3, 4, 5 के क्रम से मेल खाता है।"
+  },
+  {
+    "id": 47,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 1. Raw Material, 2. Manufacturing, 3. Packaging, 4. Distribution, 5. Retail",
+    "options": {
+      "A": "5, 4, 3, 2, 1",
+      "B": "1, 2, 3, 5, 4",
+      "C": "1, 2, 3, 4, 5",
+      "D": "2, 1, 3, 4, 5"
+    },
+    "answer": "C",
+    "explanation": "Standard supply-chain sequence. Correct order: Raw Material -> Manufacturing -> Packaging -> Distribution -> Retail (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 1. कच्चा माल, 2. विनिर्माण, 3. पैकेजिंग, 4. वितरण, 5. खुदरा",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "मानक आपूर्ति-श्रृंखला क्रम। सही क्रम: कच्चा माल -> विनिर्माण -> पैकेजिंग -> वितरण -> खुदरा (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 48,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'ADMINISTRATION' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "MINISTER",
+      "B": "RATION",
+      "C": "STATION",
+      "D": "STRAIN"
+    },
+    "answer": "A",
+    "explanation": "Checking letter availability in 'ADMINISTRATION': 'MINISTER' requires a letter (or frequency) not present in 'ADMINISTRATION'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'ADMINISTRATION' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'ADMINISTRATION' में अक्षरों की उपलब्धता की जाँच: 'MINISTER' के लिए ऐसे अक्षर (या आवृत्ति) की आवश्यकता होती है जो 'ADMINISTRATION' में मौजूद नहीं है।"
+  },
+  {
+    "id": 49,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 3. Brisk, 4. Broad, 2. Bring, 1. Bright, 5. Broken",
+    "options": {
+      "A": "1, 2, 3, 4, 5",
+      "B": "5, 4, 3, 2, 1",
+      "C": "1, 2, 3, 5, 4",
+      "D": "2, 1, 3, 4, 5"
+    },
+    "answer": "A",
+    "explanation": "Sorting alphabetically gives: Bright, Bring, Brisk, Broad, Broken, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 3. Brisk, 4. Broad, 2. Bring, 1. Bright, 5. Broken",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णानुक्रम में व्यवस्थित करने पर: Bright, Bring, Brisk, Broad, Broken, जो 1, 2, 3, 4, 5 के क्रम से मेल खाता है।"
+  },
+  {
+    "id": 50,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 4. Fruit, 5. Harvest, 2. Plant, 3. Flower, 1. Seed",
+    "options": {
+      "A": "5, 4, 3, 2, 1",
+      "B": "1, 2, 3, 5, 4",
+      "C": "2, 1, 3, 4, 5",
+      "D": "1, 2, 3, 4, 5"
+    },
+    "answer": "D",
+    "explanation": "Natural growth cycle from planting a seed to harvesting. Correct order: Seed -> Plant -> Flower -> Fruit -> Harvest (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 4. फल, 5. कटाई, 2. पौधा, 3. फूल, 1. बीज",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "बीज बोने से लेकर कटाई तक का प्राकृतिक विकास चक्र। सही क्रम: बीज -> पौधा -> फूल -> फल -> कटाई (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 51,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'ENVIRONMENT' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "ENTER",
+      "B": "MINOR",
+      "C": "MENTOR",
+      "D": "MOVEMENT"
+    },
+    "answer": "D",
+    "explanation": "Checking letter availability in 'ENVIRONMENT': 'MOVEMENT' requires a letter (or frequency) not present in 'ENVIRONMENT'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'ENVIRONMENT' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है (प्रत्येक अक्षर का उपयोग अधिकतम उतनी ही बार किया जाता है जितनी बार वह प्रकट होता है)?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'ENVIRONMENT' में अक्षरों की उपलब्धता की जाँच करना: 'MOVEMENT' के लिए एक ऐसे अक्षर (या आवृत्ति) की आवश्यकता होती है जो 'ENVIRONMENT' में मौजूद नहीं है।"
+  },
+  {
+    "id": 52,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 2. Charm, 1. Charge, 3. Chart, 4. Chase, 5. Cheap",
+    "options": {
+      "A": "2, 1, 3, 4, 5",
+      "B": "5, 4, 3, 2, 1",
+      "C": "1, 2, 3, 5, 4",
+      "D": "1, 2, 3, 4, 5"
+    },
+    "answer": "D",
+    "explanation": "Sorting alphabetically gives: Charge, Charm, Chart, Chase, Cheap, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 2. Charm, 1. Charge, 3. Chart, 4. Chase, 5. Cheap",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णमाला के अनुसार व्यवस्थित करने पर प्राप्त होता है: Charge, Charm, Chart, Chase, Cheap, जो क्रम 1, 2, 3, 4, 5 के अनुरूप है।"
+  },
+  {
+    "id": 53,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 4. Letter, 3. Word, 5. Alphabet, 2. Sentence, 1. Paragraph",
+    "options": {
+      "A": "2, 1, 3, 4, 5",
+      "B": "1, 2, 3, 4, 5",
+      "C": "1, 2, 3, 5, 4",
+      "D": "5, 4, 3, 2, 1"
+    },
+    "answer": "B",
+    "explanation": "Descending order of linguistic units. Correct order: Paragraph -> Sentence -> Word -> Letter -> Alphabet (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 4. Letter, 3. Word, 5. Alphabet, 2. Sentence, 1. Paragraph",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "भाषाई इकाइयों का अवरोही क्रम। सही क्रम: Paragraph -> Sentence -> Word -> Letter -> Alphabet (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 54,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'EXAMINATION' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "ANIMATE",
+      "B": "TAXI",
+      "C": "NATION",
+      "D": "MOTION"
+    },
+    "answer": "A",
+    "explanation": "Checking letter availability in 'EXAMINATION': 'ANIMATE' requires a letter (or frequency) not present in 'EXAMINATION'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'EXAMINATION' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है (प्रत्येक अक्षर का उपयोग अधिकतम उतनी ही बार किया जाता है जितनी बार वह प्रकट होता है)?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'EXAMINATION' में अक्षरों की उपलब्धता की जाँच करना: 'ANIMATE' के लिए एक ऐसे अक्षर (या आवृत्ति) की आवश्यकता होती है जो 'EXAMINATION' में मौजूद नहीं है।"
+  },
+  {
+    "id": 55,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 4. Plate, 2. Plant, 5. Platform, 1. Planet, 3. Plastic",
+    "options": {
+      "A": "2, 1, 3, 4, 5",
+      "B": "5, 4, 3, 2, 1",
+      "C": "1, 2, 3, 5, 4",
+      "D": "1, 2, 3, 4, 5"
+    },
+    "answer": "D",
+    "explanation": "Sorting alphabetically gives: Planet, Plant, Plastic, Plate, Platform, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 4. Plate, 2. Plant, 5. Platform, 1. Planet, 3. Plastic",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णमाला के अनुसार व्यवस्थित करने पर प्राप्त होता है: Planet, Plant, Plastic, Plate, Platform, जो क्रम 1, 2, 3, 4, 5 के अनुरूप है।"
+  },
+  {
+    "id": 56,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 2. Diagnosis, 1. Consultation, 4. Medicine, 5. Recovery, 3. Prescription",
+    "options": {
+      "A": "1, 2, 3, 5, 4",
+      "B": "5, 4, 3, 2, 1",
+      "C": "1, 2, 3, 4, 5",
+      "D": "2, 1, 3, 4, 5"
+    },
+    "answer": "C",
+    "explanation": "Logical sequence of medical treatment. Correct order: Consultation -> Diagnosis -> Prescription -> Medicine -> Recovery (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 2. Diagnosis, 1. Consultation, 4. Medicine, 5. Recovery, 3. Prescription",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "चिकित्सा उपचार का तार्किक क्रम। सही क्रम: Consultation -> Diagnosis -> Prescription -> Medicine -> Recovery (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 57,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'EXAMINATION' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "ANIMATE",
+      "B": "NATION",
+      "C": "TAXI",
+      "D": "MOTION"
+    },
+    "answer": "A",
+    "explanation": "Checking letter availability in 'EXAMINATION': 'ANIMATE' requires a letter (or frequency) not present in 'EXAMINATION'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'EXAMINATION' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है (प्रत्येक अक्षर का उपयोग अधिकतम उतनी ही बार किया जाता है जितनी बार वह प्रकट होता है)?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'EXAMINATION' में अक्षरों की उपलब्धता की जाँच करना: 'ANIMATE' के लिए एक ऐसे अक्षर (या आवृत्ति) की आवश्यकता होती है जो 'EXAMINATION' में मौजूद नहीं है।"
+  },
+  {
+    "id": 58,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 4. Crew, 3. Crest, 2. Credit, 1. Create, 5. Cricket",
+    "options": {
+      "A": "1, 2, 3, 5, 4",
+      "B": "5, 4, 3, 2, 1",
+      "C": "1, 2, 3, 4, 5",
+      "D": "2, 1, 3, 4, 5"
+    },
+    "answer": "C",
+    "explanation": "Sorting alphabetically gives: Create, Credit, Crest, Crew, Cricket, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 4. Crew, 3. Crest, 2. Credit, 1. Create, 5. Cricket",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णमाला के अनुसार व्यवस्थित करने पर प्राप्त होता है: Create, Credit, Crest, Crew, Cricket, जो क्रम 1, 2, 3, 4, 5 के अनुरूप है।"
+  },
+  {
+    "id": 59,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 4. Medicine, 2. Diagnosis, 1. Consultation, 3. Prescription, 5. Recovery",
+    "options": {
+      "A": "1, 2, 3, 5, 4",
+      "B": "5, 4, 3, 2, 1",
+      "C": "1, 2, 3, 4, 5",
+      "D": "2, 1, 3, 4, 5"
+    },
+    "answer": "C",
+    "explanation": "Logical sequence of medical treatment. Correct order: Consultation -> Diagnosis -> Prescription -> Medicine -> Recovery (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 4. Medicine, 2. Diagnosis, 1. Consultation, 3. Prescription, 5. Recovery",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "चिकित्सा उपचार का तार्किक क्रम। सही क्रम: Consultation -> Diagnosis -> Prescription -> Medicine -> Recovery (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 60,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'EXAMINATION' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "NATION",
+      "B": "MOTION",
+      "C": "ANIMATE",
+      "D": "TAXI"
+    },
+    "answer": "C",
+    "explanation": "Checking letter availability in 'EXAMINATION': 'ANIMATE' requires a letter (or frequency) not present in 'EXAMINATION'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'EXAMINATION' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है (प्रत्येक अक्षर का उपयोग अधिकतम उतनी ही बार किया जाता है जितनी बार वह प्रकट होता है)?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'EXAMINATION' में अक्षरों की उपलब्धता की जाँच करना: 'ANIMATE' के लिए एक ऐसे अक्षर (या आवृत्ति) की आवश्यकता होती है जो 'EXAMINATION' में मौजूद नहीं है।"
+  },
+  {
+    "id": 61,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 3. Crest, 4. Crew, 5. Cricket, 1. Create, 2. Credit",
+    "options": {
+      "A": "5, 4, 3, 2, 1",
+      "B": "1, 2, 3, 5, 4",
+      "C": "2, 1, 3, 4, 5",
+      "D": "1, 2, 3, 4, 5"
+    },
+    "answer": "D",
+    "explanation": "Sorting alphabetically gives: Create, Credit, Crest, Crew, Cricket, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 3. Crest, 4. Crew, 5. Cricket, 1. Create, 2. Credit",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णमाला के अनुसार व्यवस्थित करने पर प्राप्त होता है: Create, Credit, Crest, Crew, Cricket, जो क्रम 1, 2, 3, 4, 5 के अनुरूप है।"
+  },
+  {
+    "id": 62,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 2. Taluka, 3. District, 1. Village, 4. State, 5. Country",
+    "options": {
+      "A": "5, 4, 3, 2, 1",
+      "B": "1, 2, 3, 4, 5",
+      "C": "2, 1, 3, 4, 5",
+      "D": "1, 2, 3, 5, 4"
+    },
+    "answer": "B",
+    "explanation": "Ascending order of administrative hierarchy. Correct order: Village -> Taluka -> District -> State -> Country (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 2. Taluka, 3. District, 1. Village, 4. State, 5. Country",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "प्रशासनिक पदानुक्रम का आरोही क्रम। सही क्रम: Village -> Taluka -> District -> State -> Country (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 63,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'PREPARATION' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "PARENT",
+      "B": "RATION",
+      "C": "PARTNER",
+      "D": "REPEAT"
+    },
+    "answer": "C",
+    "explanation": "Checking letter availability in 'PREPARATION': 'PARTNER' requires a letter (or frequency) not present in 'PREPARATION'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'PREPARATION' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है (प्रत्येक अक्षर का उपयोग अधिकतम उतनी ही बार किया जाता है जितनी बार वह प्रकट होता है)?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'PREPARATION' में अक्षरों की उपलब्धता की जाँच करना: 'PARTNER' के लिए एक ऐसे अक्षर (या आवृत्ति) की आवश्यकता होती है जो 'PREPARATION' में मौजूद नहीं है।"
+  },
+  {
+    "id": 64,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 1. Charge, 5. Cheap, 3. Chart, 4. Chase, 2. Charm",
+    "options": {
+      "A": "1, 2, 3, 5, 4",
+      "B": "2, 1, 3, 4, 5",
+      "C": "1, 2, 3, 4, 5",
+      "D": "5, 4, 3, 2, 1"
+    },
+    "answer": "C",
+    "explanation": "Sorting alphabetically gives: Charge, Charm, Chart, Chase, Cheap, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 1. Charge, 5. Cheap, 3. Chart, 4. Chase, 2. Charm",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णमाला के अनुसार व्यवस्थित करने पर प्राप्त होता है: Charge, Charm, Chart, Chase, Cheap, जो क्रम 1, 2, 3, 4, 5 के अनुरूप है।"
+  },
+  {
+    "id": 65,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 1. Cloud, 3. Stream, 5. Ocean, 2. Rain, 4. River",
+    "options": {
+      "A": "1, 2, 3, 4, 5",
+      "B": "2, 1, 3, 4, 5",
+      "C": "1, 2, 3, 5, 4",
+      "D": "5, 4, 3, 2, 1"
+    },
+    "answer": "A",
+    "explanation": "Logical progression of the water cycle. Correct order: Cloud -> Rain -> Stream -> River -> Ocean (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 1. Cloud, 3. Stream, 5. Ocean, 2. Rain, 4. River",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जल चक्र की तार्किक प्रगति। सही क्रम: Cloud -> Rain -> Stream -> River -> Ocean (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 66,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'ARCHITECTURE' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "CREATE",
+      "B": "CHART",
+      "C": "TEACHER",
+      "D": "REACT"
+    },
+    "answer": "C",
+    "explanation": "Checking letter availability in 'ARCHITECTURE': 'TEACHER' requires a letter (or frequency) not present in 'ARCHITECTURE'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'ARCHITECTURE' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है (प्रत्येक अक्षर का उपयोग अधिकतम उतनी ही बार किया जाता है जितनी बार वह प्रकट होता है)?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'ARCHITECTURE' में अक्षरों की उपलब्धता की जाँच करना: 'TEACHER' के लिए एक ऐसे अक्षर (या आवृत्ति) की आवश्यकता होती है जो 'ARCHITECTURE' में मौजूद नहीं है।"
+  },
+  {
+    "id": 67,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 4. Stress, 5. Stretch, 1. Stream, 3. Strength, 2. Street",
+    "options": {
+      "A": "1, 2, 3, 5, 4",
+      "B": "1, 2, 3, 4, 5",
+      "C": "5, 4, 3, 2, 1",
+      "D": "2, 1, 3, 4, 5"
+    },
+    "answer": "B",
+    "explanation": "Sorting alphabetically gives: Stream, Street, Strength, Stress, Stretch, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 4. Stress, 5. Stretch, 1. Stream, 3. Strength, 2. Street",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णमाला के अनुसार व्यवस्थित करने पर प्राप्त होता है: Stream, Street, Strength, Stress, Stretch, जो क्रम 1, 2, 3, 4, 5 के अनुरूप है।"
+  },
+  {
+    "id": 68,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 5. Appointment, 2. Exam, 4. Selection, 1. Application, 3. Interview",
+    "options": {
+      "A": "1, 2, 3, 5, 4",
+      "B": "1, 2, 3, 4, 5",
+      "C": "2, 1, 3, 4, 5",
+      "D": "5, 4, 3, 2, 1"
+    },
+    "answer": "B",
+    "explanation": "Standard chronological recruitment process. Correct order: Application -> Exam -> Interview -> Selection -> Appointment (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 5. Appointment, 2. Exam, 4. Selection, 1. Application, 3. Interview",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "मानक कालानुक्रमिक भर्ती प्रक्रिया। सही क्रम: Application -> Exam -> Interview -> Selection -> Appointment (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 69,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'ENVIRONMENT' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "ENTER",
+      "B": "MENTOR",
+      "C": "MINOR",
+      "D": "MOVEMENT"
+    },
+    "answer": "D",
+    "explanation": "Checking letter availability in 'ENVIRONMENT': 'MOVEMENT' requires a letter (or frequency) not present in 'ENVIRONMENT'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'ENVIRONMENT' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है (प्रत्येक अक्षर का उपयोग अधिकतम उतनी ही बार किया जाता है जितनी बार वह प्रकट होता है)?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'ENVIRONMENT' में अक्षरों की उपलब्धता की जाँच करना: 'MOVEMENT' के लिए एक ऐसे अक्षर (या आवृत्ति) की आवश्यकता होती है जो 'ENVIRONMENT' में मौजूद नहीं है।"
+  },
+  {
+    "id": 70,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 3. Chart, 2. Charm, 5. Cheap, 4. Chase, 1. Charge",
+    "options": {
+      "A": "5, 4, 3, 2, 1",
+      "B": "1, 2, 3, 5, 4",
+      "C": "1, 2, 3, 4, 5",
+      "D": "2, 1, 3, 4, 5"
+    },
+    "answer": "C",
+    "explanation": "Sorting alphabetically gives: Charge, Charm, Chart, Chase, Cheap, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 3. Chart, 2. Charm, 5. Cheap, 4. Chase, 1. Charge",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णमाला के अनुसार व्यवस्थित करने पर प्राप्त होता है: Charge, Charm, Chart, Chase, Cheap, जो क्रम 1, 2, 3, 4, 5 के अनुरूप है।"
+  },
+  {
+    "id": 71,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 5. Appointment, 4. Selection, 1. Application, 2. Exam, 3. Interview",
+    "options": {
+      "A": "5, 4, 3, 2, 1",
+      "B": "1, 2, 3, 5, 4",
+      "C": "2, 1, 3, 4, 5",
+      "D": "1, 2, 3, 4, 5"
+    },
+    "answer": "D",
+    "explanation": "Standard chronological recruitment process. Correct order: Application -> Exam -> Interview -> Selection -> Appointment (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 5. Appointment, 4. Selection, 1. Application, 2. Exam, 3. Interview",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "मानक कालानुक्रमिक भर्ती प्रक्रिया। सही क्रम: Application -> Exam -> Interview -> Selection -> Appointment (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 72,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'COMMUNICATION' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "NATION",
+      "B": "CAUTION",
+      "C": "COUNTRY",
+      "D": "ACTION"
+    },
+    "answer": "C",
+    "explanation": "Checking letter availability in 'COMMUNICATION': 'COUNTRY' requires a letter (or frequency) not present in 'COMMUNICATION'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'COMMUNICATION' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है (प्रत्येक अक्षर का उपयोग अधिकतम उतनी ही बार किया जाता है जितनी बार वह प्रकट होता है)?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'COMMUNICATION' में अक्षरों की उपलब्धता की जाँच करना: 'COUNTRY' के लिए एक ऐसे अक्षर (या आवृत्ति) की आवश्यकता होती है जो 'COMMUNICATION' में मौजूद नहीं है।"
+  },
+  {
+    "id": 73,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 3. Master, 1. Market, 5. Matrix, 4. Match, 2. Marvel",
+    "options": {
+      "A": "2, 1, 3, 4, 5",
+      "B": "1, 2, 3, 5, 4",
+      "C": "5, 4, 3, 2, 1",
+      "D": "1, 2, 3, 4, 5"
+    },
+    "answer": "D",
+    "explanation": "Sorting alphabetically gives: Market, Marvel, Master, Match, Matrix, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 3. Master, 1. Market, 5. Matrix, 4. Match, 2. Marvel",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णमाला के अनुसार व्यवस्थित करने पर प्राप्त होता है: Market, Marvel, Master, Match, Matrix, जो क्रम 1, 2, 3, 4, 5 के अनुरूप है।"
+  },
+  {
+    "id": 74,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 3. Door, 5. Switch On, 1. Key, 4. Room, 2. Lock",
+    "options": {
+      "A": "2, 1, 3, 4, 5",
+      "B": "1, 2, 3, 4, 5",
+      "C": "5, 4, 3, 2, 1",
+      "D": "1, 2, 3, 5, 4"
+    },
+    "answer": "B",
+    "explanation": "Logical order of entering a room. Correct order: Key -> Lock -> Door -> Room -> Switch On (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 3. Door, 5. Switch On, 1. Key, 4. Room, 2. Lock",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "कमरे में प्रवेश करने का तार्किक क्रम। सही क्रम: Key -> Lock -> Door -> Room -> Switch On (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 75,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'ADMINISTRATION' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "MINISTER",
+      "B": "RATION",
+      "C": "STRAIN",
+      "D": "STATION"
+    },
+    "answer": "A",
+    "explanation": "Checking letter availability in 'ADMINISTRATION': 'MINISTER' requires a letter (or frequency) not present in 'ADMINISTRATION'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'ADMINISTRATION' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है (प्रत्येक अक्षर का उपयोग अधिकतम उतनी ही बार किया जाता है जितनी बार वह प्रकट होता है)?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'ADMINISTRATION' में अक्षरों की उपलब्धता की जाँच करना: 'MINISTER' के लिए एक ऐसे अक्षर (या आवृत्ति) की आवश्यकता होती है जो 'ADMINISTRATION' में मौजूद नहीं है।"
+  },
+  {
+    "id": 76,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 2. Mandate, 5. Manual, 3. Manner, 4. Mansion, 1. Manage",
+    "options": {
+      "A": "5, 4, 3, 2, 1",
+      "B": "1, 2, 3, 4, 5",
+      "C": "2, 1, 3, 4, 5",
+      "D": "1, 2, 3, 5, 4"
+    },
+    "answer": "B",
+    "explanation": "Sorting alphabetically gives: Manage, Mandate, Manner, Mansion, Manual, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 2. Mandate, 5. Manual, 3. Manner, 4. Mansion, 1. Manage",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णमाला के अनुसार व्यवस्थित करने पर प्राप्त होता है: Manage, Mandate, Manner, Mansion, Manual, जो क्रम 1, 2, 3, 4, 5 के अनुरूप है।"
+  },
+  {
+    "id": 77,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 5. Ocean, 2. Rain, 3. Stream, 1. Cloud, 4. River",
+    "options": {
+      "A": "1, 2, 3, 4, 5",
+      "B": "5, 4, 3, 2, 1",
+      "C": "2, 1, 3, 4, 5",
+      "D": "1, 2, 3, 5, 4"
+    },
+    "answer": "A",
+    "explanation": "Logical progression of the water cycle. Correct order: Cloud -> Rain -> Stream -> River -> Ocean (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 5. Ocean, 2. Rain, 3. Stream, 1. Cloud, 4. River",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जल चक्र की तार्किक प्रगति। सही क्रम: Cloud -> Rain -> Stream -> River -> Ocean (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 78,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'COMMUNICATION' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "CAUTION",
+      "B": "ACTION",
+      "C": "NATION",
+      "D": "COUNTRY"
+    },
+    "answer": "D",
+    "explanation": "Checking letter availability in 'COMMUNICATION': 'COUNTRY' requires a letter (or frequency) not present in 'COMMUNICATION'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'COMMUNICATION' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है (प्रत्येक अक्षर का उपयोग अधिकतम उतनी ही बार किया जाता है जितनी बार वह आता है)?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'COMMUNICATION' में अक्षरों की उपलब्धता की जाँच करना: 'COUNTRY' के लिए एक ऐसे अक्षर (या आवृत्ति) की आवश्यकता होती है जो 'COMMUNICATION' में मौजूद नहीं है।"
+  },
+  {
+    "id": 79,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 4. Mansion, 3. Manner, 2. Mandate, 1. Manage, 5. Manual",
+    "options": {
+      "A": "5, 4, 3, 2, 1",
+      "B": "1, 2, 3, 5, 4",
+      "C": "2, 1, 3, 4, 5",
+      "D": "1, 2, 3, 4, 5"
+    },
+    "answer": "D",
+    "explanation": "Sorting alphabetically gives: Manage, Mandate, Manner, Mansion, Manual, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 4. Mansion, 3. Manner, 2. Mandate, 1. Manage, 5. Manual",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णमाला के अनुसार व्यवस्थित करने पर प्राप्त होता है: Manage, Mandate, Manner, Mansion, Manual, जो क्रम 1, 2, 3, 4, 5 के अनुरूप है।"
+  },
+  {
+    "id": 80,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 5. Alphabet, 4. Letter, 2. Sentence, 1. Paragraph, 3. Word",
+    "options": {
+      "A": "1, 2, 3, 5, 4",
+      "B": "5, 4, 3, 2, 1",
+      "C": "1, 2, 3, 4, 5",
+      "D": "2, 1, 3, 4, 5"
+    },
+    "answer": "C",
+    "explanation": "Descending order of linguistic units. Correct order: Paragraph -> Sentence -> Word -> Letter -> Alphabet (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 5. Alphabet, 4. Letter, 2. Sentence, 1. Paragraph, 3. Word",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "भाषाई इकाइयों का अवरोही क्रम। सही क्रम: Paragraph -> Sentence -> Word -> Letter -> Alphabet (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 81,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'ARCHITECTURE' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "CREATE",
+      "B": "REACT",
+      "C": "TEACHER",
+      "D": "CHART"
+    },
+    "answer": "C",
+    "explanation": "Checking letter availability in 'ARCHITECTURE': 'TEACHER' requires a letter (or frequency) not present in 'ARCHITECTURE'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'ARCHITECTURE' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है (प्रत्येक अक्षर का उपयोग अधिकतम उतनी ही बार किया जाता है जितनी बार वह आता है)?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'ARCHITECTURE' में अक्षरों की उपलब्धता की जाँच करना: 'TEACHER' के लिए एक ऐसे अक्षर (या आवृत्ति) की आवश्यकता होती है जो 'ARCHITECTURE' में मौजूद नहीं है।"
+  },
+  {
+    "id": 82,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 2. Charm, 1. Charge, 4. Chase, 3. Chart, 5. Cheap",
+    "options": {
+      "A": "1, 2, 3, 4, 5",
+      "B": "1, 2, 3, 5, 4",
+      "C": "2, 1, 3, 4, 5",
+      "D": "5, 4, 3, 2, 1"
+    },
+    "answer": "A",
+    "explanation": "Sorting alphabetically gives: Charge, Charm, Chart, Chase, Cheap, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 2. Charm, 1. Charge, 4. Chase, 3. Chart, 5. Cheap",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णमाला के अनुसार व्यवस्थित करने पर प्राप्त होता है: Charge, Charm, Chart, Chase, Cheap, जो क्रम 1, 2, 3, 4, 5 के अनुरूप है।"
+  },
+  {
+    "id": 83,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 4. State, 5. Country, 3. District, 1. Village, 2. Taluka",
+    "options": {
+      "A": "2, 1, 3, 4, 5",
+      "B": "5, 4, 3, 2, 1",
+      "C": "1, 2, 3, 5, 4",
+      "D": "1, 2, 3, 4, 5"
+    },
+    "answer": "D",
+    "explanation": "Ascending order of administrative hierarchy. Correct order: Village -> Taluka -> District -> State -> Country (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 4. State, 5. Country, 3. District, 1. Village, 2. Taluka",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "प्रशासनिक पदानुक्रम का आरोही क्रम। सही क्रम: Village -> Taluka -> District -> State -> Country (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 84,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'ADMINISTRATION' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "RATION",
+      "B": "STRAIN",
+      "C": "MINISTER",
+      "D": "STATION"
+    },
+    "answer": "C",
+    "explanation": "Checking letter availability in 'ADMINISTRATION': 'MINISTER' requires a letter (or frequency) not present in 'ADMINISTRATION'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'ADMINISTRATION' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है (प्रत्येक अक्षर का उपयोग अधिकतम उतनी ही बार किया जाता है जितनी बार वह आता है)?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'ADMINISTRATION' में अक्षरों की उपलब्धता की जाँच करना: 'MINISTER' के लिए एक ऐसे अक्षर (या आवृत्ति) की आवश्यकता होती है जो 'ADMINISTRATION' में मौजूद नहीं है।"
+  },
+  {
+    "id": 85,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 1. Bright, 2. Bring, 3. Brisk, 4. Broad, 5. Broken",
+    "options": {
+      "A": "1, 2, 3, 5, 4",
+      "B": "5, 4, 3, 2, 1",
+      "C": "1, 2, 3, 4, 5",
+      "D": "2, 1, 3, 4, 5"
+    },
+    "answer": "C",
+    "explanation": "Sorting alphabetically gives: Bright, Bring, Brisk, Broad, Broken, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 1. Bright, 2. Bring, 3. Brisk, 4. Broad, 5. Broken",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णमाला के अनुसार व्यवस्थित करने पर प्राप्त होता है: Bright, Bring, Brisk, Broad, Broken, जो क्रम 1, 2, 3, 4, 5 के अनुरूप है।"
+  },
+  {
+    "id": 86,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 4. River, 2. Rain, 5. Ocean, 1. Cloud, 3. Stream",
+    "options": {
+      "A": "5, 4, 3, 2, 1",
+      "B": "1, 2, 3, 5, 4",
+      "C": "1, 2, 3, 4, 5",
+      "D": "2, 1, 3, 4, 5"
+    },
+    "answer": "C",
+    "explanation": "Logical progression of the water cycle. Correct order: Cloud -> Rain -> Stream -> River -> Ocean (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 4. River, 2. Rain, 5. Ocean, 1. Cloud, 3. Stream",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जल चक्र की तार्किक प्रगति। सही क्रम: Cloud -> Rain -> Stream -> River -> Ocean (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 87,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'ENVIRONMENT' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "MOVEMENT",
+      "B": "MENTOR",
+      "C": "ENTER",
+      "D": "MINOR"
+    },
+    "answer": "A",
+    "explanation": "Checking letter availability in 'ENVIRONMENT': 'MOVEMENT' requires a letter (or frequency) not present in 'ENVIRONMENT'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'ENVIRONMENT' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है (प्रत्येक अक्षर का उपयोग अधिकतम उतनी ही बार किया जाता है जितनी बार वह आता है)?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'ENVIRONMENT' में अक्षरों की उपलब्धता की जाँच करना: 'MOVEMENT' के लिए एक ऐसे अक्षर (या आवृत्ति) की आवश्यकता होती है जो 'ENVIRONMENT' में मौजूद नहीं है।"
+  },
+  {
+    "id": 88,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 1. Planet, 5. Platform, 4. Plate, 2. Plant, 3. Plastic",
+    "options": {
+      "A": "1, 2, 3, 4, 5",
+      "B": "1, 2, 3, 5, 4",
+      "C": "5, 4, 3, 2, 1",
+      "D": "2, 1, 3, 4, 5"
+    },
+    "answer": "A",
+    "explanation": "Sorting alphabetically gives: Planet, Plant, Plastic, Plate, Platform, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 1. Planet, 5. Platform, 4. Plate, 2. Plant, 3. Plastic",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णमाला के अनुसार व्यवस्थित करने पर प्राप्त होता है: Planet, Plant, Plastic, Plate, Platform, जो क्रम 1, 2, 3, 4, 5 के अनुरूप है।"
+  },
+  {
+    "id": 89,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 3. Interview, 5. Appointment, 2. Exam, 1. Application, 4. Selection",
+    "options": {
+      "A": "5, 4, 3, 2, 1",
+      "B": "1, 2, 3, 4, 5",
+      "C": "1, 2, 3, 5, 4",
+      "D": "2, 1, 3, 4, 5"
+    },
+    "answer": "B",
+    "explanation": "Standard chronological recruitment process. Correct order: Application -> Exam -> Interview -> Selection -> Appointment (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 3. Interview, 5. Appointment, 2. Exam, 1. Application, 4. Selection",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "मानक कालानुक्रमिक भर्ती प्रक्रिया। सही क्रम: Application -> Exam -> Interview -> Selection -> Appointment (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 90,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'ADMINISTRATION' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "MINISTER",
+      "B": "STATION",
+      "C": "STRAIN",
+      "D": "RATION"
+    },
+    "answer": "A",
+    "explanation": "Checking letter availability in 'ADMINISTRATION': 'MINISTER' requires a letter (or frequency) not present in 'ADMINISTRATION'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'ADMINISTRATION' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है (प्रत्येक अक्षर का उपयोग अधिकतम उतनी ही बार किया जाता है जितनी बार वह आता है)?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'ADMINISTRATION' में अक्षरों की उपलब्धता की जाँच करना: 'MINISTER' के लिए एक ऐसे अक्षर (या आवृत्ति) की आवश्यकता होती है जो 'ADMINISTRATION' में मौजूद नहीं है।"
+  },
+  {
+    "id": 91,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 3. Brisk, 2. Bring, 1. Bright, 5. Broken, 4. Broad",
+    "options": {
+      "A": "5, 4, 3, 2, 1",
+      "B": "1, 2, 3, 4, 5",
+      "C": "1, 2, 3, 5, 4",
+      "D": "2, 1, 3, 4, 5"
+    },
+    "answer": "B",
+    "explanation": "Sorting alphabetically gives: Bright, Bring, Brisk, Broad, Broken, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 3. Brisk, 2. Bring, 1. Bright, 5. Broken, 4. Broad",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णमाला के अनुसार व्यवस्थित करने पर प्राप्त होता है: Bright, Bring, Brisk, Broad, Broken, जो क्रम 1, 2, 3, 4, 5 के अनुरूप है।"
+  },
+  {
+    "id": 92,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 3. Word, 1. Paragraph, 2. Sentence, 4. Letter, 5. Alphabet",
+    "options": {
+      "A": "5, 4, 3, 2, 1",
+      "B": "1, 2, 3, 5, 4",
+      "C": "2, 1, 3, 4, 5",
+      "D": "1, 2, 3, 4, 5"
+    },
+    "answer": "D",
+    "explanation": "Descending order of linguistic units. Correct order: Paragraph -> Sentence -> Word -> Letter -> Alphabet (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 3. Word, 1. Paragraph, 2. Sentence, 4. Letter, 5. Alphabet",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "भाषाई इकाइयों का अवरोही क्रम। सही क्रम: Paragraph -> Sentence -> Word -> Letter -> Alphabet (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 93,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'EXAMINATION' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "TAXI",
+      "B": "MOTION",
+      "C": "ANIMATE",
+      "D": "NATION"
+    },
+    "answer": "C",
+    "explanation": "Checking letter availability in 'EXAMINATION': 'ANIMATE' requires a letter (or frequency) not present in 'EXAMINATION'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'EXAMINATION' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है (प्रत्येक अक्षर का उपयोग अधिकतम उतनी ही बार किया जाता है जितनी बार वह आता है)?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'EXAMINATION' में अक्षरों की उपलब्धता की जाँच करना: 'ANIMATE' के लिए एक ऐसे अक्षर (या आवृत्ति) की आवश्यकता होती है जो 'EXAMINATION' में मौजूद नहीं है।"
+  },
+  {
+    "id": 94,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 2. Street, 3. Strength, 5. Stretch, 1. Stream, 4. Stress",
+    "options": {
+      "A": "1, 2, 3, 4, 5",
+      "B": "5, 4, 3, 2, 1",
+      "C": "2, 1, 3, 4, 5",
+      "D": "1, 2, 3, 5, 4"
+    },
+    "answer": "A",
+    "explanation": "Sorting alphabetically gives: Stream, Street, Strength, Stress, Stretch, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 2. Street, 3. Strength, 5. Stretch, 1. Stream, 4. Stress",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णमाला के अनुसार व्यवस्थित करने पर प्राप्त होता है: Stream, Street, Strength, Stress, Stretch, जो क्रम 1, 2, 3, 4, 5 के अनुरूप है।"
+  },
+  {
+    "id": 95,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 2. Sentence, 5. Alphabet, 3. Word, 1. Paragraph, 4. Letter",
+    "options": {
+      "A": "1, 2, 3, 4, 5",
+      "B": "2, 1, 3, 4, 5",
+      "C": "1, 2, 3, 5, 4",
+      "D": "5, 4, 3, 2, 1"
+    },
+    "answer": "A",
+    "explanation": "Descending order of linguistic units. Correct order: Paragraph -> Sentence -> Word -> Letter -> Alphabet (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 2. Sentence, 5. Alphabet, 3. Word, 1. Paragraph, 4. Letter",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "भाषाई इकाइयों का अवरोही क्रम। सही क्रम: Paragraph -> Sentence -> Word -> Letter -> Alphabet (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 96,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'ENVIRONMENT' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "MENTOR",
+      "B": "MINOR",
+      "C": "ENTER",
+      "D": "MOVEMENT"
+    },
+    "answer": "D",
+    "explanation": "Checking letter availability in 'ENVIRONMENT': 'MOVEMENT' requires a letter (or frequency) not present in 'ENVIRONMENT'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'ENVIRONMENT' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है (प्रत्येक अक्षर का उपयोग अधिकतम उतनी ही बार किया जाता है जितनी बार वह आता है)?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'ENVIRONMENT' में अक्षरों की उपलब्धता की जाँच करना: 'MOVEMENT' के लिए एक ऐसे अक्षर (या आवृत्ति) की आवश्यकता होती है जो 'ENVIRONMENT' में मौजूद नहीं है।"
+  },
+  {
+    "id": 97,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 1. Nation, 5. Navigate, 2. Native, 4. Naval, 3. Nature",
+    "options": {
+      "A": "5, 4, 3, 2, 1",
+      "B": "2, 1, 3, 4, 5",
+      "C": "1, 2, 3, 4, 5",
+      "D": "1, 2, 3, 5, 4"
+    },
+    "answer": "C",
+    "explanation": "Sorting alphabetically gives: Nation, Native, Nature, Naval, Navigate, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 1. Nation, 5. Navigate, 2. Native, 4. Naval, 3. Nature",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णमाला के अनुसार व्यवस्थित करने पर प्राप्त होता है: Nation, Native, Nature, Naval, Navigate, जो क्रम 1, 2, 3, 4, 5 के अनुरूप है।"
+  },
+  {
+    "id": 98,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 2. Taluka, 1. Village, 3. District, 5. Country, 4. State",
+    "options": {
+      "A": "1, 2, 3, 4, 5",
+      "B": "5, 4, 3, 2, 1",
+      "C": "1, 2, 3, 5, 4",
+      "D": "2, 1, 3, 4, 5"
+    },
+    "answer": "A",
+    "explanation": "Ascending order of administrative hierarchy. Correct order: Village -> Taluka -> District -> State -> Country (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 2. Taluka, 1. Village, 3. District, 5. Country, 4. State",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "प्रशासनिक पदानुक्रम का आरोही क्रम। सही क्रम: Village -> Taluka -> District -> State -> Country (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 99,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'COMMUNICATION' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "COUNTRY",
+      "B": "ACTION",
+      "C": "CAUTION",
+      "D": "NATION"
+    },
+    "answer": "A",
+    "explanation": "Checking letter availability in 'COMMUNICATION': 'COUNTRY' requires a letter (or frequency) not present in 'COMMUNICATION'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'COMMUNICATION' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है (प्रत्येक अक्षर का उपयोग अधिकतम उतनी ही बार किया जाता है जितनी बार वह आता है)?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'COMMUNICATION' में अक्षरों की उपलब्धता की जाँच करना: 'COUNTRY' के लिए एक ऐसे अक्षर (या आवृत्ति) की आवश्यकता होती है जो 'COMMUNICATION' में मौजूद नहीं है।"
+  },
+  {
+    "id": 100,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 3. Silent, 4. Silver, 5. Similar, 2. Signify, 1. Signal",
+    "options": {
+      "A": "1, 2, 3, 4, 5",
+      "B": "5, 4, 3, 2, 1",
+      "C": "2, 1, 3, 4, 5",
+      "D": "1, 2, 3, 5, 4"
+    },
+    "answer": "A",
+    "explanation": "Sorting alphabetically gives: Signal, Signify, Silent, Silver, Similar, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 3. Silent, 4. Silver, 5. Similar, 2. Signify, 1. Signal",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णमाला के अनुसार व्यवस्थित करने पर प्राप्त होता है: Signal, Signify, Silent, Silver, Similar, जो क्रम 1, 2, 3, 4, 5 के अनुरूप है।"
+  },
+  {
+    "id": 101,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 2. Exam, 1. Application, 4. Selection, 5. Appointment, 3. Interview",
+    "options": {
+      "A": "5, 4, 3, 2, 1",
+      "B": "1, 2, 3, 4, 5",
+      "C": "1, 2, 3, 5, 4",
+      "D": "2, 1, 3, 4, 5"
+    },
+    "answer": "B",
+    "explanation": "Standard chronological recruitment process. Correct order: Application -> Exam -> Interview -> Selection -> Appointment (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 2. परीक्षा, 1. आवेदन, 4. चयन, 5. नियुक्ति, 3. साक्षात्कार",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "मानक कालानुक्रमिक भर्ती प्रक्रिया। सही क्रम: आवेदन -> परीक्षा -> साक्षात्कार -> चयन -> नियुक्ति (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 102,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'PREPARATION' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "PARENT",
+      "B": "PARTNER",
+      "C": "REPEAT",
+      "D": "RATION"
+    },
+    "answer": "B",
+    "explanation": "Checking letter availability in 'PREPARATION': 'PARTNER' requires a letter (or frequency) not present in 'PREPARATION'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'PREPARATION' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है (प्रत्येक अक्षर का उपयोग उतनी ही बार किया जा सकता है जितनी बार वह शब्द में आता है)?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'PREPARATION' में अक्षरों की उपलब्धता की जाँच: 'PARTNER' के लिए एक ऐसे अक्षर (या आवृत्ति) की आवश्यकता है जो 'PREPARATION' में मौजूद नहीं है।"
+  },
+  {
+    "id": 103,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 3. Manner, 4. Mansion, 1. Manage, 5. Manual, 2. Mandate",
+    "options": {
+      "A": "5, 4, 3, 2, 1",
+      "B": "2, 1, 3, 4, 5",
+      "C": "1, 2, 3, 5, 4",
+      "D": "1, 2, 3, 4, 5"
+    },
+    "answer": "D",
+    "explanation": "Sorting alphabetically gives: Manage, Mandate, Manner, Mansion, Manual, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 3. Manner, 4. Mansion, 1. Manage, 5. Manual, 2. Mandate",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णानुक्रम में व्यवस्थित करने पर: Manage, Mandate, Manner, Mansion, Manual, जो 1, 2, 3, 4, 5 के क्रम से मेल खाता है।"
+  },
+  {
+    "id": 104,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 4. Distribution, 1. Raw Material, 3. Packaging, 2. Manufacturing, 5. Retail",
+    "options": {
+      "A": "5, 4, 3, 2, 1",
+      "B": "2, 1, 3, 4, 5",
+      "C": "1, 2, 3, 5, 4",
+      "D": "1, 2, 3, 4, 5"
+    },
+    "answer": "D",
+    "explanation": "Standard supply-chain sequence. Correct order: Raw Material -> Manufacturing -> Packaging -> Distribution -> Retail (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 4. वितरण, 1. कच्चा माल, 3. पैकेजिंग, 2. विनिर्माण, 5. खुदरा",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "मानक आपूर्ति-श्रृंखला क्रम। सही क्रम: कच्चा माल -> विनिर्माण -> पैकेजिंग -> वितरण -> खुदरा (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 105,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'PREPARATION' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "PARTNER",
+      "B": "RATION",
+      "C": "PARENT",
+      "D": "REPEAT"
+    },
+    "answer": "A",
+    "explanation": "Checking letter availability in 'PREPARATION': 'PARTNER' requires a letter (or frequency) not present in 'PREPARATION'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'PREPARATION' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'PREPARATION' में अक्षरों की उपलब्धता की जाँच: 'PARTNER' के लिए एक ऐसे अक्षर (या आवृत्ति) की आवश्यकता है जो 'PREPARATION' में मौजूद नहीं है।"
+  },
+  {
+    "id": 106,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 3. Plastic, 2. Plant, 4. Plate, 1. Planet, 5. Platform",
+    "options": {
+      "A": "5, 4, 3, 2, 1",
+      "B": "2, 1, 3, 4, 5",
+      "C": "1, 2, 3, 5, 4",
+      "D": "1, 2, 3, 4, 5"
+    },
+    "answer": "D",
+    "explanation": "Sorting alphabetically gives: Planet, Plant, Plastic, Plate, Platform, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 3. Plastic, 2. Plant, 4. Plate, 1. Planet, 5. Platform",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णानुक्रम में व्यवस्थित करने पर: Planet, Plant, Plastic, Plate, Platform, जो 1, 2, 3, 4, 5 के क्रम से मेल खाता है।"
+  },
+  {
+    "id": 107,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 3. Word, 4. Letter, 1. Paragraph, 5. Alphabet, 2. Sentence",
+    "options": {
+      "A": "1, 2, 3, 5, 4",
+      "B": "2, 1, 3, 4, 5",
+      "C": "5, 4, 3, 2, 1",
+      "D": "1, 2, 3, 4, 5"
+    },
+    "answer": "D",
+    "explanation": "Descending order of linguistic units. Correct order: Paragraph -> Sentence -> Word -> Letter -> Alphabet (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 3. शब्द, 4. अक्षर, 1. अनुच्छेद, 5. वर्णमाला, 2. वाक्य",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "भाषाई इकाइयों का अवरोही क्रम। सही क्रम: अनुच्छेद -> वाक्य -> शब्द -> अक्षर -> वर्णमाला (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 108,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'EXAMINATION' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "MOTION",
+      "B": "TAXI",
+      "C": "ANIMATE",
+      "D": "NATION"
+    },
+    "answer": "C",
+    "explanation": "Checking letter availability in 'EXAMINATION': 'ANIMATE' requires a letter (or frequency) not present in 'EXAMINATION'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'EXAMINATION' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'EXAMINATION' में अक्षरों की उपलब्धता की जाँच: 'ANIMATE' के लिए एक ऐसे अक्षर (या आवृत्ति) की आवश्यकता है जो 'EXAMINATION' में मौजूद नहीं है।"
+  },
+  {
+    "id": 109,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 4. Silver, 2. Signify, 1. Signal, 5. Similar, 3. Silent",
+    "options": {
+      "A": "1, 2, 3, 4, 5",
+      "B": "5, 4, 3, 2, 1",
+      "C": "2, 1, 3, 4, 5",
+      "D": "1, 2, 3, 5, 4"
+    },
+    "answer": "A",
+    "explanation": "Sorting alphabetically gives: Signal, Signify, Silent, Silver, Similar, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 4. Silver, 2. Signify, 1. Signal, 5. Similar, 3. Silent",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णानुक्रम में व्यवस्थित करने पर: Signal, Signify, Silent, Silver, Similar, जो 1, 2, 3, 4, 5 के क्रम से मेल खाता है।"
+  },
+  {
+    "id": 110,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 2. Taluka, 4. State, 5. Country, 1. Village, 3. District",
+    "options": {
+      "A": "2, 1, 3, 4, 5",
+      "B": "5, 4, 3, 2, 1",
+      "C": "1, 2, 3, 4, 5",
+      "D": "1, 2, 3, 5, 4"
+    },
+    "answer": "C",
+    "explanation": "Ascending order of administrative hierarchy. Correct order: Village -> Taluka -> District -> State -> Country (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 2. तालुका, 4. राज्य, 5. देश, 1. गाँव, 3. जिला",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "प्रशासनिक पदानुक्रम का आरोही क्रम। सही क्रम: गाँव -> तालुका -> जिला -> राज्य -> देश (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 111,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'ARCHITECTURE' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "CREATE",
+      "B": "CHART",
+      "C": "REACT",
+      "D": "TEACHER"
+    },
+    "answer": "D",
+    "explanation": "Checking letter availability in 'ARCHITECTURE': 'TEACHER' requires a letter (or frequency) not present in 'ARCHITECTURE'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'ARCHITECTURE' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'ARCHITECTURE' में अक्षरों की उपलब्धता की जाँच: 'TEACHER' के लिए एक ऐसे अक्षर (या आवृत्ति) की आवश्यकता है जो 'ARCHITECTURE' में मौजूद नहीं है।"
+  },
+  {
+    "id": 112,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 2. Present, 1. Prepare, 4. Press, 3. Preserve, 5. Pretend",
+    "options": {
+      "A": "1, 2, 3, 5, 4",
+      "B": "1, 2, 3, 4, 5",
+      "C": "2, 1, 3, 4, 5",
+      "D": "5, 4, 3, 2, 1"
+    },
+    "answer": "B",
+    "explanation": "Sorting alphabetically gives: Prepare, Present, Preserve, Press, Pretend, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 2. Present, 1. Prepare, 4. Press, 3. Preserve, 5. Pretend",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णानुक्रम में व्यवस्थित करने पर: Prepare, Present, Preserve, Press, Pretend, जो 1, 2, 3, 4, 5 के क्रम से मेल खाता है।"
+  },
+  {
+    "id": 113,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 1. Raw Material, 2. Manufacturing, 4. Distribution, 3. Packaging, 5. Retail",
+    "options": {
+      "A": "2, 1, 3, 4, 5",
+      "B": "1, 2, 3, 5, 4",
+      "C": "1, 2, 3, 4, 5",
+      "D": "5, 4, 3, 2, 1"
+    },
+    "answer": "C",
+    "explanation": "Standard supply-chain sequence. Correct order: Raw Material -> Manufacturing -> Packaging -> Distribution -> Retail (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 1. कच्चा माल, 2. विनिर्माण, 4. वितरण, 3. पैकेजिंग, 5. खुदरा",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "मानक आपूर्ति-श्रृंखला क्रम। सही क्रम: कच्चा माल -> विनिर्माण -> पैकेजिंग -> वितरण -> खुदरा (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 114,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'EXAMINATION' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "NATION",
+      "B": "MOTION",
+      "C": "ANIMATE",
+      "D": "TAXI"
+    },
+    "answer": "C",
+    "explanation": "Checking letter availability in 'EXAMINATION': 'ANIMATE' requires a letter (or frequency) not present in 'EXAMINATION'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'EXAMINATION' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'EXAMINATION' में अक्षरों की उपलब्धता की जाँच: 'ANIMATE' के लिए एक ऐसे अक्षर (या आवृत्ति) की आवश्यकता है जो 'EXAMINATION' में मौजूद नहीं है।"
+  },
+  {
+    "id": 115,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 1. Create, 3. Crest, 2. Credit, 5. Cricket, 4. Crew",
+    "options": {
+      "A": "2, 1, 3, 4, 5",
+      "B": "1, 2, 3, 4, 5",
+      "C": "5, 4, 3, 2, 1",
+      "D": "1, 2, 3, 5, 4"
+    },
+    "answer": "B",
+    "explanation": "Sorting alphabetically gives: Create, Credit, Crest, Crew, Cricket, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 1. Create, 3. Crest, 2. Credit, 5. Cricket, 4. Crew",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णानुक्रम में व्यवस्थित करने पर: Create, Credit, Crest, Crew, Cricket, जो 1, 2, 3, 4, 5 के क्रम से मेल खाता है।"
+  },
+  {
+    "id": 116,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 4. Letter, 1. Paragraph, 2. Sentence, 5. Alphabet, 3. Word",
+    "options": {
+      "A": "1, 2, 3, 5, 4",
+      "B": "1, 2, 3, 4, 5",
+      "C": "5, 4, 3, 2, 1",
+      "D": "2, 1, 3, 4, 5"
+    },
+    "answer": "B",
+    "explanation": "Descending order of linguistic units. Correct order: Paragraph -> Sentence -> Word -> Letter -> Alphabet (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 4. अक्षर, 1. अनुच्छेद, 2. वाक्य, 5. वर्णमाला, 3. शब्द",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "भाषाई इकाइयों का अवरोही क्रम। सही क्रम: अनुच्छेद -> वाक्य -> शब्द -> अक्षर -> वर्णमाला (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 117,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'EXAMINATION' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "MOTION",
+      "B": "ANIMATE",
+      "C": "TAXI",
+      "D": "NATION"
+    },
+    "answer": "B",
+    "explanation": "Checking letter availability in 'EXAMINATION': 'ANIMATE' requires a letter (or frequency) not present in 'EXAMINATION'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'EXAMINATION' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'EXAMINATION' में अक्षरों की उपलब्धता की जाँच: 'ANIMATE' के लिए एक ऐसे अक्षर (या आवृत्ति) की आवश्यकता है जो 'EXAMINATION' में मौजूद नहीं है।"
+  },
+  {
+    "id": 118,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 5. Broken, 3. Brisk, 1. Bright, 2. Bring, 4. Broad",
+    "options": {
+      "A": "5, 4, 3, 2, 1",
+      "B": "2, 1, 3, 4, 5",
+      "C": "1, 2, 3, 5, 4",
+      "D": "1, 2, 3, 4, 5"
+    },
+    "answer": "D",
+    "explanation": "Sorting alphabetically gives: Bright, Bring, Brisk, Broad, Broken, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 5. Broken, 3. Brisk, 1. Bright, 2. Bring, 4. Broad",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णानुक्रम में व्यवस्थित करने पर: Bright, Bring, Brisk, Broad, Broken, जो 1, 2, 3, 4, 5 के क्रम से मेल खाता है।"
+  },
+  {
+    "id": 119,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 1. Consultation, 3. Prescription, 4. Medicine, 5. Recovery, 2. Diagnosis",
+    "options": {
+      "A": "2, 1, 3, 4, 5",
+      "B": "5, 4, 3, 2, 1",
+      "C": "1, 2, 3, 4, 5",
+      "D": "1, 2, 3, 5, 4"
+    },
+    "answer": "C",
+    "explanation": "Logical sequence of medical treatment. Correct order: Consultation -> Diagnosis -> Prescription -> Medicine -> Recovery (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 1. परामर्श, 3. नुस्खा, 4. दवा, 5. रिकवरी, 2. निदान",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "चिकित्सा उपचार का तार्किक क्रम। सही क्रम: परामर्श -> निदान -> नुस्खा -> दवा -> रिकवरी (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 120,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'ARCHITECTURE' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "TEACHER",
+      "B": "CHART",
+      "C": "CREATE",
+      "D": "REACT"
+    },
+    "answer": "A",
+    "explanation": "Checking letter availability in 'ARCHITECTURE': 'TEACHER' requires a letter (or frequency) not present in 'ARCHITECTURE'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'ARCHITECTURE' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'ARCHITECTURE' में अक्षरों की उपलब्धता की जाँच: 'TEACHER' के लिए एक ऐसे अक्षर (या आवृत्ति) की आवश्यकता है जो 'ARCHITECTURE' में मौजूद नहीं है।"
+  },
+  {
+    "id": 121,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 4. Match, 3. Master, 2. Marvel, 5. Matrix, 1. Market",
+    "options": {
+      "A": "2, 1, 3, 4, 5",
+      "B": "5, 4, 3, 2, 1",
+      "C": "1, 2, 3, 4, 5",
+      "D": "1, 2, 3, 5, 4"
+    },
+    "answer": "C",
+    "explanation": "Sorting alphabetically gives: Market, Marvel, Master, Match, Matrix, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 4. Match, 3. Master, 2. Marvel, 5. Matrix, 1. Market",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णानुक्रम में व्यवस्थित करने पर: Market, Marvel, Master, Match, Matrix, जो 1, 2, 3, 4, 5 के क्रम से मेल खाता है।"
+  },
+  {
+    "id": 122,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 5. Harvest, 4. Fruit, 2. Plant, 3. Flower, 1. Seed",
+    "options": {
+      "A": "1, 2, 3, 5, 4",
+      "B": "1, 2, 3, 4, 5",
+      "C": "5, 4, 3, 2, 1",
+      "D": "2, 1, 3, 4, 5"
+    },
+    "answer": "B",
+    "explanation": "Natural growth cycle from planting a seed to harvesting. Correct order: Seed -> Plant -> Flower -> Fruit -> Harvest (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 5. कटाई, 4. फल, 2. पौधा, 3. फूल, 1. बीज",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "बीज बोने से लेकर कटाई तक का प्राकृतिक विकास चक्र। सही क्रम: बीज -> पौधा -> फूल -> फल -> कटाई (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 123,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'ADMINISTRATION' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "RATION",
+      "B": "STATION",
+      "C": "MINISTER",
+      "D": "STRAIN"
+    },
+    "answer": "C",
+    "explanation": "Checking letter availability in 'ADMINISTRATION': 'MINISTER' requires a letter (or frequency) not present in 'ADMINISTRATION'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'ADMINISTRATION' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'ADMINISTRATION' में अक्षरों की उपलब्धता की जाँच: 'MINISTER' के लिए एक ऐसे अक्षर (या आवृत्ति) की आवश्यकता है जो 'ADMINISTRATION' में मौजूद नहीं है।"
+  },
+  {
+    "id": 124,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 5. Cheap, 2. Charm, 1. Charge, 3. Chart, 4. Chase",
+    "options": {
+      "A": "1, 2, 3, 5, 4",
+      "B": "5, 4, 3, 2, 1",
+      "C": "2, 1, 3, 4, 5",
+      "D": "1, 2, 3, 4, 5"
+    },
+    "answer": "D",
+    "explanation": "Sorting alphabetically gives: Charge, Charm, Chart, Chase, Cheap, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 5. Cheap, 2. Charm, 1. Charge, 3. Chart, 4. Chase",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णानुक्रम में व्यवस्थित करने पर: Charge, Charm, Chart, Chase, Cheap, जो 1, 2, 3, 4, 5 के क्रम से मेल खाता है।"
+  },
+  {
+    "id": 125,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 4. Letter, 2. Sentence, 1. Paragraph, 3. Word, 5. Alphabet",
+    "options": {
+      "A": "1, 2, 3, 4, 5",
+      "B": "1, 2, 3, 5, 4",
+      "C": "2, 1, 3, 4, 5",
+      "D": "5, 4, 3, 2, 1"
+    },
+    "answer": "A",
+    "explanation": "Descending order of linguistic units. Correct order: Paragraph -> Sentence -> Word -> Letter -> Alphabet (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 4. अक्षर, 2. वाक्य, 1. अनुच्छेद, 3. शब्द, 5. वर्णमाला",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "भाषाई इकाइयों का अवरोही क्रम। सही क्रम: अनुच्छेद -> वाक्य -> शब्द -> अक्षर -> वर्णमाला (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 126,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'ARCHITECTURE' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "CREATE",
+      "B": "CHART",
+      "C": "REACT",
+      "D": "TEACHER"
+    },
+    "answer": "D",
+    "explanation": "Checking letter availability in 'ARCHITECTURE': 'TEACHER' requires a letter (or frequency) not present in 'ARCHITECTURE'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'ARCHITECTURE' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है (प्रत्येक अक्षर का उपयोग अधिकतम उतनी ही बार किया जाता है जितनी बार वह दिखाई देता है)?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'ARCHITECTURE' में अक्षरों की उपलब्धता की जाँच करने पर: 'TEACHER' के लिए ऐसे अक्षर (या आवृत्ति) की आवश्यकता होती है जो 'ARCHITECTURE' में मौजूद नहीं है।"
+  },
+  {
+    "id": 127,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 1. Planet, 2. Plant, 4. Plate, 5. Platform, 3. Plastic",
+    "options": {
+      "A": "2, 1, 3, 4, 5",
+      "B": "5, 4, 3, 2, 1",
+      "C": "1, 2, 3, 4, 5",
+      "D": "1, 2, 3, 5, 4"
+    },
+    "answer": "C",
+    "explanation": "Sorting alphabetically gives: Planet, Plant, Plastic, Plate, Platform, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 1. Planet, 2. Plant, 4. Plate, 5. Platform, 3. Plastic",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णमाला के अनुसार व्यवस्थित करने पर प्राप्त होता है: Planet, Plant, Plastic, Plate, Platform, जो क्रम 1, 2, 3, 4, 5 से मेल खाता है।"
+  },
+  {
+    "id": 128,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 3. Flower, 2. Plant, 4. Fruit, 5. Harvest, 1. Seed",
+    "options": {
+      "A": "1, 2, 3, 4, 5",
+      "B": "1, 2, 3, 5, 4",
+      "C": "2, 1, 3, 4, 5",
+      "D": "5, 4, 3, 2, 1"
+    },
+    "answer": "A",
+    "explanation": "Natural growth cycle from planting a seed to harvesting. Correct order: Seed -> Plant -> Flower -> Fruit -> Harvest (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 3. Flower, 2. Plant, 4. Fruit, 5. Harvest, 1. Seed",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "बीज बोने से लेकर कटाई तक का प्राकृतिक विकास चक्र। सही क्रम: Seed -> Plant -> Flower -> Fruit -> Harvest (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 129,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'COMMUNICATION' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "COUNTRY",
+      "B": "NATION",
+      "C": "CAUTION",
+      "D": "ACTION"
+    },
+    "answer": "A",
+    "explanation": "Checking letter availability in 'COMMUNICATION': 'COUNTRY' requires a letter (or frequency) not present in 'COMMUNICATION'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'COMMUNICATION' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है (प्रत्येक अक्षर का उपयोग अधिकतम उतनी ही बार किया जाता है जितनी बार वह दिखाई देता है)?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'COMMUNICATION' में अक्षरों की उपलब्धता की जाँच करने पर: 'COUNTRY' के लिए ऐसे अक्षर (या आवृत्ति) की आवश्यकता होती है जो 'COMMUNICATION' में मौजूद नहीं है।"
+  },
+  {
+    "id": 130,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 1. Create, 2. Credit, 5. Cricket, 3. Crest, 4. Crew",
+    "options": {
+      "A": "1, 2, 3, 4, 5",
+      "B": "1, 2, 3, 5, 4",
+      "C": "2, 1, 3, 4, 5",
+      "D": "5, 4, 3, 2, 1"
+    },
+    "answer": "A",
+    "explanation": "Sorting alphabetically gives: Create, Credit, Crest, Crew, Cricket, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 1. Create, 2. Credit, 5. Cricket, 3. Crest, 4. Crew",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णमाला के अनुसार व्यवस्थित करने पर प्राप्त होता है: Create, Credit, Crest, Crew, Cricket, जो क्रम 1, 2, 3, 4, 5 से मेल खाता है।"
+  },
+  {
+    "id": 131,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 4. Distribution, 5. Retail, 2. Manufacturing, 3. Packaging, 1. Raw Material",
+    "options": {
+      "A": "1, 2, 3, 4, 5",
+      "B": "1, 2, 3, 5, 4",
+      "C": "2, 1, 3, 4, 5",
+      "D": "5, 4, 3, 2, 1"
+    },
+    "answer": "A",
+    "explanation": "Standard supply-chain sequence. Correct order: Raw Material -> Manufacturing -> Packaging -> Distribution -> Retail (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 4. Distribution, 5. Retail, 2. Manufacturing, 3. Packaging, 1. Raw Material",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "मानक आपूर्ति श्रृंखला क्रम। सही क्रम: Raw Material -> Manufacturing -> Packaging -> Distribution -> Retail (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 132,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'PREPARATION' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "REPEAT",
+      "B": "RATION",
+      "C": "PARENT",
+      "D": "PARTNER"
+    },
+    "answer": "D",
+    "explanation": "Checking letter availability in 'PREPARATION': 'PARTNER' requires a letter (or frequency) not present in 'PREPARATION'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'PREPARATION' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है (प्रत्येक अक्षर का उपयोग अधिकतम उतनी ही बार किया जाता है जितनी बार वह दिखाई देता है)?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'PREPARATION' में अक्षरों की उपलब्धता की जाँच करने पर: 'PARTNER' के लिए ऐसे अक्षर (या आवृत्ति) की आवश्यकता होती है जो 'PREPARATION' में मौजूद नहीं है।"
+  },
+  {
+    "id": 133,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 4. Broad, 1. Bright, 3. Brisk, 2. Bring, 5. Broken",
+    "options": {
+      "A": "2, 1, 3, 4, 5",
+      "B": "1, 2, 3, 5, 4",
+      "C": "1, 2, 3, 4, 5",
+      "D": "5, 4, 3, 2, 1"
+    },
+    "answer": "C",
+    "explanation": "Sorting alphabetically gives: Bright, Bring, Brisk, Broad, Broken, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 4. Broad, 1. Bright, 3. Brisk, 2. Bring, 5. Broken",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णमाला के अनुसार व्यवस्थित करने पर प्राप्त होता है: Bright, Bring, Brisk, Broad, Broken, जो क्रम 1, 2, 3, 4, 5 से मेल खाता है।"
+  },
+  {
+    "id": 134,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 5. Country, 4. State, 3. District, 1. Village, 2. Taluka",
+    "options": {
+      "A": "2, 1, 3, 4, 5",
+      "B": "5, 4, 3, 2, 1",
+      "C": "1, 2, 3, 4, 5",
+      "D": "1, 2, 3, 5, 4"
+    },
+    "answer": "C",
+    "explanation": "Ascending order of administrative hierarchy. Correct order: Village -> Taluka -> District -> State -> Country (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 5. Country, 4. State, 3. District, 1. Village, 2. Taluka",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "प्रशासनिक पदानुक्रम का आरोही क्रम। सही क्रम: Village -> Taluka -> District -> State -> Country (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 135,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'EXAMINATION' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "MOTION",
+      "B": "NATION",
+      "C": "ANIMATE",
+      "D": "TAXI"
+    },
+    "answer": "C",
+    "explanation": "Checking letter availability in 'EXAMINATION': 'ANIMATE' requires a letter (or frequency) not present in 'EXAMINATION'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'EXAMINATION' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है (प्रत्येक अक्षर का उपयोग अधिकतम उतनी ही बार किया जाता है जितनी बार वह दिखाई देता है)?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'EXAMINATION' में अक्षरों की उपलब्धता की जाँच करने पर: 'ANIMATE' के लिए ऐसे अक्षर (या आवृत्ति) की आवश्यकता होती है जो 'EXAMINATION' में मौजूद नहीं है।"
+  },
+  {
+    "id": 136,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 2. Signify, 1. Signal, 3. Silent, 5. Similar, 4. Silver",
+    "options": {
+      "A": "5, 4, 3, 2, 1",
+      "B": "1, 2, 3, 4, 5",
+      "C": "2, 1, 3, 4, 5",
+      "D": "1, 2, 3, 5, 4"
+    },
+    "answer": "B",
+    "explanation": "Sorting alphabetically gives: Signal, Signify, Silent, Silver, Similar, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 2. Signify, 1. Signal, 3. Silent, 5. Similar, 4. Silver",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णमाला के अनुसार व्यवस्थित करने पर प्राप्त होता है: Signal, Signify, Silent, Silver, Similar, जो क्रम 1, 2, 3, 4, 5 से मेल खाता है।"
+  },
+  {
+    "id": 137,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 3. Word, 1. Paragraph, 2. Sentence, 5. Alphabet, 4. Letter",
+    "options": {
+      "A": "1, 2, 3, 4, 5",
+      "B": "1, 2, 3, 5, 4",
+      "C": "2, 1, 3, 4, 5",
+      "D": "5, 4, 3, 2, 1"
+    },
+    "answer": "A",
+    "explanation": "Descending order of linguistic units. Correct order: Paragraph -> Sentence -> Word -> Letter -> Alphabet (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 3. Word, 1. Paragraph, 2. Sentence, 5. Alphabet, 4. Letter",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "भाषाई इकाइयों का अवरोही क्रम। सही क्रम: Paragraph -> Sentence -> Word -> Letter -> Alphabet (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 138,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'ARCHITECTURE' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "TEACHER",
+      "B": "CREATE",
+      "C": "REACT",
+      "D": "CHART"
+    },
+    "answer": "A",
+    "explanation": "Checking letter availability in 'ARCHITECTURE': 'TEACHER' requires a letter (or frequency) not present in 'ARCHITECTURE'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'ARCHITECTURE' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है (प्रत्येक अक्षर का उपयोग अधिकतम उतनी ही बार किया जाता है जितनी बार वह दिखाई देता है)?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'ARCHITECTURE' में अक्षरों की उपलब्धता की जाँच करने पर: 'TEACHER' के लिए ऐसे अक्षर (या आवृत्ति) की आवश्यकता होती है जो 'ARCHITECTURE' में मौजूद नहीं है।"
+  },
+  {
+    "id": 139,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 3. Strength, 5. Stretch, 1. Stream, 2. Street, 4. Stress",
+    "options": {
+      "A": "5, 4, 3, 2, 1",
+      "B": "1, 2, 3, 5, 4",
+      "C": "1, 2, 3, 4, 5",
+      "D": "2, 1, 3, 4, 5"
+    },
+    "answer": "C",
+    "explanation": "Sorting alphabetically gives: Stream, Street, Strength, Stress, Stretch, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 3. Strength, 5. Stretch, 1. Stream, 2. Street, 4. Stress",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णमाला के अनुसार व्यवस्थित करने पर प्राप्त होता है: Stream, Street, Strength, Stress, Stretch, जो क्रम 1, 2, 3, 4, 5 से मेल खाता है।"
+  },
+  {
+    "id": 140,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 1. Cloud, 3. Stream, 5. Ocean, 4. River, 2. Rain",
+    "options": {
+      "A": "1, 2, 3, 4, 5",
+      "B": "1, 2, 3, 5, 4",
+      "C": "5, 4, 3, 2, 1",
+      "D": "2, 1, 3, 4, 5"
+    },
+    "answer": "A",
+    "explanation": "Logical progression of the water cycle. Correct order: Cloud -> Rain -> Stream -> River -> Ocean (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 1. Cloud, 3. Stream, 5. Ocean, 4. River, 2. Rain",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जल चक्र की तार्किक प्रगति। सही क्रम: Cloud -> Rain -> Stream -> River -> Ocean (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 141,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'EXAMINATION' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "TAXI",
+      "B": "NATION",
+      "C": "MOTION",
+      "D": "ANIMATE"
+    },
+    "answer": "D",
+    "explanation": "Checking letter availability in 'EXAMINATION': 'ANIMATE' requires a letter (or frequency) not present in 'EXAMINATION'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'EXAMINATION' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है (प्रत्येक अक्षर का उपयोग अधिकतम उतनी ही बार किया जाता है जितनी बार वह दिखाई देता है)?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'EXAMINATION' में अक्षरों की उपलब्धता की जाँच करने पर: 'ANIMATE' के लिए ऐसे अक्षर (या आवृत्ति) की आवश्यकता होती है जो 'EXAMINATION' में मौजूद नहीं है।"
+  },
+  {
+    "id": 142,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 5. Platform, 1. Planet, 4. Plate, 2. Plant, 3. Plastic",
+    "options": {
+      "A": "1, 2, 3, 5, 4",
+      "B": "1, 2, 3, 4, 5",
+      "C": "5, 4, 3, 2, 1",
+      "D": "2, 1, 3, 4, 5"
+    },
+    "answer": "B",
+    "explanation": "Sorting alphabetically gives: Planet, Plant, Plastic, Plate, Platform, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 5. Platform, 1. Planet, 4. Plate, 2. Plant, 3. Plastic",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णमाला के अनुसार व्यवस्थित करने पर प्राप्त होता है: Planet, Plant, Plastic, Plate, Platform, जो क्रम 1, 2, 3, 4, 5 से मेल खाता है।"
+  },
+  {
+    "id": 143,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 1. Paragraph, 2. Sentence, 5. Alphabet, 3. Word, 4. Letter",
+    "options": {
+      "A": "2, 1, 3, 4, 5",
+      "B": "5, 4, 3, 2, 1",
+      "C": "1, 2, 3, 4, 5",
+      "D": "1, 2, 3, 5, 4"
+    },
+    "answer": "C",
+    "explanation": "Descending order of linguistic units. Correct order: Paragraph -> Sentence -> Word -> Letter -> Alphabet (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 1. Paragraph, 2. Sentence, 5. Alphabet, 3. Word, 4. Letter",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "भाषाई इकाइयों का अवरोही क्रम। सही क्रम: Paragraph -> Sentence -> Word -> Letter -> Alphabet (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 144,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'ARCHITECTURE' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "CREATE",
+      "B": "REACT",
+      "C": "TEACHER",
+      "D": "CHART"
+    },
+    "answer": "C",
+    "explanation": "Checking letter availability in 'ARCHITECTURE': 'TEACHER' requires a letter (or frequency) not present in 'ARCHITECTURE'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'ARCHITECTURE' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है (प्रत्येक अक्षर का उपयोग अधिकतम उतनी ही बार किया जाता है जितनी बार वह दिखाई देता है)?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'ARCHITECTURE' में अक्षरों की उपलब्धता की जाँच करने पर: 'TEACHER' के लिए ऐसे अक्षर (या आवृत्ति) की आवश्यकता होती है जो 'ARCHITECTURE' में मौजूद नहीं है।"
+  },
+  {
+    "id": 145,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 4. Stress, 3. Strength, 1. Stream, 2. Street, 5. Stretch",
+    "options": {
+      "A": "5, 4, 3, 2, 1",
+      "B": "1, 2, 3, 4, 5",
+      "C": "2, 1, 3, 4, 5",
+      "D": "1, 2, 3, 5, 4"
+    },
+    "answer": "B",
+    "explanation": "Sorting alphabetically gives: Stream, Street, Strength, Stress, Stretch, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 4. Stress, 3. Strength, 1. Stream, 2. Street, 5. Stretch",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णमाला के अनुसार व्यवस्थित करने पर प्राप्त होता है: Stream, Street, Strength, Stress, Stretch, जो क्रम 1, 2, 3, 4, 5 से मेल खाता है।"
+  },
+  {
+    "id": 146,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 5. Harvest, 3. Flower, 2. Plant, 4. Fruit, 1. Seed",
+    "options": {
+      "A": "1, 2, 3, 5, 4",
+      "B": "5, 4, 3, 2, 1",
+      "C": "2, 1, 3, 4, 5",
+      "D": "1, 2, 3, 4, 5"
+    },
+    "answer": "D",
+    "explanation": "Natural growth cycle from planting a seed to harvesting. Correct order: Seed -> Plant -> Flower -> Fruit -> Harvest (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 5. Harvest, 3. Flower, 2. Plant, 4. Fruit, 1. Seed",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "बीज बोने से लेकर कटाई तक का प्राकृतिक विकास चक्र। सही क्रम: Seed -> Plant -> Flower -> Fruit -> Harvest (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 147,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'ADMINISTRATION' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "MINISTER",
+      "B": "RATION",
+      "C": "STRAIN",
+      "D": "STATION"
+    },
+    "answer": "A",
+    "explanation": "Checking letter availability in 'ADMINISTRATION': 'MINISTER' requires a letter (or frequency) not present in 'ADMINISTRATION'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'ADMINISTRATION' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है (प्रत्येक अक्षर का उपयोग अधिकतम उतनी ही बार किया जाता है जितनी बार वह दिखाई देता है)?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'ADMINISTRATION' में अक्षरों की उपलब्धता की जाँच करने पर: 'MINISTER' के लिए ऐसे अक्षर (या आवृत्ति) की आवश्यकता होती है जो 'ADMINISTRATION' में मौजूद नहीं है।"
+  },
+  {
+    "id": 148,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 1. Market, 4. Match, 5. Matrix, 3. Master, 2. Marvel",
+    "options": {
+      "A": "1, 2, 3, 5, 4",
+      "B": "2, 1, 3, 4, 5",
+      "C": "5, 4, 3, 2, 1",
+      "D": "1, 2, 3, 4, 5"
+    },
+    "answer": "D",
+    "explanation": "Sorting alphabetically gives: Market, Marvel, Master, Match, Matrix, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 1. Market, 4. Match, 5. Matrix, 3. Master, 2. Marvel",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णमाला के अनुसार व्यवस्थित करने पर प्राप्त होता है: Market, Marvel, Master, Match, Matrix, जो क्रम 1, 2, 3, 4, 5 से मेल खाता है।"
+  },
+  {
+    "id": 149,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 5. Harvest, 3. Flower, 1. Seed, 4. Fruit, 2. Plant",
+    "options": {
+      "A": "2, 1, 3, 4, 5",
+      "B": "1, 2, 3, 4, 5",
+      "C": "1, 2, 3, 5, 4",
+      "D": "5, 4, 3, 2, 1"
+    },
+    "answer": "B",
+    "explanation": "Natural growth cycle from planting a seed to harvesting. Correct order: Seed -> Plant -> Flower -> Fruit -> Harvest (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 5. Harvest, 3. Flower, 1. Seed, 4. Fruit, 2. Plant",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "बीज बोने से लेकर कटाई तक का प्राकृतिक विकास चक्र। सही क्रम: Seed -> Plant -> Flower -> Fruit -> Harvest (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 150,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'PREPARATION' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "RATION",
+      "B": "REPEAT",
+      "C": "PARTNER",
+      "D": "PARENT"
+    },
+    "answer": "C",
+    "explanation": "Checking letter availability in 'PREPARATION': 'PARTNER' requires a letter (or frequency) not present in 'PREPARATION'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'PREPARATION' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है (प्रत्येक अक्षर का उपयोग अधिकतम उतनी ही बार किया जाता है जितनी बार वह दिखाई देता है)?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'PREPARATION' में अक्षरों की उपलब्धता की जाँच करने पर: 'PARTNER' के लिए ऐसे अक्षर (या आवृत्ति) की आवश्यकता होती है जो 'PREPARATION' में मौजूद नहीं है।"
+  },
+  {
+    "id": 151,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 4. Broad, 3. Brisk, 2. Bring, 1. Bright, 5. Broken",
+    "options": {
+      "A": "1, 2, 3, 4, 5",
+      "B": "1, 2, 3, 5, 4",
+      "C": "2, 1, 3, 4, 5",
+      "D": "5, 4, 3, 2, 1"
+    },
+    "answer": "A",
+    "explanation": "Sorting alphabetically gives: Bright, Bring, Brisk, Broad, Broken, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 4. Broad, 3. Brisk, 2. Bring, 1. Bright, 5. Broken",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णमाला के अनुसार व्यवस्थित करने पर: Bright, Bring, Brisk, Broad, Broken, जो कि क्रम 1, 2, 3, 4, 5 से मेल खाता है।"
+  },
+  {
+    "id": 152,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 3. District, 1. Village, 2. Taluka, 4. State, 5. Country",
+    "options": {
+      "A": "2, 1, 3, 4, 5",
+      "B": "5, 4, 3, 2, 1",
+      "C": "1, 2, 3, 5, 4",
+      "D": "1, 2, 3, 4, 5"
+    },
+    "answer": "D",
+    "explanation": "Ascending order of administrative hierarchy. Correct order: Village -> Taluka -> District -> State -> Country (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 3. District, 1. Village, 2. Taluka, 4. State, 5. Country",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "प्रशासनिक पदानुक्रम का आरोही क्रम। सही क्रम: Village -> Taluka -> District -> State -> Country (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 153,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'PREPARATION' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "PARTNER",
+      "B": "RATION",
+      "C": "PARENT",
+      "D": "REPEAT"
+    },
+    "answer": "A",
+    "explanation": "Checking letter availability in 'PREPARATION': 'PARTNER' requires a letter (or frequency) not present in 'PREPARATION'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'PREPARATION' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है (प्रत्येक अक्षर का उपयोग अधिकतम उतनी ही बार किया जाता है जितनी बार वह आता है)?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'PREPARATION' में अक्षरों की उपलब्धता की जाँच करना: 'PARTNER' के लिए ऐसे अक्षर (या आवृत्ति) की आवश्यकता होती है जो 'PREPARATION' में मौजूद नहीं है।"
+  },
+  {
+    "id": 154,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 4. Crew, 5. Cricket, 2. Credit, 3. Crest, 1. Create",
+    "options": {
+      "A": "1, 2, 3, 4, 5",
+      "B": "5, 4, 3, 2, 1",
+      "C": "2, 1, 3, 4, 5",
+      "D": "1, 2, 3, 5, 4"
+    },
+    "answer": "A",
+    "explanation": "Sorting alphabetically gives: Create, Credit, Crest, Crew, Cricket, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 4. Crew, 5. Cricket, 2. Credit, 3. Crest, 1. Create",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णमाला के अनुसार व्यवस्थित करने पर: Create, Credit, Crest, Crew, Cricket, जो कि क्रम 1, 2, 3, 4, 5 से मेल खाता है।"
+  },
+  {
+    "id": 155,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 4. Medicine, 2. Diagnosis, 1. Consultation, 3. Prescription, 5. Recovery",
+    "options": {
+      "A": "1, 2, 3, 5, 4",
+      "B": "2, 1, 3, 4, 5",
+      "C": "5, 4, 3, 2, 1",
+      "D": "1, 2, 3, 4, 5"
+    },
+    "answer": "D",
+    "explanation": "Logical sequence of medical treatment. Correct order: Consultation -> Diagnosis -> Prescription -> Medicine -> Recovery (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 4. Medicine, 2. Diagnosis, 1. Consultation, 3. Prescription, 5. Recovery",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "चिकित्सा उपचार का तार्किक क्रम। सही क्रम: Consultation -> Diagnosis -> Prescription -> Medicine -> Recovery (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 156,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'ENVIRONMENT' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "MENTOR",
+      "B": "MINOR",
+      "C": "MOVEMENT",
+      "D": "ENTER"
+    },
+    "answer": "C",
+    "explanation": "Checking letter availability in 'ENVIRONMENT': 'MOVEMENT' requires a letter (or frequency) not present in 'ENVIRONMENT'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'ENVIRONMENT' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है (प्रत्येक अक्षर का उपयोग अधिकतम उतनी ही बार किया जाता है जितनी बार वह आता है)?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'ENVIRONMENT' में अक्षरों की उपलब्धता की जाँच करना: 'MOVEMENT' के लिए ऐसे अक्षर (या आवृत्ति) की आवश्यकता होती है जो 'ENVIRONMENT' में मौजूद नहीं है।"
+  },
+  {
+    "id": 157,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 1. Bright, 3. Brisk, 5. Broken, 2. Bring, 4. Broad",
+    "options": {
+      "A": "5, 4, 3, 2, 1",
+      "B": "1, 2, 3, 4, 5",
+      "C": "1, 2, 3, 5, 4",
+      "D": "2, 1, 3, 4, 5"
+    },
+    "answer": "B",
+    "explanation": "Sorting alphabetically gives: Bright, Bring, Brisk, Broad, Broken, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 1. Bright, 3. Brisk, 5. Broken, 2. Bring, 4. Broad",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णमाला के अनुसार व्यवस्थित करने पर: Bright, Bring, Brisk, Broad, Broken, जो कि क्रम 1, 2, 3, 4, 5 से मेल खाता है।"
+  },
+  {
+    "id": 158,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 4. River, 5. Ocean, 1. Cloud, 2. Rain, 3. Stream",
+    "options": {
+      "A": "2, 1, 3, 4, 5",
+      "B": "1, 2, 3, 4, 5",
+      "C": "1, 2, 3, 5, 4",
+      "D": "5, 4, 3, 2, 1"
+    },
+    "answer": "B",
+    "explanation": "Logical progression of the water cycle. Correct order: Cloud -> Rain -> Stream -> River -> Ocean (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 4. River, 5. Ocean, 1. Cloud, 2. Rain, 3. Stream",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जल चक्र की तार्किक प्रगति। सही क्रम: Cloud -> Rain -> Stream -> River -> Ocean (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 159,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'ENVIRONMENT' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "MENTOR",
+      "B": "MOVEMENT",
+      "C": "MINOR",
+      "D": "ENTER"
+    },
+    "answer": "B",
+    "explanation": "Checking letter availability in 'ENVIRONMENT': 'MOVEMENT' requires a letter (or frequency) not present in 'ENVIRONMENT'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'ENVIRONMENT' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है (प्रत्येक अक्षर का उपयोग अधिकतम उतनी ही बार किया जाता है जितनी बार वह आता है)?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'ENVIRONMENT' में अक्षरों की उपलब्धता की जाँच करना: 'MOVEMENT' के लिए ऐसे अक्षर (या आवृत्ति) की आवश्यकता होती है जो 'ENVIRONMENT' में मौजूद नहीं है।"
+  },
+  {
+    "id": 160,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 4. Broad, 5. Broken, 1. Bright, 2. Bring, 3. Brisk",
+    "options": {
+      "A": "2, 1, 3, 4, 5",
+      "B": "1, 2, 3, 5, 4",
+      "C": "1, 2, 3, 4, 5",
+      "D": "5, 4, 3, 2, 1"
+    },
+    "answer": "C",
+    "explanation": "Sorting alphabetically gives: Bright, Bring, Brisk, Broad, Broken, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 4. Broad, 5. Broken, 1. Bright, 2. Bring, 3. Brisk",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णमाला के अनुसार व्यवस्थित करने पर: Bright, Bring, Brisk, Broad, Broken, जो कि क्रम 1, 2, 3, 4, 5 से मेल खाता है।"
+  },
+  {
+    "id": 161,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 2. Sentence, 1. Paragraph, 3. Word, 5. Alphabet, 4. Letter",
+    "options": {
+      "A": "5, 4, 3, 2, 1",
+      "B": "1, 2, 3, 4, 5",
+      "C": "2, 1, 3, 4, 5",
+      "D": "1, 2, 3, 5, 4"
+    },
+    "answer": "B",
+    "explanation": "Descending order of linguistic units. Correct order: Paragraph -> Sentence -> Word -> Letter -> Alphabet (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 2. Sentence, 1. Paragraph, 3. Word, 5. Alphabet, 4. Letter",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "भाषाई इकाइयों का अवरोही क्रम। सही क्रम: Paragraph -> Sentence -> Word -> Letter -> Alphabet (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 162,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'ARCHITECTURE' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "TEACHER",
+      "B": "CREATE",
+      "C": "CHART",
+      "D": "REACT"
+    },
+    "answer": "A",
+    "explanation": "Checking letter availability in 'ARCHITECTURE': 'TEACHER' requires a letter (or frequency) not present in 'ARCHITECTURE'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'ARCHITECTURE' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है (प्रत्येक अक्षर का उपयोग अधिकतम उतनी ही बार किया जाता है जितनी बार वह आता है)?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'ARCHITECTURE' में अक्षरों की उपलब्धता की जाँच करना: 'TEACHER' के लिए ऐसे अक्षर (या आवृत्ति) की आवश्यकता होती है जो 'ARCHITECTURE' में मौजूद नहीं है।"
+  },
+  {
+    "id": 163,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 2. Mandate, 3. Manner, 4. Mansion, 1. Manage, 5. Manual",
+    "options": {
+      "A": "2, 1, 3, 4, 5",
+      "B": "5, 4, 3, 2, 1",
+      "C": "1, 2, 3, 4, 5",
+      "D": "1, 2, 3, 5, 4"
+    },
+    "answer": "C",
+    "explanation": "Sorting alphabetically gives: Manage, Mandate, Manner, Mansion, Manual, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 2. Mandate, 3. Manner, 4. Mansion, 1. Manage, 5. Manual",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णमाला के अनुसार व्यवस्थित करने पर: Manage, Mandate, Manner, Mansion, Manual, जो कि क्रम 1, 2, 3, 4, 5 से मेल खाता है।"
+  },
+  {
+    "id": 164,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 5. Retail, 4. Distribution, 3. Packaging, 2. Manufacturing, 1. Raw Material",
+    "options": {
+      "A": "5, 4, 3, 2, 1",
+      "B": "1, 2, 3, 5, 4",
+      "C": "2, 1, 3, 4, 5",
+      "D": "1, 2, 3, 4, 5"
+    },
+    "answer": "D",
+    "explanation": "Standard supply-chain sequence. Correct order: Raw Material -> Manufacturing -> Packaging -> Distribution -> Retail (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 5. Retail, 4. Distribution, 3. Packaging, 2. Manufacturing, 1. Raw Material",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "मानक आपूर्ति श्रृंखला (सप्लाई चेन) क्रम। सही क्रम: Raw Material -> Manufacturing -> Packaging -> Distribution -> Retail (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 165,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'ADMINISTRATION' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "RATION",
+      "B": "STATION",
+      "C": "MINISTER",
+      "D": "STRAIN"
+    },
+    "answer": "C",
+    "explanation": "Checking letter availability in 'ADMINISTRATION': 'MINISTER' requires a letter (or frequency) not present in 'ADMINISTRATION'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'ADMINISTRATION' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है (प्रत्येक अक्षर का उपयोग अधिकतम उतनी ही बार किया जाता है जितनी बार वह आता है)?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'ADMINISTRATION' में अक्षरों की उपलब्धता की जाँच करना: 'MINISTER' के लिए ऐसे अक्षर (या आवृत्ति) की आवश्यकता होती है जो 'ADMINISTRATION' में मौजूद नहीं है।"
+  },
+  {
+    "id": 166,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 4. Match, 2. Marvel, 3. Master, 1. Market, 5. Matrix",
+    "options": {
+      "A": "1, 2, 3, 5, 4",
+      "B": "1, 2, 3, 4, 5",
+      "C": "5, 4, 3, 2, 1",
+      "D": "2, 1, 3, 4, 5"
+    },
+    "answer": "B",
+    "explanation": "Sorting alphabetically gives: Market, Marvel, Master, Match, Matrix, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 4. Match, 2. Marvel, 3. Master, 1. Market, 5. Matrix",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णमाला के अनुसार व्यवस्थित करने पर: Market, Marvel, Master, Match, Matrix, जो कि क्रम 1, 2, 3, 4, 5 से मेल खाता है।"
+  },
+  {
+    "id": 167,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 2. Diagnosis, 4. Medicine, 5. Recovery, 1. Consultation, 3. Prescription",
+    "options": {
+      "A": "2, 1, 3, 4, 5",
+      "B": "1, 2, 3, 5, 4",
+      "C": "5, 4, 3, 2, 1",
+      "D": "1, 2, 3, 4, 5"
+    },
+    "answer": "D",
+    "explanation": "Logical sequence of medical treatment. Correct order: Consultation -> Diagnosis -> Prescription -> Medicine -> Recovery (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 2. Diagnosis, 4. Medicine, 5. Recovery, 1. Consultation, 3. Prescription",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "चिकित्सा उपचार का तार्किक क्रम। सही क्रम: Consultation -> Diagnosis -> Prescription -> Medicine -> Recovery (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 168,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'EXAMINATION' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "NATION",
+      "B": "TAXI",
+      "C": "MOTION",
+      "D": "ANIMATE"
+    },
+    "answer": "D",
+    "explanation": "Checking letter availability in 'EXAMINATION': 'ANIMATE' requires a letter (or frequency) not present in 'EXAMINATION'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'EXAMINATION' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है (प्रत्येक अक्षर का उपयोग अधिकतम उतनी ही बार किया जाता है जितनी बार वह आता है)?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'EXAMINATION' में अक्षरों की उपलब्धता की जाँच करना: 'ANIMATE' के लिए ऐसे अक्षर (या आवृत्ति) की आवश्यकता होती है जो 'EXAMINATION' में मौजूद नहीं है।"
+  },
+  {
+    "id": 169,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 5. Manual, 3. Manner, 2. Mandate, 1. Manage, 4. Mansion",
+    "options": {
+      "A": "2, 1, 3, 4, 5",
+      "B": "5, 4, 3, 2, 1",
+      "C": "1, 2, 3, 4, 5",
+      "D": "1, 2, 3, 5, 4"
+    },
+    "answer": "C",
+    "explanation": "Sorting alphabetically gives: Manage, Mandate, Manner, Mansion, Manual, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 5. Manual, 3. Manner, 2. Mandate, 1. Manage, 4. Mansion",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णमाला के अनुसार व्यवस्थित करने पर: Manage, Mandate, Manner, Mansion, Manual, जो कि क्रम 1, 2, 3, 4, 5 से मेल खाता है।"
+  },
+  {
+    "id": 170,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 1. Paragraph, 3. Word, 2. Sentence, 5. Alphabet, 4. Letter",
+    "options": {
+      "A": "1, 2, 3, 5, 4",
+      "B": "5, 4, 3, 2, 1",
+      "C": "2, 1, 3, 4, 5",
+      "D": "1, 2, 3, 4, 5"
+    },
+    "answer": "D",
+    "explanation": "Descending order of linguistic units. Correct order: Paragraph -> Sentence -> Word -> Letter -> Alphabet (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 1. Paragraph, 3. Word, 2. Sentence, 5. Alphabet, 4. Letter",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "भाषाई इकाइयों का अवरोही क्रम। सही क्रम: Paragraph -> Sentence -> Word -> Letter -> Alphabet (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 171,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'PREPARATION' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "RATION",
+      "B": "REPEAT",
+      "C": "PARTNER",
+      "D": "PARENT"
+    },
+    "answer": "C",
+    "explanation": "Checking letter availability in 'PREPARATION': 'PARTNER' requires a letter (or frequency) not present in 'PREPARATION'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'PREPARATION' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है (प्रत्येक अक्षर का उपयोग अधिकतम उतनी ही बार किया जाता है जितनी बार वह आता है)?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'PREPARATION' में अक्षरों की उपलब्धता की जाँच करना: 'PARTNER' के लिए ऐसे अक्षर (या आवृत्ति) की आवश्यकता होती है जो 'PREPARATION' में मौजूद नहीं है।"
+  },
+  {
+    "id": 172,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 5. Navigate, 1. Nation, 3. Nature, 2. Native, 4. Naval",
+    "options": {
+      "A": "2, 1, 3, 4, 5",
+      "B": "1, 2, 3, 5, 4",
+      "C": "5, 4, 3, 2, 1",
+      "D": "1, 2, 3, 4, 5"
+    },
+    "answer": "D",
+    "explanation": "Sorting alphabetically gives: Nation, Native, Nature, Naval, Navigate, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 5. Navigate, 1. Nation, 3. Nature, 2. Native, 4. Naval",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णमाला के अनुसार व्यवस्थित करने पर: Nation, Native, Nature, Naval, Navigate, जो कि क्रम 1, 2, 3, 4, 5 से मेल खाता है।"
+  },
+  {
+    "id": 173,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 1. Raw Material, 2. Manufacturing, 3. Packaging, 4. Distribution, 5. Retail",
+    "options": {
+      "A": "2, 1, 3, 4, 5",
+      "B": "5, 4, 3, 2, 1",
+      "C": "1, 2, 3, 4, 5",
+      "D": "1, 2, 3, 5, 4"
+    },
+    "answer": "C",
+    "explanation": "Standard supply-chain sequence. Correct order: Raw Material -> Manufacturing -> Packaging -> Distribution -> Retail (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 1. Raw Material, 2. Manufacturing, 3. Packaging, 4. Distribution, 5. Retail",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "मानक आपूर्ति श्रृंखला (सप्लाई चेन) क्रम। सही क्रम: Raw Material -> Manufacturing -> Packaging -> Distribution -> Retail (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 174,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'EXAMINATION' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "MOTION",
+      "B": "ANIMATE",
+      "C": "TAXI",
+      "D": "NATION"
+    },
+    "answer": "B",
+    "explanation": "Checking letter availability in 'EXAMINATION': 'ANIMATE' requires a letter (or frequency) not present in 'EXAMINATION'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'EXAMINATION' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है (प्रत्येक अक्षर का उपयोग अधिकतम उतनी ही बार किया जाता है जितनी बार वह आता है)?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'EXAMINATION' में अक्षरों की उपलब्धता की जाँच करना: 'ANIMATE' के लिए ऐसे अक्षर (या आवृत्ति) की आवश्यकता होती है जो 'EXAMINATION' में मौजूद नहीं है।"
+  },
+  {
+    "id": 175,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 2. Mandate, 5. Manual, 3. Manner, 4. Mansion, 1. Manage",
+    "options": {
+      "A": "5, 4, 3, 2, 1",
+      "B": "2, 1, 3, 4, 5",
+      "C": "1, 2, 3, 4, 5",
+      "D": "1, 2, 3, 5, 4"
+    },
+    "answer": "C",
+    "explanation": "Sorting alphabetically gives: Manage, Mandate, Manner, Mansion, Manual, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 2. Mandate, 5. Manual, 3. Manner, 4. Mansion, 1. Manage",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णमाला के अनुसार व्यवस्थित करने पर: Manage, Mandate, Manner, Mansion, Manual, जो कि क्रम 1, 2, 3, 4, 5 से मेल खाता है।"
+  },
+  {
+    "id": 176,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 3. Interview, 4. Selection, 2. Exam, 1. Application, 5. Appointment",
+    "options": {
+      "A": "5, 4, 3, 2, 1",
+      "B": "1, 2, 3, 4, 5",
+      "C": "2, 1, 3, 4, 5",
+      "D": "1, 2, 3, 5, 4"
+    },
+    "answer": "B",
+    "explanation": "Standard chronological recruitment process. Correct order: Application -> Exam -> Interview -> Selection -> Appointment (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 3. साक्षात्कार (Interview), 4. चयन (Selection), 2. परीक्षा (Exam), 1. आवेदन (Application), 5. नियुक्ति (Appointment)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "मानक कालानुक्रमिक भर्ती प्रक्रिया। सही क्रम: आवेदन -> परीक्षा -> साक्षात्कार -> चयन -> नियुक्ति (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 177,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'ENVIRONMENT' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "MENTOR",
+      "B": "ENTER",
+      "C": "MOVEMENT",
+      "D": "MINOR"
+    },
+    "answer": "C",
+    "explanation": "Checking letter availability in 'ENVIRONMENT': 'MOVEMENT' requires a letter (or frequency) not present in 'ENVIRONMENT'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'ENVIRONMENT' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है (प्रत्येक अक्षर का उपयोग अधिकतम उतनी ही बार किया जाता है जितनी बार वह प्रकट होता है)?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'ENVIRONMENT' में अक्षरों की उपलब्धता की जाँच करना: 'MOVEMENT' के लिए एक ऐसे अक्षर (या आवृत्ति) की आवश्यकता होती है जो 'ENVIRONMENT' में मौजूद नहीं है।"
+  },
+  {
+    "id": 178,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 4. Press, 5. Pretend, 1. Prepare, 3. Preserve, 2. Present",
+    "options": {
+      "A": "5, 4, 3, 2, 1",
+      "B": "1, 2, 3, 5, 4",
+      "C": "1, 2, 3, 4, 5",
+      "D": "2, 1, 3, 4, 5"
+    },
+    "answer": "C",
+    "explanation": "Sorting alphabetically gives: Prepare, Present, Preserve, Press, Pretend, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 4. Press, 5. Pretend, 1. Prepare, 3. Preserve, 2. Present",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णमाला के अनुसार व्यवस्थित करने पर प्राप्त होता है: Prepare, Present, Preserve, Press, Pretend, जो क्रम 1, 2, 3, 4, 5 से मेल खाता है।"
+  },
+  {
+    "id": 179,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 1. Village, 3. District, 4. State, 2. Taluka, 5. Country",
+    "options": {
+      "A": "1, 2, 3, 5, 4",
+      "B": "5, 4, 3, 2, 1",
+      "C": "1, 2, 3, 4, 5",
+      "D": "2, 1, 3, 4, 5"
+    },
+    "answer": "C",
+    "explanation": "Ascending order of administrative hierarchy. Correct order: Village -> Taluka -> District -> State -> Country (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 1. गाँव (Village), 3. जिला (District), 4. राज्य (State), 2. तालुक (Taluka), 5. देश (Country)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "प्रशासनिक पदानुक्रम का आरोही क्रम। सही क्रम: गाँव -> तालुक -> जिला -> राज्य -> देश (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 180,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'PREPARATION' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "PARTNER",
+      "B": "RATION",
+      "C": "PARENT",
+      "D": "REPEAT"
+    },
+    "answer": "A",
+    "explanation": "Checking letter availability in 'PREPARATION': 'PARTNER' requires a letter (or frequency) not present in 'PREPARATION'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'PREPARATION' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है (प्रत्येक अक्षर का उपयोग अधिकतम उतनी ही बार किया जाता है जितनी बार वह प्रकट होता है)?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'PREPARATION' में अक्षरों की उपलब्धता की जाँच करना: 'PARTNER' के लिए एक ऐसे अक्षर (या आवृत्ति) की आवश्यकता होती है जो 'PREPARATION' में मौजूद नहीं है।"
+  },
+  {
+    "id": 181,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 1. Prepare, 2. Present, 5. Pretend, 4. Press, 3. Preserve",
+    "options": {
+      "A": "2, 1, 3, 4, 5",
+      "B": "1, 2, 3, 4, 5",
+      "C": "1, 2, 3, 5, 4",
+      "D": "5, 4, 3, 2, 1"
+    },
+    "answer": "B",
+    "explanation": "Sorting alphabetically gives: Prepare, Present, Preserve, Press, Pretend, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 1. Prepare, 2. Present, 5. Pretend, 4. Press, 3. Preserve",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णमाला के अनुसार व्यवस्थित करने पर प्राप्त होता है: Prepare, Present, Preserve, Press, Pretend, जो क्रम 1, 2, 3, 4, 5 से मेल खाता है।"
+  },
+  {
+    "id": 182,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 1. Cloud, 5. Ocean, 3. Stream, 2. Rain, 4. River",
+    "options": {
+      "A": "2, 1, 3, 4, 5",
+      "B": "5, 4, 3, 2, 1",
+      "C": "1, 2, 3, 4, 5",
+      "D": "1, 2, 3, 5, 4"
+    },
+    "answer": "C",
+    "explanation": "Logical progression of the water cycle. Correct order: Cloud -> Rain -> Stream -> River -> Ocean (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 1. बादल (Cloud), 5. महासागर (Ocean), 3. धारा (Stream), 2. वर्षा (Rain), 4. नदी (River)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "जल चक्र की तार्किक प्रगति। सही क्रम: बादल -> वर्षा -> धारा -> नदी -> महासागर (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 183,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'PREPARATION' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "PARENT",
+      "B": "PARTNER",
+      "C": "REPEAT",
+      "D": "RATION"
+    },
+    "answer": "B",
+    "explanation": "Checking letter availability in 'PREPARATION': 'PARTNER' requires a letter (or frequency) not present in 'PREPARATION'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'PREPARATION' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है (प्रत्येक अक्षर का उपयोग अधिकतम उतनी ही बार किया जाता है जितनी बार वह प्रकट होता है)?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'PREPARATION' में अक्षरों की उपलब्धता की जाँच करना: 'PARTNER' के लिए एक ऐसे अक्षर (या आवृत्ति) की आवश्यकता होती है जो 'PREPARATION' में मौजूद नहीं है।"
+  },
+  {
+    "id": 184,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 2. Native, 1. Nation, 3. Nature, 5. Navigate, 4. Naval",
+    "options": {
+      "A": "2, 1, 3, 4, 5",
+      "B": "1, 2, 3, 5, 4",
+      "C": "1, 2, 3, 4, 5",
+      "D": "5, 4, 3, 2, 1"
+    },
+    "answer": "C",
+    "explanation": "Sorting alphabetically gives: Nation, Native, Nature, Naval, Navigate, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 2. Native, 1. Nation, 3. Nature, 5. Navigate, 4. Naval",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णमाला के अनुसार व्यवस्थित करने पर प्राप्त होता है: Nation, Native, Nature, Naval, Navigate, जो क्रम 1, 2, 3, 4, 5 से मेल खाता है।"
+  },
+  {
+    "id": 185,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 4. Room, 5. Switch On, 2. Lock, 1. Key, 3. Door",
+    "options": {
+      "A": "1, 2, 3, 5, 4",
+      "B": "5, 4, 3, 2, 1",
+      "C": "2, 1, 3, 4, 5",
+      "D": "1, 2, 3, 4, 5"
+    },
+    "answer": "D",
+    "explanation": "Logical order of entering a room. Correct order: Key -> Lock -> Door -> Room -> Switch On (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 4. कमरा (Room), 5. स्विच ऑन (Switch On), 2. ताला (Lock), 1. चाबी (Key), 3. दरवाजा (Door)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "कमरे में प्रवेश करने का तार्किक क्रम। सही क्रम: चाबी -> ताला -> दरवाजा -> कमरा -> स्विच ऑन (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 186,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'ADMINISTRATION' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "STRAIN",
+      "B": "MINISTER",
+      "C": "STATION",
+      "D": "RATION"
+    },
+    "answer": "B",
+    "explanation": "Checking letter availability in 'ADMINISTRATION': 'MINISTER' requires a letter (or frequency) not present in 'ADMINISTRATION'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'ADMINISTRATION' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है (प्रत्येक अक्षर का उपयोग अधिकतम उतनी ही बार किया जाता है जितनी बार वह प्रकट होता है)?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'ADMINISTRATION' में अक्षरों की उपलब्धता की जाँच करना: 'MINISTER' के लिए एक ऐसे अक्षर (या आवृत्ति) की आवश्यकता होती है जो 'ADMINISTRATION' में मौजूद नहीं है।"
+  },
+  {
+    "id": 187,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 3. Manner, 1. Manage, 4. Mansion, 5. Manual, 2. Mandate",
+    "options": {
+      "A": "5, 4, 3, 2, 1",
+      "B": "1, 2, 3, 4, 5",
+      "C": "1, 2, 3, 5, 4",
+      "D": "2, 1, 3, 4, 5"
+    },
+    "answer": "B",
+    "explanation": "Sorting alphabetically gives: Manage, Mandate, Manner, Mansion, Manual, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 3. Manner, 1. Manage, 4. Mansion, 5. Manual, 2. Mandate",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णमाला के अनुसार व्यवस्थित करने पर प्राप्त होता है: Manage, Mandate, Manner, Mansion, Manual, जो क्रम 1, 2, 3, 4, 5 से मेल खाता है।"
+  },
+  {
+    "id": 188,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 4. Room, 5. Switch On, 3. Door, 1. Key, 2. Lock",
+    "options": {
+      "A": "5, 4, 3, 2, 1",
+      "B": "1, 2, 3, 4, 5",
+      "C": "2, 1, 3, 4, 5",
+      "D": "1, 2, 3, 5, 4"
+    },
+    "answer": "B",
+    "explanation": "Logical order of entering a room. Correct order: Key -> Lock -> Door -> Room -> Switch On (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 4. कमरा (Room), 5. स्विच ऑन (Switch On), 3. दरवाजा (Door), 1. चाबी (Key), 2. ताला (Lock)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "कमरे में प्रवेश करने का तार्किक क्रम। सही क्रम: चाबी -> ताला -> दरवाजा -> कमरा -> स्विच ऑन (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 189,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'ENVIRONMENT' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "MOVEMENT",
+      "B": "MINOR",
+      "C": "ENTER",
+      "D": "MENTOR"
+    },
+    "answer": "A",
+    "explanation": "Checking letter availability in 'ENVIRONMENT': 'MOVEMENT' requires a letter (or frequency) not present in 'ENVIRONMENT'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'ENVIRONMENT' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है (प्रत्येक अक्षर का उपयोग अधिकतम उतनी ही बार किया जाता है जितनी बार वह प्रकट होता है)?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'ENVIRONMENT' में अक्षरों की उपलब्धता की जाँच करना: 'MOVEMENT' के लिए एक ऐसे अक्षर (या आवृत्ति) की आवश्यकता होती है जो 'ENVIRONMENT' में मौजूद नहीं है।"
+  },
+  {
+    "id": 190,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 1. Bright, 2. Bring, 3. Brisk, 5. Broken, 4. Broad",
+    "options": {
+      "A": "1, 2, 3, 4, 5",
+      "B": "5, 4, 3, 2, 1",
+      "C": "1, 2, 3, 5, 4",
+      "D": "2, 1, 3, 4, 5"
+    },
+    "answer": "A",
+    "explanation": "Sorting alphabetically gives: Bright, Bring, Brisk, Broad, Broken, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 1. Bright, 2. Bring, 3. Brisk, 5. Broken, 4. Broad",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णमाला के अनुसार व्यवस्थित करने पर प्राप्त होता है: Bright, Bring, Brisk, Broad, Broken, जो क्रम 1, 2, 3, 4, 5 से मेल खाता है।"
+  },
+  {
+    "id": 191,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 5. Retail, 2. Manufacturing, 3. Packaging, 1. Raw Material, 4. Distribution",
+    "options": {
+      "A": "5, 4, 3, 2, 1",
+      "B": "1, 2, 3, 5, 4",
+      "C": "1, 2, 3, 4, 5",
+      "D": "2, 1, 3, 4, 5"
+    },
+    "answer": "C",
+    "explanation": "Standard supply-chain sequence. Correct order: Raw Material -> Manufacturing -> Packaging -> Distribution -> Retail (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 5. खुदरा (Retail), 2. विनिर्माण (Manufacturing), 3. पैकेजिंग (Packaging), 1. कच्चा माल (Raw Material), 4. वितरण (Distribution)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "मानक आपूर्ति-शृंखला क्रम। सही क्रम: कच्चा माल -> विनिर्माण -> पैकेजिंग -> वितरण -> खुदरा (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 192,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'EXAMINATION' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "NATION",
+      "B": "MOTION",
+      "C": "ANIMATE",
+      "D": "TAXI"
+    },
+    "answer": "C",
+    "explanation": "Checking letter availability in 'EXAMINATION': 'ANIMATE' requires a letter (or frequency) not present in 'EXAMINATION'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'EXAMINATION' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है (प्रत्येक अक्षर का उपयोग अधिकतम उतनी ही बार किया जाता है जितनी बार वह प्रकट होता है)?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'EXAMINATION' में अक्षरों की उपलब्धता की जाँच करना: 'ANIMATE' के लिए एक ऐसे अक्षर (या आवृत्ति) की आवश्यकता होती है जो 'EXAMINATION' में मौजूद नहीं है।"
+  },
+  {
+    "id": 193,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 5. Cricket, 2. Credit, 4. Crew, 3. Crest, 1. Create",
+    "options": {
+      "A": "1, 2, 3, 5, 4",
+      "B": "5, 4, 3, 2, 1",
+      "C": "1, 2, 3, 4, 5",
+      "D": "2, 1, 3, 4, 5"
+    },
+    "answer": "C",
+    "explanation": "Sorting alphabetically gives: Create, Credit, Crest, Crew, Cricket, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 5. Cricket, 2. Credit, 4. Crew, 3. Crest, 1. Create",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णमाला के अनुसार व्यवस्थित करने पर प्राप्त होता है: Create, Credit, Crest, Crew, Cricket, जो क्रम 1, 2, 3, 4, 5 से मेल खाता है।"
+  },
+  {
+    "id": 194,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 5. Alphabet, 1. Paragraph, 3. Word, 4. Letter, 2. Sentence",
+    "options": {
+      "A": "1, 2, 3, 4, 5",
+      "B": "1, 2, 3, 5, 4",
+      "C": "2, 1, 3, 4, 5",
+      "D": "5, 4, 3, 2, 1"
+    },
+    "answer": "A",
+    "explanation": "Descending order of linguistic units. Correct order: Paragraph -> Sentence -> Word -> Letter -> Alphabet (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 5. वर्णमाला (Alphabet), 1. अनुच्छेद (Paragraph), 3. शब्द (Word), 4. अक्षर (Letter), 2. वाक्य (Sentence)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "भाषाई इकाइयों का अवरोही क्रम। सही क्रम: अनुच्छेद -> वाक्य -> शब्द -> अक्षर -> वर्णमाला (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 195,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'EXAMINATION' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "ANIMATE",
+      "B": "NATION",
+      "C": "MOTION",
+      "D": "TAXI"
+    },
+    "answer": "A",
+    "explanation": "Checking letter availability in 'EXAMINATION': 'ANIMATE' requires a letter (or frequency) not present in 'EXAMINATION'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'EXAMINATION' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है (प्रत्येक अक्षर का उपयोग अधिकतम उतनी ही बार किया जाता है जितनी बार वह प्रकट होता है)?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'EXAMINATION' में अक्षरों की उपलब्धता की जाँच करना: 'ANIMATE' के लिए एक ऐसे अक्षर (या आवृत्ति) की आवश्यकता होती है जो 'EXAMINATION' में मौजूद नहीं है।"
+  },
+  {
+    "id": 196,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 5. Matrix, 4. Match, 1. Market, 3. Master, 2. Marvel",
+    "options": {
+      "A": "1, 2, 3, 5, 4",
+      "B": "2, 1, 3, 4, 5",
+      "C": "1, 2, 3, 4, 5",
+      "D": "5, 4, 3, 2, 1"
+    },
+    "answer": "C",
+    "explanation": "Sorting alphabetically gives: Market, Marvel, Master, Match, Matrix, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 5. Matrix, 4. Match, 1. Market, 3. Master, 2. Marvel",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णमाला के अनुसार व्यवस्थित करने पर प्राप्त होता है: Market, Marvel, Master, Match, Matrix, जो क्रम 1, 2, 3, 4, 5 से मेल खाता है।"
+  },
+  {
+    "id": 197,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 3. Flower, 2. Plant, 4. Fruit, 5. Harvest, 1. Seed",
+    "options": {
+      "A": "5, 4, 3, 2, 1",
+      "B": "1, 2, 3, 4, 5",
+      "C": "2, 1, 3, 4, 5",
+      "D": "1, 2, 3, 5, 4"
+    },
+    "answer": "B",
+    "explanation": "Natural growth cycle from planting a seed to harvesting. Correct order: Seed -> Plant -> Flower -> Fruit -> Harvest (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 3. फूल (Flower), 2. पौधा (Plant), 4. फल (Fruit), 5. कटाई (Harvest), 1. बीज (Seed)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "बीज बोने से लेकर कटाई तक का प्राकृतिक विकास चक्र। सही क्रम: बीज -> पौधा -> फूल -> फल -> कटाई (1, 2, 3, 4, 5)।"
+  },
+  {
+    "id": 198,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Which of the following words CANNOT be formed using the letters of the word 'ADMINISTRATION' (each letter used at most as many times as it appears)?",
+    "options": {
+      "A": "STRAIN",
+      "B": "RATION",
+      "C": "MINISTER",
+      "D": "STATION"
+    },
+    "answer": "C",
+    "explanation": "Checking letter availability in 'ADMINISTRATION': 'MINISTER' requires a letter (or frequency) not present in 'ADMINISTRATION'.",
+    "question_hi": "निम्नलिखित में से कौन सा शब्द 'ADMINISTRATION' शब्द के अक्षरों का उपयोग करके नहीं बनाया जा सकता है (प्रत्येक अक्षर का उपयोग अधिकतम उतनी ही बार किया जाता है जितनी बार वह प्रकट होता है)?",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "'ADMINISTRATION' में अक्षरों की उपलब्धता की जाँच करना: 'MINISTER' के लिए एक ऐसे अक्षर (या आवृत्ति) की आवश्यकता होती है जो 'ADMINISTRATION' में मौजूद नहीं है।"
+  },
+  {
+    "id": 199,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following words in English dictionary order: 5. Navigate, 2. Native, 1. Nation, 3. Nature, 4. Naval",
+    "options": {
+      "A": "1, 2, 3, 5, 4",
+      "B": "2, 1, 3, 4, 5",
+      "C": "1, 2, 3, 4, 5",
+      "D": "5, 4, 3, 2, 1"
+    },
+    "answer": "C",
+    "explanation": "Sorting alphabetically gives: Nation, Native, Nature, Naval, Navigate, which corresponds to order 1, 2, 3, 4, 5.",
+    "question_hi": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करें: 5. Navigate, 2. Native, 1. Nation, 3. Nature, 4. Naval",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "वर्णमाला के अनुसार व्यवस्थित करने पर प्राप्त होता है: Nation, Native, Nature, Naval, Navigate, जो क्रम 1, 2, 3, 4, 5 से मेल खाता है।"
+  },
+  {
+    "id": 200,
+    "section": "Reasoning",
+    "topic": "Word Formation, Dictionary Order & Meaningful Sequence",
+    "question": "Arrange the following in a meaningful logical sequence: 4. Medicine, 2. Diagnosis, 3. Prescription, 5. Recovery, 1. Consultation",
+    "options": {
+      "A": "5, 4, 3, 2, 1",
+      "B": "1, 2, 3, 5, 4",
+      "C": "1, 2, 3, 4, 5",
+      "D": "2, 1, 3, 4, 5"
+    },
+    "answer": "C",
+    "explanation": "Logical sequence of medical treatment. Correct order: Consultation -> Diagnosis -> Prescription -> Medicine -> Recovery (1, 2, 3, 4, 5).",
+    "question_hi": "निम्नलिखित को एक सार्थक तार्किक क्रम में व्यवस्थित करें: 4. दवा (Medicine), 2. निदान (Diagnosis), 3. नुस्खा (Prescription), 5. सुधार/स्वास्थ्य लाभ (Recovery), 1. परामर्श (Consultation)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "चिकित्सा उपचार का तार्किक क्रम। सही क्रम: परामर्श -> निदान -> नुस्खा -> दवा -> सुधार (1, 2, 3, 4, 5)।"
+  }
+]

@@ -1,0 +1,4002 @@
+[
+  {
+    "id": 1,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the median of the observations: [41, 30, 41, 18, 51, 9, 51]",
+    "options": {
+      "A": "42.5",
+      "B": "41",
+      "C": "30",
+      "D": "34.4"
+    },
+    "answer": "B",
+    "explanation": "Sorted data: [9, 18, 30, 41, 41, 51, 51]. The middle (4th) value is 41.",
+    "question_hi": "प्रेक्षणों की माध्यिका (median) ज्ञात कीजिए: [41, 30, 41, 18, 51, 9, 51]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "आँकड़ों को आरोही क्रम में व्यवस्थित करने पर: [9, 18, 30, 41, 41, 51, 51]। मध्य (चौथा) मान 41 है।"
+  },
+  {
+    "id": 2,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the mode of the following numbers: [12, 16, 25, 30, 25, 35, 25]",
+    "options": {
+      "A": "16",
+      "B": "30",
+      "C": "12",
+      "D": "25"
+    },
+    "answer": "D",
+    "explanation": "The number 25 occurs 3 times, which is more frequent than any other value.",
+    "question_hi": "निम्नलिखित संख्याओं का बहुलक (mode) ज्ञात कीजिए: [12, 16, 25, 30, 25, 35, 25]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "संख्या 25, 3 बार आती है, जो किसी भी अन्य मान की तुलना में अधिक बार है।"
+  },
+  {
+    "id": 3,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the range of the data set: [86, 85, 53, 11, 44, 72]",
+    "options": {
+      "A": "72",
+      "B": "86",
+      "C": "79",
+      "D": "75"
+    },
+    "answer": "D",
+    "explanation": "Range = Maximum − Minimum = 86 − 11 = 75.",
+    "question_hi": "आँकड़ा समुच्चय का परिसर (range) ज्ञात कीजिए: [86, 85, 53, 11, 44, 72]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "परिसर = अधिकतम − न्यूनतम = 86 − 11 = 75।"
+  },
+  {
+    "id": 4,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the population standard deviation of the data set: [26, 26, 14, 14]",
+    "options": {
+      "A": "7",
+      "B": "6",
+      "C": "36",
+      "D": "5"
+    },
+    "answer": "B",
+    "explanation": "Mean = 20. Squared deviations are all 6² = 36. Variance = 36, so SD = √36 = 6.",
+    "question_hi": "आँकड़ा समुच्चय का समष्टि मानक विचलन (population standard deviation) ज्ञात कीजिए: [26, 26, 14, 14]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = 20। विचलनों के वर्ग सभी 6² = 36 हैं। प्रसरण = 36, इसलिए मानक विचलन (SD) = √36 = 6।"
+  },
+  {
+    "id": 5,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the arithmetic mean of the data set: [24, 37, 28, 35, 21]",
+    "options": {
+      "A": "27",
+      "B": "29",
+      "C": "33",
+      "D": "31"
+    },
+    "answer": "B",
+    "explanation": "Mean = (24 + 37 + 28 + 35 + 21) / 5 = 145 / 5 = 29.",
+    "question_hi": "आँकड़ा समुच्चय का समान्तर माध्य (arithmetic mean) ज्ञात कीजिए: [24, 37, 28, 35, 21]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = (24 + 37 + 28 + 35 + 21) / 5 = 145 / 5 = 29।"
+  },
+  {
+    "id": 6,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the median of the observations: [35, 41, 52, 8, 40, 30, 21]",
+    "options": {
+      "A": "32.4",
+      "B": "40",
+      "C": "30",
+      "D": "35"
+    },
+    "answer": "D",
+    "explanation": "Sorted data: [8, 21, 30, 35, 40, 41, 52]. The middle (4th) value is 35.",
+    "question_hi": "प्रेक्षणों की माध्यिका (median) ज्ञात कीजिए: [35, 41, 52, 8, 40, 30, 21]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "आँकड़ों को आरोही क्रम में व्यवस्थित करने पर: [8, 21, 30, 35, 40, 41, 52]। मध्य (चौथा) मान 35 है।"
+  },
+  {
+    "id": 7,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the mode of the following numbers: [42, 34, 34, 34, 41, 22, 18]",
+    "options": {
+      "A": "41",
+      "B": "22",
+      "C": "34",
+      "D": "18"
+    },
+    "answer": "C",
+    "explanation": "The number 34 occurs 3 times, which is more frequent than any other value.",
+    "question_hi": "निम्नलिखित संख्याओं का बहुलक (mode) ज्ञात कीजिए: [42, 34, 34, 34, 41, 22, 18]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "संख्या 34, 3 बार आती है, जो किसी भी अन्य मान की तुलना में अधिक बार है।"
+  },
+  {
+    "id": 8,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the range of the data set: [60, 46, 92, 78, 16, 19]",
+    "options": {
+      "A": "76",
+      "B": "73",
+      "C": "80",
+      "D": "92"
+    },
+    "answer": "A",
+    "explanation": "Range = Maximum − Minimum = 92 − 16 = 76.",
+    "question_hi": "आँकड़ा समुच्चय का परिसर (range) ज्ञात कीजिए: [60, 46, 92, 78, 16, 19]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "परिसर = अधिकतम − न्यूनतम = 92 − 16 = 76।"
+  },
+  {
+    "id": 9,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the population standard deviation of the data set: [24, 18, 18, 24]",
+    "options": {
+      "A": "2",
+      "B": "9",
+      "C": "3",
+      "D": "4"
+    },
+    "answer": "C",
+    "explanation": "Mean = 21. Squared deviations are all 3² = 9. Variance = 9, so SD = √9 = 3.",
+    "question_hi": "आँकड़ा समुच्चय का समष्टि मानक विचलन (population standard deviation) ज्ञात कीजिए: [24, 18, 18, 24]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = 21। विचलनों के वर्ग सभी 3² = 9 हैं। प्रसरण = 9, इसलिए मानक विचलन (SD) = √9 = 3।"
+  },
+  {
+    "id": 10,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the arithmetic mean of the data set: [49, 38, 49, 19, 40]",
+    "options": {
+      "A": "41",
+      "B": "37",
+      "C": "43",
+      "D": "39"
+    },
+    "answer": "D",
+    "explanation": "Mean = (49 + 38 + 49 + 19 + 40) / 5 = 195 / 5 = 39.",
+    "question_hi": "आँकड़ा समुच्चय का समान्तर माध्य (arithmetic mean) ज्ञात कीजिए: [49, 38, 49, 19, 40]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = (49 + 38 + 49 + 19 + 40) / 5 = 195 / 5 = 39।"
+  },
+  {
+    "id": 11,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the median of the observations: [48, 28, 14, 53, 51, 59, 10]",
+    "options": {
+      "A": "28",
+      "B": "37.6",
+      "C": "51",
+      "D": "48"
+    },
+    "answer": "D",
+    "explanation": "Sorted data: [10, 14, 28, 48, 51, 53, 59]. The middle (4th) value is 48.",
+    "question_hi": "प्रेक्षणों की माध्यिका (median) ज्ञात कीजिए: [48, 28, 14, 53, 51, 59, 10]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "आँकड़ों को आरोही क्रम में व्यवस्थित करने पर: [10, 14, 28, 48, 51, 53, 59]। मध्य (चौथा) मान 48 है।"
+  },
+  {
+    "id": 12,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the mode of the following numbers: [29, 32, 17, 20, 17, 17, 10]",
+    "options": {
+      "A": "20",
+      "B": "10",
+      "C": "17",
+      "D": "29"
+    },
+    "answer": "C",
+    "explanation": "The number 17 occurs 3 times, which is more frequent than any other value.",
+    "question_hi": "निम्नलिखित संख्याओं का बहुलक (mode) ज्ञात कीजिए: [29, 32, 17, 20, 17, 17, 10]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "संख्या 17, 3 बार आती है, जो किसी भी अन्य मान की तुलना में अधिक बार है।"
+  },
+  {
+    "id": 13,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the range of the data set: [31, 74, 71, 38, 75, 66]",
+    "options": {
+      "A": "75",
+      "B": "44",
+      "C": "41",
+      "D": "48"
+    },
+    "answer": "B",
+    "explanation": "Range = Maximum − Minimum = 75 − 31 = 44.",
+    "question_hi": "आँकड़ा समुच्चय का परिसर (range) ज्ञात कीजिए: [31, 74, 71, 38, 75, 66]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "परिसर = अधिकतम − न्यूनतम = 75 − 31 = 44।"
+  },
+  {
+    "id": 14,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the population standard deviation of the data set: [28, 28, 16, 16]",
+    "options": {
+      "A": "7",
+      "B": "5",
+      "C": "36",
+      "D": "6"
+    },
+    "answer": "D",
+    "explanation": "Mean = 22. Squared deviations are all 6² = 36. Variance = 36, so SD = √36 = 6.",
+    "question_hi": "आँकड़ा समुच्चय का समष्टि मानक विचलन (population standard deviation) ज्ञात कीजिए: [28, 28, 16, 16]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = 22। विचलनों के वर्ग सभी 6² = 36 हैं। प्रसरण = 36, इसलिए मानक विचलन (SD) = √36 = 6।"
+  },
+  {
+    "id": 15,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the arithmetic mean of the data set: [49, 27, 13, 39, 12]",
+    "options": {
+      "A": "32",
+      "B": "26",
+      "C": "30",
+      "D": "28"
+    },
+    "answer": "D",
+    "explanation": "Mean = (49 + 27 + 13 + 39 + 12) / 5 = 140 / 5 = 28.",
+    "question_hi": "आँकड़ा समुच्चय का समान्तर माध्य (arithmetic mean) ज्ञात कीजिए: [49, 27, 13, 39, 12]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = (49 + 27 + 13 + 39 + 12) / 5 = 140 / 5 = 28।"
+  },
+  {
+    "id": 16,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the median of the observations: [47, 59, 47, 28, 60, 11, 6]",
+    "options": {
+      "A": "47",
+      "B": "28",
+      "C": "48.5",
+      "D": "36.9"
+    },
+    "answer": "A",
+    "explanation": "Sorted data: [6, 11, 28, 47, 47, 59, 60]. The middle (4th) value is 47.",
+    "question_hi": "प्रेक्षणों की माध्यिका (median) ज्ञात कीजिए: [47, 59, 47, 28, 60, 11, 6]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "आँकड़ों को आरोही क्रम में व्यवस्थित करने पर: [6, 11, 28, 47, 47, 59, 60]। मध्य (चौथा) मान 47 है।"
+  },
+  {
+    "id": 17,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the mode of the following numbers: [17, 17, 31, 17, 16, 43, 35]",
+    "options": {
+      "A": "35",
+      "B": "17",
+      "C": "43",
+      "D": "16"
+    },
+    "answer": "B",
+    "explanation": "The number 17 occurs 3 times, which is more frequent than any other value.",
+    "question_hi": "निम्नलिखित संख्याओं का बहुलक (mode) ज्ञात कीजिए: [17, 17, 31, 17, 16, 43, 35]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "संख्या 17, 3 बार आती है, जो किसी भी अन्य मान की तुलना में अधिक बार है।"
+  },
+  {
+    "id": 18,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the range of the data set: [10, 36, 72, 44, 47, 67]",
+    "options": {
+      "A": "66",
+      "B": "62",
+      "C": "59",
+      "D": "72"
+    },
+    "answer": "B",
+    "explanation": "Range = Maximum − Minimum = 72 − 10 = 62.",
+    "question_hi": "आँकड़ा समुच्चय का परिसर (range) ज्ञात कीजिए: [10, 36, 72, 44, 47, 67]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "परिसर = अधिकतम − न्यूनतम = 72 − 10 = 62।"
+  },
+  {
+    "id": 19,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the population standard deviation of the data set: [6, 14, 6, 14]",
+    "options": {
+      "A": "4",
+      "B": "3",
+      "C": "5",
+      "D": "16"
+    },
+    "answer": "A",
+    "explanation": "Mean = 10. Squared deviations are all 4² = 16. Variance = 16, so SD = √16 = 4.",
+    "question_hi": "आँकड़ा समुच्चय का समष्टि मानक विचलन (population standard deviation) ज्ञात कीजिए: [6, 14, 6, 14]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = 10। विचलनों के वर्ग सभी 4² = 16 हैं। प्रसरण = 16, इसलिए मानक विचलन (SD) = √16 = 4।"
+  },
+  {
+    "id": 20,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the arithmetic mean of the data set: [13, 50, 26, 34, 12]",
+    "options": {
+      "A": "29",
+      "B": "31",
+      "C": "27",
+      "D": "25"
+    },
+    "answer": "C",
+    "explanation": "Mean = (13 + 50 + 26 + 34 + 12) / 5 = 135 / 5 = 27.",
+    "question_hi": "आँकड़ा समुच्चय का समान्तर माध्य (arithmetic mean) ज्ञात कीजिए: [13, 50, 26, 34, 12]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = (13 + 50 + 26 + 34 + 12) / 5 = 135 / 5 = 27।"
+  },
+  {
+    "id": 21,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the median of the observations: [26, 30, 47, 13, 10, 51, 29]",
+    "options": {
+      "A": "30",
+      "B": "29",
+      "C": "29.4",
+      "D": "26"
+    },
+    "answer": "B",
+    "explanation": "Sorted data: [10, 13, 26, 29, 30, 47, 51]. The middle (4th) value is 29.",
+    "question_hi": "प्रेक्षणों की माध्यिका (median) ज्ञात कीजिए: [26, 30, 47, 13, 10, 51, 29]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "आँकड़ों को आरोही क्रम में व्यवस्थित करने पर: [10, 13, 26, 29, 30, 47, 51]। मध्य (चौथा) मान 29 है।"
+  },
+  {
+    "id": 22,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the mode of the following numbers: [32, 28, 28, 30, 28, 38, 19]",
+    "options": {
+      "A": "38",
+      "B": "30",
+      "C": "28",
+      "D": "19"
+    },
+    "answer": "C",
+    "explanation": "The number 28 occurs 3 times, which is more frequent than any other value.",
+    "question_hi": "निम्नलिखित संख्याओं का बहुलक (mode) ज्ञात कीजिए: [32, 28, 28, 30, 28, 38, 19]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "संख्या 28, 3 बार आती है, जो किसी भी अन्य मान की तुलना में अधिक बार है।"
+  },
+  {
+    "id": 23,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the range of the data set: [93, 72, 22, 60, 23, 88]",
+    "options": {
+      "A": "68",
+      "B": "71",
+      "C": "93",
+      "D": "75"
+    },
+    "answer": "B",
+    "explanation": "Range = Maximum − Minimum = 93 − 22 = 71.",
+    "question_hi": "आँकड़ा समुच्चय का परिसर (range) ज्ञात कीजिए: [93, 72, 22, 60, 23, 88]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "परिसर = अधिकतम − न्यूनतम = 93 − 22 = 71।"
+  },
+  {
+    "id": 24,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the population standard deviation of the data set: [33, 21, 33, 21]",
+    "options": {
+      "A": "5",
+      "B": "6",
+      "C": "7",
+      "D": "36"
+    },
+    "answer": "B",
+    "explanation": "Mean = 27. Squared deviations are all 6² = 36. Variance = 36, so SD = √36 = 6.",
+    "question_hi": "आँकड़ा समुच्चय का समष्टि मानक विचलन (population standard deviation) ज्ञात कीजिए: [33, 21, 33, 21]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = 27। विचलनों के वर्ग सभी 6² = 36 हैं। प्रसरण = 36, इसलिए मानक विचलन (SD) = √36 = 6।"
+  },
+  {
+    "id": 25,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the arithmetic mean of the data set: [30, 36, 36, 29, 39]",
+    "options": {
+      "A": "36",
+      "B": "38",
+      "C": "34",
+      "D": "32"
+    },
+    "answer": "C",
+    "explanation": "Mean = (30 + 36 + 36 + 29 + 39) / 5 = 170 / 5 = 34.",
+    "question_hi": "आँकड़ा समुच्चय का समान्तर माध्य (arithmetic mean) ज्ञात कीजिए: [30, 36, 36, 29, 39]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = (30 + 36 + 36 + 29 + 39) / 5 = 170 / 5 = 34।"
+  },
+  {
+    "id": 26,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the median of the observations: [11, 13, 16, 6, 53, 44, 44]",
+    "options": {
+      "A": "13",
+      "B": "16",
+      "C": "26.7",
+      "D": "44"
+    },
+    "answer": "B",
+    "explanation": "Sorted data: [6, 11, 13, 16, 44, 44, 53]. The middle (4th) value is 16.",
+    "question_hi": "प्रेक्षणों की माध्यिका (median) ज्ञात कीजिए: [11, 13, 16, 6, 53, 44, 44]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "क्रमबद्ध डेटा: [6, 11, 13, 16, 44, 44, 53]। मध्य (चौथा) मान 16 है।"
+  },
+  {
+    "id": 27,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the mode of the following numbers: [29, 11, 29, 15, 29, 24, 33]",
+    "options": {
+      "A": "29",
+      "B": "11",
+      "C": "33",
+      "D": "24"
+    },
+    "answer": "A",
+    "explanation": "The number 29 occurs 3 times, which is more frequent than any other value.",
+    "question_hi": "निम्नलिखित संख्याओं का बहुलक (mode) ज्ञात कीजिए: [29, 11, 29, 15, 29, 24, 33]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "संख्या 29, 3 बार आती है, जो किसी भी अन्य मान की तुलना में अधिक बार है।"
+  },
+  {
+    "id": 28,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the range of the data set: [65, 22, 25, 29, 33, 9]",
+    "options": {
+      "A": "53",
+      "B": "60",
+      "C": "56",
+      "D": "65"
+    },
+    "answer": "C",
+    "explanation": "Range = Maximum − Minimum = 65 − 9 = 56.",
+    "question_hi": "डेटा सेट का परिसर (range) ज्ञात कीजिए: [65, 22, 25, 29, 33, 9]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "परिसर (Range) = अधिकतम − न्यूनतम = 65 − 9 = 56।"
+  },
+  {
+    "id": 29,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the population standard deviation of the data set: [26, 26, 20, 20]",
+    "options": {
+      "A": "3",
+      "B": "4",
+      "C": "2",
+      "D": "9"
+    },
+    "answer": "A",
+    "explanation": "Mean = 23. Squared deviations are all 3² = 9. Variance = 9, so SD = √9 = 3.",
+    "question_hi": "डेटा सेट का समष्टि मानक विचलन (population standard deviation) ज्ञात कीजिए: [26, 26, 20, 20]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = 23। विचलन के वर्ग सभी 3² = 9 हैं। प्रसरण (Variance) = 9, इसलिए मानक विचलन (SD) = √9 = 3।"
+  },
+  {
+    "id": 30,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the arithmetic mean of the data set: [30, 39, 25, 37, 39]",
+    "options": {
+      "A": "38",
+      "B": "36",
+      "C": "32",
+      "D": "34"
+    },
+    "answer": "D",
+    "explanation": "Mean = (30 + 39 + 25 + 37 + 39) / 5 = 170 / 5 = 34.",
+    "question_hi": "डेटा सेट का समान्तर माध्य (arithmetic mean) ज्ञात कीजिए: [30, 39, 25, 37, 39]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = (30 + 39 + 25 + 37 + 39) / 5 = 170 / 5 = 34।"
+  },
+  {
+    "id": 31,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the median of the observations: [51, 25, 30, 44, 52, 41, 43]",
+    "options": {
+      "A": "41",
+      "B": "40.9",
+      "C": "44",
+      "D": "43"
+    },
+    "answer": "D",
+    "explanation": "Sorted data: [25, 30, 41, 43, 44, 51, 52]. The middle (4th) value is 43.",
+    "question_hi": "प्रेक्षणों की माध्यिका ज्ञात कीजिए: [51, 25, 30, 44, 52, 41, 43]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "क्रमबद्ध डेटा: [25, 30, 41, 43, 44, 51, 52]। मध्य (चौथा) मान 43 है।"
+  },
+  {
+    "id": 32,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the mode of the following numbers: [24, 44, 24, 26, 24, 40, 12]",
+    "options": {
+      "A": "24",
+      "B": "12",
+      "C": "26",
+      "D": "40"
+    },
+    "answer": "A",
+    "explanation": "The number 24 occurs 3 times, which is more frequent than any other value.",
+    "question_hi": "निम्नलिखित संख्याओं का बहुलक ज्ञात कीजिए: [24, 44, 24, 26, 24, 40, 12]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "संख्या 24, 3 बार आती है, जो किसी भी अन्य मान की तुलना में अधिक बार है।"
+  },
+  {
+    "id": 33,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the range of the data set: [55, 43, 41, 64, 26, 59]",
+    "options": {
+      "A": "42",
+      "B": "38",
+      "C": "64",
+      "D": "35"
+    },
+    "answer": "B",
+    "explanation": "Range = Maximum − Minimum = 64 − 26 = 38.",
+    "question_hi": "डेटा सेट का परिसर ज्ञात कीजिए: [55, 43, 41, 64, 26, 59]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "परिसर = अधिकतम − न्यूनतम = 64 − 26 = 38।"
+  },
+  {
+    "id": 34,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the population standard deviation of the data set: [23, 23, 29, 29]",
+    "options": {
+      "A": "9",
+      "B": "2",
+      "C": "4",
+      "D": "3"
+    },
+    "answer": "D",
+    "explanation": "Mean = 26. Squared deviations are all 3² = 9. Variance = 9, so SD = √9 = 3.",
+    "question_hi": "डेटा सेट का समष्टि मानक विचलन ज्ञात कीजिए: [23, 23, 29, 29]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = 26। विचलन के वर्ग सभी 3² = 9 हैं। प्रसरण = 9, इसलिए मानक विचलन = √9 = 3।"
+  },
+  {
+    "id": 35,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the arithmetic mean of the data set: [21, 47, 44, 18, 35]",
+    "options": {
+      "A": "33",
+      "B": "31",
+      "C": "35",
+      "D": "37"
+    },
+    "answer": "A",
+    "explanation": "Mean = (21 + 47 + 44 + 18 + 35) / 5 = 165 / 5 = 33.",
+    "question_hi": "डेटा सेट का समान्तर माध्य ज्ञात कीजिए: [21, 47, 44, 18, 35]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = (21 + 47 + 44 + 18 + 35) / 5 = 165 / 5 = 33।"
+  },
+  {
+    "id": 36,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the median of the observations: [6, 16, 34, 42, 50, 17, 34]",
+    "options": {
+      "A": "35.5",
+      "B": "28.4",
+      "C": "17",
+      "D": "34"
+    },
+    "answer": "D",
+    "explanation": "Sorted data: [6, 16, 17, 34, 34, 42, 50]. The middle (4th) value is 34.",
+    "question_hi": "प्रेक्षणों की माध्यिका ज्ञात कीजिए: [6, 16, 34, 42, 50, 17, 34]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "क्रमबद्ध डेटा: [6, 16, 17, 34, 34, 42, 50]। मध्य (चौथा) मान 34 है।"
+  },
+  {
+    "id": 37,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the mode of the following numbers: [32, 17, 39, 20, 32, 32, 15]",
+    "options": {
+      "A": "32",
+      "B": "20",
+      "C": "17",
+      "D": "15"
+    },
+    "answer": "A",
+    "explanation": "The number 32 occurs 3 times, which is more frequent than any other value.",
+    "question_hi": "निम्नलिखित संख्याओं का बहुलक ज्ञात कीजिए: [32, 17, 39, 20, 32, 32, 15]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "संख्या 32, 3 बार आती है, जो किसी भी अन्य मान की तुलना में अधिक बार है।"
+  },
+  {
+    "id": 38,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the range of the data set: [10, 26, 47, 77, 89, 24]",
+    "options": {
+      "A": "89",
+      "B": "76",
+      "C": "79",
+      "D": "83"
+    },
+    "answer": "C",
+    "explanation": "Range = Maximum − Minimum = 89 − 10 = 79.",
+    "question_hi": "डेटा सेट का परिसर ज्ञात कीजिए: [10, 26, 47, 77, 89, 24]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "परिसर = अधिकतम − न्यूनतम = 89 − 10 = 79।"
+  },
+  {
+    "id": 39,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the population standard deviation of the data set: [6, 16, 6, 16]",
+    "options": {
+      "A": "25",
+      "B": "5",
+      "C": "4",
+      "D": "6"
+    },
+    "answer": "B",
+    "explanation": "Mean = 11. Squared deviations are all 5² = 25. Variance = 25, so SD = √25 = 5.",
+    "question_hi": "डेटा सेट का समष्टि मानक विचलन ज्ञात कीजिए: [6, 16, 6, 16]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = 11। विचलन के वर्ग सभी 5² = 25 हैं। प्रसरण = 25, इसलिए मानक विचलन = √25 = 5।"
+  },
+  {
+    "id": 40,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the arithmetic mean of the data set: [17, 18, 22, 10, 53]",
+    "options": {
+      "A": "28",
+      "B": "26",
+      "C": "24",
+      "D": "22"
+    },
+    "answer": "C",
+    "explanation": "Mean = (17 + 18 + 22 + 10 + 53) / 5 = 120 / 5 = 24.",
+    "question_hi": "डेटा सेट का समान्तर माध्य ज्ञात कीजिए: [17, 18, 22, 10, 53]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = (17 + 18 + 22 + 10 + 53) / 5 = 120 / 5 = 24।"
+  },
+  {
+    "id": 41,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the median of the observations: [36, 59, 36, 39, 56, 5, 43]",
+    "options": {
+      "A": "36",
+      "B": "43",
+      "C": "39",
+      "D": "39.1"
+    },
+    "answer": "C",
+    "explanation": "Sorted data: [5, 36, 36, 39, 43, 56, 59]. The middle (4th) value is 39.",
+    "question_hi": "प्रेक्षणों की माध्यिका ज्ञात कीजिए: [36, 59, 36, 39, 56, 5, 43]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "क्रमबद्ध डेटा: [5, 36, 36, 39, 43, 56, 59]। मध्य (चौथा) मान 39 है।"
+  },
+  {
+    "id": 42,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the mode of the following numbers: [28, 28, 41, 39, 37, 40, 28]",
+    "options": {
+      "A": "37",
+      "B": "40",
+      "C": "28",
+      "D": "41"
+    },
+    "answer": "C",
+    "explanation": "The number 28 occurs 3 times, which is more frequent than any other value.",
+    "question_hi": "निम्नलिखित संख्याओं का बहुलक ज्ञात कीजिए: [28, 28, 41, 39, 37, 40, 28]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "संख्या 28, 3 बार आती है, जो किसी भी अन्य मान की तुलना में अधिक बार है।"
+  },
+  {
+    "id": 43,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the range of the data set: [23, 12, 88, 49, 9, 90]",
+    "options": {
+      "A": "90",
+      "B": "81",
+      "C": "85",
+      "D": "78"
+    },
+    "answer": "B",
+    "explanation": "Range = Maximum − Minimum = 90 − 9 = 81.",
+    "question_hi": "डेटा सेट का परिसर ज्ञात कीजिए: [23, 12, 88, 49, 9, 90]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "परिसर = अधिकतम − न्यूनतम = 90 − 9 = 81।"
+  },
+  {
+    "id": 44,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the population standard deviation of the data set: [9, 13, 9, 13]",
+    "options": {
+      "A": "4",
+      "B": "2",
+      "C": "1",
+      "D": "3"
+    },
+    "answer": "B",
+    "explanation": "Mean = 11. Squared deviations are all 2² = 4. Variance = 4, so SD = √4 = 2.",
+    "question_hi": "डेटा सेट का समष्टि मानक विचलन ज्ञात कीजिए: [9, 13, 9, 13]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = 11। विचलन के वर्ग सभी 2² = 4 हैं। प्रसरण = 4, इसलिए मानक विचलन = √4 = 2।"
+  },
+  {
+    "id": 45,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the arithmetic mean of the data set: [39, 47, 33, 12, 19]",
+    "options": {
+      "A": "30",
+      "B": "34",
+      "C": "32",
+      "D": "28"
+    },
+    "answer": "A",
+    "explanation": "Mean = (39 + 47 + 33 + 12 + 19) / 5 = 150 / 5 = 30.",
+    "question_hi": "डेटा सेट का समान्तर माध्य ज्ञात कीजिए: [39, 47, 33, 12, 19]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = (39 + 47 + 33 + 12 + 19) / 5 = 150 / 5 = 30।"
+  },
+  {
+    "id": 46,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the median of the observations: [29, 57, 9, 53, 32, 58, 40]",
+    "options": {
+      "A": "39.7",
+      "B": "53",
+      "C": "32",
+      "D": "40"
+    },
+    "answer": "D",
+    "explanation": "Sorted data: [9, 29, 32, 40, 53, 57, 58]. The middle (4th) value is 40.",
+    "question_hi": "प्रेक्षणों की माध्यिका ज्ञात कीजिए: [29, 57, 9, 53, 32, 58, 40]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "क्रमबद्ध डेटा: [9, 29, 32, 40, 53, 57, 58]। मध्य (चौथा) मान 40 है।"
+  },
+  {
+    "id": 47,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the mode of the following numbers: [44, 14, 14, 32, 14, 28, 18]",
+    "options": {
+      "A": "18",
+      "B": "32",
+      "C": "28",
+      "D": "14"
+    },
+    "answer": "D",
+    "explanation": "The number 14 occurs 3 times, which is more frequent than any other value.",
+    "question_hi": "निम्नलिखित संख्याओं का बहुलक ज्ञात कीजिए: [44, 14, 14, 32, 14, 28, 18]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "संख्या 14, 3 बार आती है, जो किसी भी अन्य मान की तुलना में अधिक बार है।"
+  },
+  {
+    "id": 48,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the range of the data set: [66, 93, 82, 41, 59, 45]",
+    "options": {
+      "A": "52",
+      "B": "56",
+      "C": "93",
+      "D": "49"
+    },
+    "answer": "A",
+    "explanation": "Range = Maximum − Minimum = 93 − 41 = 52.",
+    "question_hi": "डेटा सेट का परिसर ज्ञात कीजिए: [66, 93, 82, 41, 59, 45]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "परिसर = अधिकतम − न्यूनतम = 93 − 41 = 52।"
+  },
+  {
+    "id": 49,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the population standard deviation of the data set: [8, 8, 20, 20]",
+    "options": {
+      "A": "36",
+      "B": "7",
+      "C": "6",
+      "D": "5"
+    },
+    "answer": "C",
+    "explanation": "Mean = 14. Squared deviations are all 6² = 36. Variance = 36, so SD = √36 = 6.",
+    "question_hi": "डेटा सेट का समष्टि मानक विचलन ज्ञात कीजिए: [8, 8, 20, 20]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = 14। विचलन के वर्ग सभी 6² = 36 हैं। प्रसरण = 36, इसलिए मानक विचलन = √36 = 6।"
+  },
+  {
+    "id": 50,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the arithmetic mean of the data set: [28, 22, 10, 17, 13]",
+    "options": {
+      "A": "20",
+      "B": "18",
+      "C": "16",
+      "D": "22"
+    },
+    "answer": "B",
+    "explanation": "Mean = (28 + 22 + 10 + 17 + 13) / 5 = 90 / 5 = 18.",
+    "question_hi": "डेटा सेट का समान्तर माध्य ज्ञात कीजिए: [28, 22, 10, 17, 13]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = (28 + 22 + 10 + 17 + 13) / 5 = 90 / 5 = 18।"
+  },
+  {
+    "id": 51,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the median of the observations: [52, 59, 18, 56, 44, 31, 31]",
+    "options": {
+      "A": "41.6",
+      "B": "52",
+      "C": "31",
+      "D": "44"
+    },
+    "answer": "D",
+    "explanation": "Sorted data: [18, 31, 31, 44, 52, 56, 59]. The middle (4th) value is 44.",
+    "question_hi": "प्रेक्षणों: [52, 59, 18, 56, 44, 31, 31] की माध्यिका (median) ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "क्रमबद्ध डेटा: [18, 31, 31, 44, 52, 56, 59]। मध्य (चौथा) मान 44 है।"
+  },
+  {
+    "id": 52,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the mode of the following numbers: [22, 27, 23, 10, 29, 27, 27]",
+    "options": {
+      "A": "10",
+      "B": "23",
+      "C": "22",
+      "D": "27"
+    },
+    "answer": "D",
+    "explanation": "The number 27 occurs 3 times, which is more frequent than any other value.",
+    "question_hi": "निम्नलिखित संख्याओं का बहुलक (mode) ज्ञात कीजिए: [22, 27, 23, 10, 29, 27, 27]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "संख्या 27, 3 बार आती है, जो किसी भी अन्य मान की तुलना में अधिक बार है।"
+  },
+  {
+    "id": 53,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the range of the data set: [48, 55, 77, 83, 8, 27]",
+    "options": {
+      "A": "75",
+      "B": "72",
+      "C": "83",
+      "D": "79"
+    },
+    "answer": "A",
+    "explanation": "Range = Maximum − Minimum = 83 − 8 = 75.",
+    "question_hi": "डेटा सेट का परिसर (range) ज्ञात कीजिए: [48, 55, 77, 83, 8, 27]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "परिसर = अधिकतम − न्यूनतम = 83 − 8 = 75।"
+  },
+  {
+    "id": 54,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the population standard deviation of the data set: [20, 30, 30, 20]",
+    "options": {
+      "A": "6",
+      "B": "25",
+      "C": "5",
+      "D": "4"
+    },
+    "answer": "C",
+    "explanation": "Mean = 25. Squared deviations are all 5² = 25. Variance = 25, so SD = √25 = 5.",
+    "question_hi": "डेटा सेट का समष्टि मानक विचलन (population standard deviation) ज्ञात कीजिए: [20, 30, 30, 20]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = 25। वर्ग विचलन सभी 5² = 25 हैं। प्रसरण (variance) = 25, अतः मानक विचलन = √25 = 5।"
+  },
+  {
+    "id": 55,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the arithmetic mean of the data set: [44, 31, 39, 36, 15]",
+    "options": {
+      "A": "33",
+      "B": "35",
+      "C": "37",
+      "D": "31"
+    },
+    "answer": "A",
+    "explanation": "Mean = (44 + 31 + 39 + 36 + 15) / 5 = 165 / 5 = 33.",
+    "question_hi": "डेटा सेट का समान्तर माध्य (arithmetic mean) ज्ञात कीजिए: [44, 31, 39, 36, 15]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = (44 + 31 + 39 + 36 + 15) / 5 = 165 / 5 = 33।"
+  },
+  {
+    "id": 56,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the median of the observations: [40, 39, 6, 18, 41, 48, 26]",
+    "options": {
+      "A": "26",
+      "B": "31.1",
+      "C": "39",
+      "D": "40"
+    },
+    "answer": "C",
+    "explanation": "Sorted data: [6, 18, 26, 39, 40, 41, 48]. The middle (4th) value is 39.",
+    "question_hi": "प्रेक्षणों: [40, 39, 6, 18, 41, 48, 26] की माध्यिका (median) ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "क्रमबद्ध डेटा: [6, 18, 26, 39, 40, 41, 48]। मध्य (चौथा) मान 39 है।"
+  },
+  {
+    "id": 57,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the mode of the following numbers: [35, 18, 18, 18, 11, 21, 32]",
+    "options": {
+      "A": "18",
+      "B": "11",
+      "C": "35",
+      "D": "32"
+    },
+    "answer": "A",
+    "explanation": "The number 18 occurs 3 times, which is more frequent than any other value.",
+    "question_hi": "निम्नलिखित संख्याओं का बहुलक (mode) ज्ञात कीजिए: [35, 18, 18, 18, 11, 21, 32]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "संख्या 18, 3 बार आती है, जो किसी भी अन्य मान की तुलना में अधिक बार है।"
+  },
+  {
+    "id": 58,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the range of the data set: [9, 39, 57, 16, 68, 35]",
+    "options": {
+      "A": "59",
+      "B": "68",
+      "C": "63",
+      "D": "56"
+    },
+    "answer": "A",
+    "explanation": "Range = Maximum − Minimum = 68 − 9 = 59.",
+    "question_hi": "डेटा सेट का परिसर (range) ज्ञात कीजिए: [9, 39, 57, 16, 68, 35]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "परिसर = अधिकतम − न्यूनतम = 68 − 9 = 59।"
+  },
+  {
+    "id": 59,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the population standard deviation of the data set: [10, 22, 10, 22]",
+    "options": {
+      "A": "36",
+      "B": "5",
+      "C": "6",
+      "D": "7"
+    },
+    "answer": "C",
+    "explanation": "Mean = 16. Squared deviations are all 6² = 36. Variance = 36, so SD = √36 = 6.",
+    "question_hi": "डेटा सेट का समष्टि मानक विचलन (population standard deviation) ज्ञात कीजिए: [10, 22, 10, 22]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = 16। वर्ग विचलन सभी 6² = 36 हैं। प्रसरण = 36, अतः मानक विचलन = √36 = 6।"
+  },
+  {
+    "id": 60,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the arithmetic mean of the data set: [15, 38, 42, 11, 44]",
+    "options": {
+      "A": "28",
+      "B": "34",
+      "C": "30",
+      "D": "32"
+    },
+    "answer": "C",
+    "explanation": "Mean = (15 + 38 + 42 + 11 + 44) / 5 = 150 / 5 = 30.",
+    "question_hi": "डेटा सेट का समान्तर माध्य (arithmetic mean) ज्ञात कीजिए: [15, 38, 42, 11, 44]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = (15 + 38 + 42 + 11 + 44) / 5 = 150 / 5 = 30।"
+  },
+  {
+    "id": 61,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the median of the observations: [35, 51, 60, 38, 24, 54, 25]",
+    "options": {
+      "A": "41.0",
+      "B": "51",
+      "C": "38",
+      "D": "35"
+    },
+    "answer": "C",
+    "explanation": "Sorted data: [24, 25, 35, 38, 51, 54, 60]. The middle (4th) value is 38.",
+    "question_hi": "प्रेक्षणों: [35, 51, 60, 38, 24, 54, 25] की माध्यिका (median) ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "क्रमबद्ध डेटा: [24, 25, 35, 38, 51, 54, 60]। मध्य (चौथा) मान 38 है।"
+  },
+  {
+    "id": 62,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the mode of the following numbers: [16, 12, 40, 35, 16, 44, 16]",
+    "options": {
+      "A": "35",
+      "B": "16",
+      "C": "12",
+      "D": "40"
+    },
+    "answer": "B",
+    "explanation": "The number 16 occurs 3 times, which is more frequent than any other value.",
+    "question_hi": "निम्नलिखित संख्याओं का बहुलक (mode) ज्ञात कीजिए: [16, 12, 40, 35, 16, 44, 16]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "संख्या 16, 3 बार आती है, जो किसी भी अन्य मान की तुलना में अधिक बार है।"
+  },
+  {
+    "id": 63,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the range of the data set: [18, 71, 89, 44, 7, 78]",
+    "options": {
+      "A": "86",
+      "B": "82",
+      "C": "89",
+      "D": "79"
+    },
+    "answer": "B",
+    "explanation": "Range = Maximum − Minimum = 89 − 7 = 82.",
+    "question_hi": "डेटा सेट का परिसर (range) ज्ञात कीजिए: [18, 71, 89, 44, 7, 78]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "परिसर = अधिकतम − न्यूनतम = 89 − 7 = 82।"
+  },
+  {
+    "id": 64,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the population standard deviation of the data set: [17, 23, 23, 17]",
+    "options": {
+      "A": "2",
+      "B": "3",
+      "C": "9",
+      "D": "4"
+    },
+    "answer": "B",
+    "explanation": "Mean = 20. Squared deviations are all 3² = 9. Variance = 9, so SD = √9 = 3.",
+    "question_hi": "डेटा सेट का समष्टि मानक विचलन (population standard deviation) ज्ञात कीजिए: [17, 23, 23, 17]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = 20। वर्ग विचलन सभी 3² = 9 हैं। प्रसरण = 9, अतः मानक विचलन = √9 = 3।"
+  },
+  {
+    "id": 65,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the arithmetic mean of the data set: [27, 19, 20, 27, 17]",
+    "options": {
+      "A": "24",
+      "B": "26",
+      "C": "20",
+      "D": "22"
+    },
+    "answer": "D",
+    "explanation": "Mean = (27 + 19 + 20 + 27 + 17) / 5 = 110 / 5 = 22.",
+    "question_hi": "डेटा सेट का समान्तर माध्य (arithmetic mean) ज्ञात कीजिए: [27, 19, 20, 27, 17]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = (27 + 19 + 20 + 27 + 17) / 5 = 110 / 5 = 22।"
+  },
+  {
+    "id": 66,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the median of the observations: [18, 39, 27, 40, 25, 22, 14]",
+    "options": {
+      "A": "22",
+      "B": "25",
+      "C": "26.4",
+      "D": "27"
+    },
+    "answer": "B",
+    "explanation": "Sorted data: [14, 18, 22, 25, 27, 39, 40]. The middle (4th) value is 25.",
+    "question_hi": "प्रेक्षणों: [18, 39, 27, 40, 25, 22, 14] की माध्यिका (median) ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "क्रमबद्ध डेटा: [14, 18, 22, 25, 27, 39, 40]। मध्य (चौथा) मान 25 है।"
+  },
+  {
+    "id": 67,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the mode of the following numbers: [32, 30, 15, 14, 39, 15, 15]",
+    "options": {
+      "A": "30",
+      "B": "32",
+      "C": "14",
+      "D": "15"
+    },
+    "answer": "D",
+    "explanation": "The number 15 occurs 3 times, which is more frequent than any other value.",
+    "question_hi": "निम्नलिखित संख्याओं का बहुलक (mode) ज्ञात कीजिए: [32, 30, 15, 14, 39, 15, 15]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "संख्या 15, 3 बार आती है, जो किसी भी अन्य मान की तुलना में अधिक बार है।"
+  },
+  {
+    "id": 68,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the range of the data set: [16, 59, 55, 27, 81, 80]",
+    "options": {
+      "A": "65",
+      "B": "69",
+      "C": "62",
+      "D": "81"
+    },
+    "answer": "A",
+    "explanation": "Range = Maximum − Minimum = 81 − 16 = 65.",
+    "question_hi": "डेटा सेट का परिसर (range) ज्ञात कीजिए: [16, 59, 55, 27, 81, 80]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "परिसर = अधिकतम − न्यूनतम = 81 − 16 = 65।"
+  },
+  {
+    "id": 69,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the population standard deviation of the data set: [23, 15, 23, 15]",
+    "options": {
+      "A": "16",
+      "B": "4",
+      "C": "5",
+      "D": "3"
+    },
+    "answer": "B",
+    "explanation": "Mean = 19. Squared deviations are all 4² = 16. Variance = 16, so SD = √16 = 4.",
+    "question_hi": "डेटा सेट का समष्टि मानक विचलन (population standard deviation) ज्ञात कीजिए: [23, 15, 23, 15]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = 19। वर्ग विचलन सभी 4² = 16 हैं। प्रसरण = 16, अतः मानक विचलन = √16 = 4।"
+  },
+  {
+    "id": 70,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the arithmetic mean of the data set: [15, 39, 16, 39, 31]",
+    "options": {
+      "A": "26",
+      "B": "28",
+      "C": "30",
+      "D": "32"
+    },
+    "answer": "B",
+    "explanation": "Mean = (15 + 39 + 16 + 39 + 31) / 5 = 140 / 5 = 28.",
+    "question_hi": "डेटा सेट का समान्तर माध्य (arithmetic mean) ज्ञात कीजिए: [15, 39, 16, 39, 31]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = (15 + 39 + 16 + 39 + 31) / 5 = 140 / 5 = 28।"
+  },
+  {
+    "id": 71,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the median of the observations: [19, 14, 60, 44, 21, 28, 30]",
+    "options": {
+      "A": "28",
+      "B": "30.9",
+      "C": "30",
+      "D": "21"
+    },
+    "answer": "A",
+    "explanation": "Sorted data: [14, 19, 21, 28, 30, 44, 60]. The middle (4th) value is 28.",
+    "question_hi": "प्रेक्षणों: [19, 14, 60, 44, 21, 28, 30] की माध्यिका (median) ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "क्रमबद्ध डेटा: [14, 19, 21, 28, 30, 44, 60]। मध्य (चौथा) मान 28 है।"
+  },
+  {
+    "id": 72,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the mode of the following numbers: [40, 42, 35, 35, 11, 30, 35]",
+    "options": {
+      "A": "35",
+      "B": "40",
+      "C": "42",
+      "D": "30"
+    },
+    "answer": "A",
+    "explanation": "The number 35 occurs 3 times, which is more frequent than any other value.",
+    "question_hi": "निम्नलिखित संख्याओं का बहुलक (mode) ज्ञात कीजिए: [40, 42, 35, 35, 11, 30, 35]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "संख्या 35, 3 बार आती है, जो किसी भी अन्य मान की तुलना में अधिक बार है।"
+  },
+  {
+    "id": 73,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the range of the data set: [82, 78, 21, 70, 18, 56]",
+    "options": {
+      "A": "61",
+      "B": "82",
+      "C": "68",
+      "D": "64"
+    },
+    "answer": "D",
+    "explanation": "Range = Maximum − Minimum = 82 − 18 = 64.",
+    "question_hi": "डेटा सेट का परिसर (range) ज्ञात कीजिए: [82, 78, 21, 70, 18, 56]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "परिसर = अधिकतम − न्यूनतम = 82 − 18 = 64।"
+  },
+  {
+    "id": 74,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the population standard deviation of the data set: [13, 25, 13, 25]",
+    "options": {
+      "A": "5",
+      "B": "6",
+      "C": "7",
+      "D": "36"
+    },
+    "answer": "B",
+    "explanation": "Mean = 19. Squared deviations are all 6² = 36. Variance = 36, so SD = √36 = 6.",
+    "question_hi": "डेटा सेट का समष्टि मानक विचलन (population standard deviation) ज्ञात कीजिए: [13, 25, 13, 25]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = 19। वर्ग विचलन सभी 6² = 36 हैं। प्रसरण = 36, अतः मानक विचलन = √36 = 6।"
+  },
+  {
+    "id": 75,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the arithmetic mean of the data set: [45, 20, 40, 34, 16]",
+    "options": {
+      "A": "35",
+      "B": "33",
+      "C": "31",
+      "D": "29"
+    },
+    "answer": "C",
+    "explanation": "Mean = (45 + 20 + 40 + 34 + 16) / 5 = 155 / 5 = 31.",
+    "question_hi": "डेटा सेट का समान्तर माध्य (arithmetic mean) ज्ञात कीजिए: [45, 20, 40, 34, 16]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = (45 + 20 + 40 + 34 + 16) / 5 = 155 / 5 = 31।"
+  },
+  {
+    "id": 76,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the median of the observations: [55, 32, 41, 55, 26, 39, 49]",
+    "options": {
+      "A": "42.4",
+      "B": "49",
+      "C": "41",
+      "D": "39"
+    },
+    "answer": "C",
+    "explanation": "Sorted data: [26, 32, 39, 41, 49, 55, 55]. The middle (4th) value is 41.",
+    "question_hi": "प्रेक्षणों की माध्यिका (median) ज्ञात कीजिए: [55, 32, 41, 55, 26, 39, 49]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "क्रमबद्ध आंकड़े: [26, 32, 39, 41, 49, 55, 55]। मध्य (चौथा) मान 41 है।"
+  },
+  {
+    "id": 77,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the mode of the following numbers: [40, 33, 30, 33, 42, 33, 17]",
+    "options": {
+      "A": "42",
+      "B": "40",
+      "C": "17",
+      "D": "33"
+    },
+    "answer": "D",
+    "explanation": "The number 33 occurs 3 times, which is more frequent than any other value.",
+    "question_hi": "निम्नलिखित संख्याओं का बहुलक (mode) ज्ञात कीजिए: [40, 33, 30, 33, 42, 33, 17]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "संख्या 33, 3 बार आती है, जो किसी भी अन्य मान की तुलना में अधिक बार है।"
+  },
+  {
+    "id": 78,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the range of the data set: [92, 81, 53, 46, 68, 87]",
+    "options": {
+      "A": "50",
+      "B": "43",
+      "C": "92",
+      "D": "46"
+    },
+    "answer": "D",
+    "explanation": "Range = Maximum − Minimum = 92 − 46 = 46.",
+    "question_hi": "आंकड़ा समुच्चय का परिसर (range) ज्ञात कीजिए: [92, 81, 53, 46, 68, 87]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "परिसर = अधिकतम − न्यूनतम = 92 − 46 = 46।"
+  },
+  {
+    "id": 79,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the population standard deviation of the data set: [8, 20, 20, 8]",
+    "options": {
+      "A": "6",
+      "B": "36",
+      "C": "7",
+      "D": "5"
+    },
+    "answer": "A",
+    "explanation": "Mean = 14. Squared deviations are all 6² = 36. Variance = 36, so SD = √36 = 6.",
+    "question_hi": "आंकड़ा समुच्चय का जनसंख्या मानक विचलन (population standard deviation) ज्ञात कीजिए: [8, 20, 20, 8]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = 14। वर्ग विचलन सभी 6² = 36 हैं। प्रसरण = 36, इसलिए मानक विचलन (SD) = √36 = 6।"
+  },
+  {
+    "id": 80,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the arithmetic mean of the data set: [34, 49, 46, 38, 23]",
+    "options": {
+      "A": "38",
+      "B": "42",
+      "C": "36",
+      "D": "40"
+    },
+    "answer": "A",
+    "explanation": "Mean = (34 + 49 + 46 + 38 + 23) / 5 = 190 / 5 = 38.",
+    "question_hi": "आंकड़ा समुच्चय का समांतर माध्य (arithmetic mean) ज्ञात कीजिए: [34, 49, 46, 38, 23]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = (34 + 49 + 46 + 38 + 23) / 5 = 190 / 5 = 38।"
+  },
+  {
+    "id": 81,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the median of the observations: [24, 41, 55, 48, 24, 32, 50]",
+    "options": {
+      "A": "32",
+      "B": "39.1",
+      "C": "41",
+      "D": "48"
+    },
+    "answer": "C",
+    "explanation": "Sorted data: [24, 24, 32, 41, 48, 50, 55]. The middle (4th) value is 41.",
+    "question_hi": "प्रेक्षणों की माध्यिका (median) ज्ञात कीजिए: [24, 41, 55, 48, 24, 32, 50]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "क्रमबद्ध आंकड़े: [24, 24, 32, 41, 48, 50, 55]। मध्य (चौथा) मान 41 है।"
+  },
+  {
+    "id": 82,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the mode of the following numbers: [18, 29, 43, 28, 36, 29, 29]",
+    "options": {
+      "A": "36",
+      "B": "18",
+      "C": "43",
+      "D": "29"
+    },
+    "answer": "D",
+    "explanation": "The number 29 occurs 3 times, which is more frequent than any other value.",
+    "question_hi": "निम्नलिखित संख्याओं का बहुलक (mode) ज्ञात कीजिए: [18, 29, 43, 28, 36, 29, 29]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "संख्या 29, 3 बार आती है, जो किसी भी अन्य मान की तुलना में अधिक बार है।"
+  },
+  {
+    "id": 83,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the range of the data set: [35, 60, 94, 80, 55, 85]",
+    "options": {
+      "A": "59",
+      "B": "63",
+      "C": "94",
+      "D": "56"
+    },
+    "answer": "A",
+    "explanation": "Range = Maximum − Minimum = 94 − 35 = 59.",
+    "question_hi": "आंकड़ा समुच्चय का परिसर (range) ज्ञात कीजिए: [35, 60, 94, 80, 55, 85]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "परिसर = अधिकतम − न्यूनतम = 94 − 35 = 59।"
+  },
+  {
+    "id": 84,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the population standard deviation of the data set: [17, 17, 27, 27]",
+    "options": {
+      "A": "6",
+      "B": "5",
+      "C": "4",
+      "D": "25"
+    },
+    "answer": "B",
+    "explanation": "Mean = 22. Squared deviations are all 5² = 25. Variance = 25, so SD = √25 = 5.",
+    "question_hi": "आंकड़ा समुच्चय का जनसंख्या मानक विचलन (population standard deviation) ज्ञात कीजिए: [17, 17, 27, 27]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = 22। वर्ग विचलन सभी 5² = 25 हैं। प्रसरण = 25, इसलिए मानक विचलन (SD) = √25 = 5।"
+  },
+  {
+    "id": 85,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the arithmetic mean of the data set: [22, 45, 34, 33, 36]",
+    "options": {
+      "A": "32",
+      "B": "34",
+      "C": "38",
+      "D": "36"
+    },
+    "answer": "B",
+    "explanation": "Mean = (22 + 45 + 34 + 33 + 36) / 5 = 170 / 5 = 34.",
+    "question_hi": "आंकड़ा समुच्चय का समांतर माध्य (arithmetic mean) ज्ञात कीजिए: [22, 45, 34, 33, 36]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = (22 + 45 + 34 + 33 + 36) / 5 = 170 / 5 = 34।"
+  },
+  {
+    "id": 86,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the median of the observations: [13, 5, 9, 46, 6, 14, 51]",
+    "options": {
+      "A": "13",
+      "B": "9",
+      "C": "14",
+      "D": "20.6"
+    },
+    "answer": "A",
+    "explanation": "Sorted data: [5, 6, 9, 13, 14, 46, 51]. The middle (4th) value is 13.",
+    "question_hi": "प्रेक्षणों की माध्यिका (median) ज्ञात कीजिए: [13, 5, 9, 46, 6, 14, 51]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "क्रमबद्ध आंकड़े: [5, 6, 9, 13, 14, 46, 51]। मध्य (चौथा) मान 13 है।"
+  },
+  {
+    "id": 87,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the mode of the following numbers: [14, 14, 14, 16, 19, 37, 40]",
+    "options": {
+      "A": "14",
+      "B": "16",
+      "C": "19",
+      "D": "37"
+    },
+    "answer": "A",
+    "explanation": "The number 14 occurs 3 times, which is more frequent than any other value.",
+    "question_hi": "निम्नलिखित संख्याओं का बहुलक (mode) ज्ञात कीजिए: [14, 14, 14, 16, 19, 37, 40]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "संख्या 14, 3 बार आती है, जो किसी भी अन्य मान की तुलना में अधिक बार है।"
+  },
+  {
+    "id": 88,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the range of the data set: [75, 62, 54, 50, 33, 28]",
+    "options": {
+      "A": "51",
+      "B": "47",
+      "C": "44",
+      "D": "75"
+    },
+    "answer": "B",
+    "explanation": "Range = Maximum − Minimum = 75 − 28 = 47.",
+    "question_hi": "आंकड़ा समुच्चय का परिसर (range) ज्ञात कीजिए: [75, 62, 54, 50, 33, 28]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "परिसर = अधिकतम − न्यूनतम = 75 − 28 = 47।"
+  },
+  {
+    "id": 89,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the population standard deviation of the data set: [23, 33, 33, 23]",
+    "options": {
+      "A": "5",
+      "B": "25",
+      "C": "6",
+      "D": "4"
+    },
+    "answer": "A",
+    "explanation": "Mean = 28. Squared deviations are all 5² = 25. Variance = 25, so SD = √25 = 5.",
+    "question_hi": "आंकड़ा समुच्चय का जनसंख्या मानक विचलन (population standard deviation) ज्ञात कीजिए: [23, 33, 33, 23]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = 28। वर्ग विचलन सभी 5² = 25 हैं। प्रसरण = 25, इसलिए मानक विचलन (SD) = √25 = 5।"
+  },
+  {
+    "id": 90,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the arithmetic mean of the data set: [12, 12, 46, 40, 35]",
+    "options": {
+      "A": "33",
+      "B": "31",
+      "C": "27",
+      "D": "29"
+    },
+    "answer": "D",
+    "explanation": "Mean = (12 + 12 + 46 + 40 + 35) / 5 = 145 / 5 = 29.",
+    "question_hi": "आंकड़ा समुच्चय का समांतर माध्य (arithmetic mean) ज्ञात कीजिए: [12, 12, 46, 40, 35]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = (12 + 12 + 46 + 40 + 35) / 5 = 145 / 5 = 29।"
+  },
+  {
+    "id": 91,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the median of the observations: [49, 10, 14, 51, 51, 38, 59]",
+    "options": {
+      "A": "38.9",
+      "B": "49",
+      "C": "38",
+      "D": "51"
+    },
+    "answer": "B",
+    "explanation": "Sorted data: [10, 14, 38, 49, 51, 51, 59]. The middle (4th) value is 49.",
+    "question_hi": "प्रेक्षणों की माध्यिका (median) ज्ञात कीजिए: [49, 10, 14, 51, 51, 38, 59]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "क्रमबद्ध आंकड़े: [10, 14, 38, 49, 51, 51, 59]। मध्य (चौथा) मान 49 है।"
+  },
+  {
+    "id": 92,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the mode of the following numbers: [26, 26, 15, 26, 25, 14, 41]",
+    "options": {
+      "A": "15",
+      "B": "26",
+      "C": "41",
+      "D": "25"
+    },
+    "answer": "B",
+    "explanation": "The number 26 occurs 3 times, which is more frequent than any other value.",
+    "question_hi": "निम्नलिखित संख्याओं का बहुलक (mode) ज्ञात कीजिए: [26, 26, 15, 26, 25, 14, 41]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "संख्या 26, 3 बार आती है, जो किसी भी अन्य मान की तुलना में अधिक बार है।"
+  },
+  {
+    "id": 93,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the range of the data set: [65, 63, 70, 78, 47, 58]",
+    "options": {
+      "A": "31",
+      "B": "78",
+      "C": "35",
+      "D": "28"
+    },
+    "answer": "A",
+    "explanation": "Range = Maximum − Minimum = 78 − 47 = 31.",
+    "question_hi": "आंकड़ा समुच्चय का परिसर (range) ज्ञात कीजिए: [65, 63, 70, 78, 47, 58]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "परिसर = अधिकतम − न्यूनतम = 78 − 47 = 31।"
+  },
+  {
+    "id": 94,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the population standard deviation of the data set: [13, 13, 17, 17]",
+    "options": {
+      "A": "1",
+      "B": "4",
+      "C": "3",
+      "D": "2"
+    },
+    "answer": "D",
+    "explanation": "Mean = 15. Squared deviations are all 2² = 4. Variance = 4, so SD = √4 = 2.",
+    "question_hi": "आंकड़ा समुच्चय का जनसंख्या मानक विचलन (population standard deviation) ज्ञात कीजिए: [13, 13, 17, 17]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = 15। वर्ग विचलन सभी 2² = 4 हैं। प्रसरण = 4, इसलिए मानक विचलन (SD) = √4 = 2।"
+  },
+  {
+    "id": 95,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the arithmetic mean of the data set: [47, 20, 46, 13, 29]",
+    "options": {
+      "A": "35",
+      "B": "29",
+      "C": "33",
+      "D": "31"
+    },
+    "answer": "D",
+    "explanation": "Mean = (47 + 20 + 46 + 13 + 29) / 5 = 155 / 5 = 31.",
+    "question_hi": "आंकड़ा समुच्चय का समांतर माध्य (arithmetic mean) ज्ञात कीजिए: [47, 20, 46, 13, 29]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = (47 + 20 + 46 + 13 + 29) / 5 = 155 / 5 = 31।"
+  },
+  {
+    "id": 96,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the median of the observations: [10, 13, 37, 9, 59, 55, 22]",
+    "options": {
+      "A": "29.3",
+      "B": "13",
+      "C": "22",
+      "D": "37"
+    },
+    "answer": "C",
+    "explanation": "Sorted data: [9, 10, 13, 22, 37, 55, 59]. The middle (4th) value is 22.",
+    "question_hi": "प्रेक्षणों की माध्यिका (median) ज्ञात कीजिए: [10, 13, 37, 9, 59, 55, 22]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "क्रमबद्ध आंकड़े: [9, 10, 13, 22, 37, 55, 59]। मध्य (चौथा) मान 22 है।"
+  },
+  {
+    "id": 97,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the mode of the following numbers: [18, 18, 22, 27, 18, 17, 10]",
+    "options": {
+      "A": "27",
+      "B": "18",
+      "C": "17",
+      "D": "10"
+    },
+    "answer": "B",
+    "explanation": "The number 18 occurs 3 times, which is more frequent than any other value.",
+    "question_hi": "निम्नलिखित संख्याओं का बहुलक (mode) ज्ञात कीजिए: [18, 18, 22, 27, 18, 17, 10]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "संख्या 18, 3 बार आती है, जो किसी भी अन्य मान की तुलना में अधिक बार है।"
+  },
+  {
+    "id": 98,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the range of the data set: [67, 28, 72, 9, 48, 15]",
+    "options": {
+      "A": "72",
+      "B": "63",
+      "C": "60",
+      "D": "67"
+    },
+    "answer": "B",
+    "explanation": "Range = Maximum − Minimum = 72 − 9 = 63.",
+    "question_hi": "आंकड़ा समुच्चय का परिसर (range) ज्ञात कीजिए: [67, 28, 72, 9, 48, 15]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "परिसर = अधिकतम − न्यूनतम = 72 − 9 = 63।"
+  },
+  {
+    "id": 99,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the population standard deviation of the data set: [30, 20, 20, 30]",
+    "options": {
+      "A": "6",
+      "B": "4",
+      "C": "5",
+      "D": "25"
+    },
+    "answer": "C",
+    "explanation": "Mean = 25. Squared deviations are all 5² = 25. Variance = 25, so SD = √25 = 5.",
+    "question_hi": "आंकड़ा समुच्चय का जनसंख्या मानक विचलन (population standard deviation) ज्ञात कीजिए: [30, 20, 20, 30]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = 25। वर्ग विचलन सभी 5² = 25 हैं। प्रसरण = 25, इसलिए मानक विचलन (SD) = √25 = 5।"
+  },
+  {
+    "id": 100,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the arithmetic mean of the data set: [13, 26, 17, 13, 21]",
+    "options": {
+      "A": "18",
+      "B": "16",
+      "C": "20",
+      "D": "22"
+    },
+    "answer": "A",
+    "explanation": "Mean = (13 + 26 + 17 + 13 + 21) / 5 = 90 / 5 = 18.",
+    "question_hi": "आंकड़ा समुच्चय का समांतर माध्य (arithmetic mean) ज्ञात कीजिए: [13, 26, 17, 13, 21]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = (13 + 26 + 17 + 13 + 21) / 5 = 90 / 5 = 18।"
+  },
+  {
+    "id": 101,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the median of the observations: [24, 35, 52, 53, 39, 19, 29]",
+    "options": {
+      "A": "35",
+      "B": "39",
+      "C": "29",
+      "D": "35.9"
+    },
+    "answer": "A",
+    "explanation": "Sorted data: [19, 24, 29, 35, 39, 52, 53]. The middle (4th) value is 35.",
+    "question_hi": "प्रेक्षणों की माध्यिका ज्ञात करें: [24, 35, 52, 53, 39, 19, 29]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "व्यवस्थित डेटा: [19, 24, 29, 35, 39, 52, 53]। मध्य (चौथा) मान 35 है।"
+  },
+  {
+    "id": 102,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the mode of the following numbers: [14, 14, 38, 14, 10, 44, 29]",
+    "options": {
+      "A": "10",
+      "B": "44",
+      "C": "38",
+      "D": "14"
+    },
+    "answer": "D",
+    "explanation": "The number 14 occurs 3 times, which is more frequent than any other value.",
+    "question_hi": "निम्नलिखित संख्याओं का बहुलक (mode) ज्ञात करें: [14, 14, 38, 14, 10, 44, 29]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "संख्या 14, 3 बार आती है, जो किसी भी अन्य मान की तुलना में अधिक बार है।"
+  },
+  {
+    "id": 103,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the range of the data set: [60, 83, 88, 39, 47, 17]",
+    "options": {
+      "A": "71",
+      "B": "75",
+      "C": "88",
+      "D": "68"
+    },
+    "answer": "A",
+    "explanation": "Range = Maximum − Minimum = 88 − 17 = 71.",
+    "question_hi": "डेटा सेट का परिसर (range) ज्ञात करें: [60, 83, 88, 39, 47, 17]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "परिसर = अधिकतम − न्यूनतम = 88 − 17 = 71।"
+  },
+  {
+    "id": 104,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the population standard deviation of the data set: [21, 27, 27, 21]",
+    "options": {
+      "A": "4",
+      "B": "3",
+      "C": "2",
+      "D": "9"
+    },
+    "answer": "B",
+    "explanation": "Mean = 24. Squared deviations are all 3² = 9. Variance = 9, so SD = √9 = 3.",
+    "question_hi": "डेटा सेट का समष्टि मानक विचलन (population standard deviation) ज्ञात करें: [21, 27, 27, 21]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = 24। विचलन के वर्ग सभी 3² = 9 हैं। प्रसरण (Variance) = 9, इसलिए मानक विचलन = √9 = 3।"
+  },
+  {
+    "id": 105,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the arithmetic mean of the data set: [10, 14, 10, 36, 20]",
+    "options": {
+      "A": "22",
+      "B": "20",
+      "C": "16",
+      "D": "18"
+    },
+    "answer": "D",
+    "explanation": "Mean = (10 + 14 + 10 + 36 + 20) / 5 = 90 / 5 = 18.",
+    "question_hi": "डेटा सेट का समान्तर माध्य (arithmetic mean) ज्ञात करें: [10, 14, 10, 36, 20]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = (10 + 14 + 10 + 36 + 20) / 5 = 90 / 5 = 18।"
+  },
+  {
+    "id": 106,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the median of the observations: [27, 19, 51, 23, 21, 17, 7]",
+    "options": {
+      "A": "19",
+      "B": "23.6",
+      "C": "23",
+      "D": "21"
+    },
+    "answer": "D",
+    "explanation": "Sorted data: [7, 17, 19, 21, 23, 27, 51]. The middle (4th) value is 21.",
+    "question_hi": "प्रेक्षणों की माध्यिका ज्ञात करें: [27, 19, 51, 23, 21, 17, 7]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "व्यवस्थित डेटा: [7, 17, 19, 21, 23, 27, 51]। मध्य (चौथा) मान 21 है।"
+  },
+  {
+    "id": 107,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the mode of the following numbers: [19, 11, 11, 11, 18, 16, 24]",
+    "options": {
+      "A": "11",
+      "B": "16",
+      "C": "24",
+      "D": "18"
+    },
+    "answer": "A",
+    "explanation": "The number 11 occurs 3 times, which is more frequent than any other value.",
+    "question_hi": "निम्नलिखित संख्याओं का बहुलक ज्ञात करें: [19, 11, 11, 11, 18, 16, 24]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "संख्या 11, 3 बार आती है, जो किसी भी अन्य मान की तुलना में अधिक बार है।"
+  },
+  {
+    "id": 108,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the range of the data set: [89, 14, 86, 63, 40, 59]",
+    "options": {
+      "A": "89",
+      "B": "75",
+      "C": "79",
+      "D": "72"
+    },
+    "answer": "B",
+    "explanation": "Range = Maximum − Minimum = 89 − 14 = 75.",
+    "question_hi": "डेटा सेट का परिसर ज्ञात करें: [89, 14, 86, 63, 40, 59]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "परिसर = अधिकतम − न्यूनतम = 89 − 14 = 75।"
+  },
+  {
+    "id": 109,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the population standard deviation of the data set: [16, 16, 8, 8]",
+    "options": {
+      "A": "3",
+      "B": "16",
+      "C": "4",
+      "D": "5"
+    },
+    "answer": "C",
+    "explanation": "Mean = 12. Squared deviations are all 4² = 16. Variance = 16, so SD = √16 = 4.",
+    "question_hi": "डेटा सेट का समष्टि मानक विचलन ज्ञात करें: [16, 16, 8, 8]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = 12। विचलन के वर्ग सभी 4² = 16 हैं। प्रसरण = 16, इसलिए मानक विचलन = √16 = 4।"
+  },
+  {
+    "id": 110,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the arithmetic mean of the data set: [26, 21, 38, 14, 41]",
+    "options": {
+      "A": "28",
+      "B": "32",
+      "C": "26",
+      "D": "30"
+    },
+    "answer": "A",
+    "explanation": "Mean = (26 + 21 + 38 + 14 + 41) / 5 = 140 / 5 = 28.",
+    "question_hi": "डेटा सेट का समान्तर माध्य ज्ञात करें: [26, 21, 38, 14, 41]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = (26 + 21 + 38 + 14 + 41) / 5 = 140 / 5 = 28।"
+  },
+  {
+    "id": 111,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the median of the observations: [16, 46, 36, 11, 14, 39, 54]",
+    "options": {
+      "A": "16",
+      "B": "39",
+      "C": "36",
+      "D": "30.9"
+    },
+    "answer": "C",
+    "explanation": "Sorted data: [11, 14, 16, 36, 39, 46, 54]. The middle (4th) value is 36.",
+    "question_hi": "प्रेक्षणों की माध्यिका ज्ञात करें: [16, 46, 36, 11, 14, 39, 54]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "व्यवस्थित डेटा: [11, 14, 16, 36, 39, 46, 54]। मध्य (चौथा) मान 36 है।"
+  },
+  {
+    "id": 112,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the mode of the following numbers: [38, 16, 39, 39, 26, 12, 39]",
+    "options": {
+      "A": "38",
+      "B": "26",
+      "C": "39",
+      "D": "16"
+    },
+    "answer": "C",
+    "explanation": "The number 39 occurs 3 times, which is more frequent than any other value.",
+    "question_hi": "निम्नलिखित संख्याओं का बहुलक ज्ञात करें: [38, 16, 39, 39, 26, 12, 39]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "संख्या 39, 3 बार आती है, जो किसी भी अन्य मान की तुलना में अधिक बार है।"
+  },
+  {
+    "id": 113,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the range of the data set: [9, 90, 54, 39, 24, 94]",
+    "options": {
+      "A": "94",
+      "B": "85",
+      "C": "89",
+      "D": "82"
+    },
+    "answer": "B",
+    "explanation": "Range = Maximum − Minimum = 94 − 9 = 85.",
+    "question_hi": "डेटा सेट का परिसर ज्ञात करें: [9, 90, 54, 39, 24, 94]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "परिसर = अधिकतम − न्यूनतम = 94 − 9 = 85।"
+  },
+  {
+    "id": 114,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the population standard deviation of the data set: [21, 31, 21, 31]",
+    "options": {
+      "A": "25",
+      "B": "4",
+      "C": "6",
+      "D": "5"
+    },
+    "answer": "D",
+    "explanation": "Mean = 26. Squared deviations are all 5² = 25. Variance = 25, so SD = √25 = 5.",
+    "question_hi": "डेटा सेट का समष्टि मानक विचलन ज्ञात करें: [21, 31, 21, 31]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = 26। विचलन के वर्ग सभी 5² = 25 हैं। प्रसरण = 25, इसलिए मानक विचलन = √25 = 5।"
+  },
+  {
+    "id": 115,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the arithmetic mean of the data set: [10, 34, 40, 17, 49]",
+    "options": {
+      "A": "30",
+      "B": "34",
+      "C": "32",
+      "D": "28"
+    },
+    "answer": "A",
+    "explanation": "Mean = (10 + 34 + 40 + 17 + 49) / 5 = 150 / 5 = 30.",
+    "question_hi": "डेटा सेट का समान्तर माध्य ज्ञात करें: [10, 34, 40, 17, 49]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = (10 + 34 + 40 + 17 + 49) / 5 = 150 / 5 = 30।"
+  },
+  {
+    "id": 116,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the median of the observations: [30, 8, 45, 46, 10, 28, 39]",
+    "options": {
+      "A": "29.4",
+      "B": "28",
+      "C": "30",
+      "D": "39"
+    },
+    "answer": "C",
+    "explanation": "Sorted data: [8, 10, 28, 30, 39, 45, 46]. The middle (4th) value is 30.",
+    "question_hi": "प्रेक्षणों की माध्यिका ज्ञात करें: [30, 8, 45, 46, 10, 28, 39]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "व्यवस्थित डेटा: [8, 10, 28, 30, 39, 45, 46]। मध्य (चौथा) मान 30 है।"
+  },
+  {
+    "id": 117,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the mode of the following numbers: [34, 22, 12, 34, 34, 21, 28]",
+    "options": {
+      "A": "21",
+      "B": "28",
+      "C": "22",
+      "D": "34"
+    },
+    "answer": "D",
+    "explanation": "The number 34 occurs 3 times, which is more frequent than any other value.",
+    "question_hi": "निम्नलिखित संख्याओं का बहुलक ज्ञात करें: [34, 22, 12, 34, 34, 21, 28]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "संख्या 34, 3 बार आती है, जो किसी भी अन्य मान की तुलना में अधिक बार है।"
+  },
+  {
+    "id": 118,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the range of the data set: [67, 15, 85, 61, 29, 22]",
+    "options": {
+      "A": "74",
+      "B": "67",
+      "C": "85",
+      "D": "70"
+    },
+    "answer": "D",
+    "explanation": "Range = Maximum − Minimum = 85 − 15 = 70.",
+    "question_hi": "डेटा सेट का परिसर ज्ञात करें: [67, 15, 85, 61, 29, 22]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "परिसर = अधिकतम − न्यूनतम = 85 − 15 = 70।"
+  },
+  {
+    "id": 119,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the population standard deviation of the data set: [31, 25, 25, 31]",
+    "options": {
+      "A": "3",
+      "B": "2",
+      "C": "9",
+      "D": "4"
+    },
+    "answer": "A",
+    "explanation": "Mean = 28. Squared deviations are all 3² = 9. Variance = 9, so SD = √9 = 3.",
+    "question_hi": "डेटा सेट का समष्टि मानक विचलन ज्ञात करें: [31, 25, 25, 31]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = 28। विचलन के वर्ग सभी 3² = 9 हैं। प्रसरण = 9, इसलिए मानक विचलन = √9 = 3।"
+  },
+  {
+    "id": 120,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the arithmetic mean of the data set: [11, 12, 31, 13, 33]",
+    "options": {
+      "A": "18",
+      "B": "24",
+      "C": "22",
+      "D": "20"
+    },
+    "answer": "D",
+    "explanation": "Mean = (11 + 12 + 31 + 13 + 33) / 5 = 100 / 5 = 20.",
+    "question_hi": "डेटा सेट का समान्तर माध्य ज्ञात करें: [11, 12, 31, 13, 33]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = (11 + 12 + 31 + 13 + 33) / 5 = 100 / 5 = 20।"
+  },
+  {
+    "id": 121,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the median of the observations: [18, 56, 46, 47, 38, 34, 48]",
+    "options": {
+      "A": "41.0",
+      "B": "46",
+      "C": "47",
+      "D": "38"
+    },
+    "answer": "B",
+    "explanation": "Sorted data: [18, 34, 38, 46, 47, 48, 56]. The middle (4th) value is 46.",
+    "question_hi": "प्रेक्षणों की माध्यिका ज्ञात करें: [18, 56, 46, 47, 38, 34, 48]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "व्यवस्थित डेटा: [18, 34, 38, 46, 47, 48, 56]। मध्य (चौथा) मान 46 है।"
+  },
+  {
+    "id": 122,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the mode of the following numbers: [39, 39, 12, 42, 14, 39, 19]",
+    "options": {
+      "A": "14",
+      "B": "12",
+      "C": "19",
+      "D": "39"
+    },
+    "answer": "D",
+    "explanation": "The number 39 occurs 3 times, which is more frequent than any other value.",
+    "question_hi": "निम्नलिखित संख्याओं का बहुलक ज्ञात करें: [39, 39, 12, 42, 14, 39, 19]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "संख्या 39, 3 बार आती है, जो किसी भी अन्य मान की तुलना में अधिक बार है।"
+  },
+  {
+    "id": 123,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the range of the data set: [44, 17, 63, 83, 26, 80]",
+    "options": {
+      "A": "70",
+      "B": "63",
+      "C": "83",
+      "D": "66"
+    },
+    "answer": "D",
+    "explanation": "Range = Maximum − Minimum = 83 − 17 = 66.",
+    "question_hi": "डेटा सेट का परिसर ज्ञात करें: [44, 17, 63, 83, 26, 80]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "परिसर = अधिकतम − न्यूनतम = 83 − 17 = 66।"
+  },
+  {
+    "id": 124,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the population standard deviation of the data set: [31, 31, 19, 19]",
+    "options": {
+      "A": "6",
+      "B": "7",
+      "C": "36",
+      "D": "5"
+    },
+    "answer": "A",
+    "explanation": "Mean = 25. Squared deviations are all 6² = 36. Variance = 36, so SD = √36 = 6.",
+    "question_hi": "डेटा सेट का समष्टि मानक विचलन ज्ञात करें: [31, 31, 19, 19]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = 25। विचलन के वर्ग सभी 6² = 36 हैं। प्रसरण = 36, इसलिए मानक विचलन = √36 = 6।"
+  },
+  {
+    "id": 125,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the arithmetic mean of the data set: [30, 17, 46, 44, 18]",
+    "options": {
+      "A": "33",
+      "B": "35",
+      "C": "31",
+      "D": "29"
+    },
+    "answer": "C",
+    "explanation": "Mean = (30 + 17 + 46 + 44 + 18) / 5 = 155 / 5 = 31.",
+    "question_hi": "डेटा सेट का समान्तर माध्य ज्ञात करें: [30, 17, 46, 44, 18]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = (30 + 17 + 46 + 44 + 18) / 5 = 155 / 5 = 31।"
+  },
+  {
+    "id": 126,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the median of the observations: [42, 16, 26, 9, 12, 22, 14]",
+    "options": {
+      "A": "22",
+      "B": "14",
+      "C": "16",
+      "D": "20.1"
+    },
+    "answer": "C",
+    "explanation": "Sorted data: [9, 12, 14, 16, 22, 26, 42]. The middle (4th) value is 16.",
+    "question_hi": "प्रेक्षणों की माध्यिका (median) ज्ञात कीजिए: [42, 16, 26, 9, 12, 22, 14]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "क्रमबद्ध डेटा: [9, 12, 14, 16, 22, 26, 42]। मध्य (चौथा) मान 16 है।"
+  },
+  {
+    "id": 127,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the mode of the following numbers: [12, 27, 25, 20, 39, 27, 27]",
+    "options": {
+      "A": "20",
+      "B": "39",
+      "C": "27",
+      "D": "25"
+    },
+    "answer": "C",
+    "explanation": "The number 27 occurs 3 times, which is more frequent than any other value.",
+    "question_hi": "निम्नलिखित संख्याओं का बहुलक (mode) ज्ञात कीजिए: [12, 27, 25, 20, 39, 27, 27]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "संख्या 27, 3 बार आती है, जो किसी भी अन्य मान की तुलना में अधिक बार है।"
+  },
+  {
+    "id": 128,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the range of the data set: [5, 27, 16, 88, 80, 41]",
+    "options": {
+      "A": "83",
+      "B": "87",
+      "C": "80",
+      "D": "88"
+    },
+    "answer": "A",
+    "explanation": "Range = Maximum − Minimum = 88 − 5 = 83.",
+    "question_hi": "डेटा सेट का परिसर (range) ज्ञात कीजिए: [5, 27, 16, 88, 80, 41]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "परिसर = अधिकतम − न्यूनतम = 88 − 5 = 83।"
+  },
+  {
+    "id": 129,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the population standard deviation of the data set: [11, 17, 17, 11]",
+    "options": {
+      "A": "4",
+      "B": "3",
+      "C": "9",
+      "D": "2"
+    },
+    "answer": "B",
+    "explanation": "Mean = 14. Squared deviations are all 3² = 9. Variance = 9, so SD = √9 = 3.",
+    "question_hi": "डेटा सेट का समष्टि मानक विचलन (population standard deviation) ज्ञात कीजिए: [11, 17, 17, 11]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = 14। वर्ग विचलन सभी 3² = 9 हैं। प्रसरण = 9, इसलिए मानक विचलन (SD) = √9 = 3।"
+  },
+  {
+    "id": 130,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the arithmetic mean of the data set: [21, 49, 12, 48, 25]",
+    "options": {
+      "A": "33",
+      "B": "31",
+      "C": "29",
+      "D": "35"
+    },
+    "answer": "B",
+    "explanation": "Mean = (21 + 49 + 12 + 48 + 25) / 5 = 155 / 5 = 31.",
+    "question_hi": "डेटा सेट का समान्तर माध्य (arithmetic mean) ज्ञात कीजिए: [21, 49, 12, 48, 25]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = (21 + 49 + 12 + 48 + 25) / 5 = 155 / 5 = 31।"
+  },
+  {
+    "id": 131,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the median of the observations: [45, 57, 55, 24, 27, 31, 5]",
+    "options": {
+      "A": "34.9",
+      "B": "45",
+      "C": "31",
+      "D": "27"
+    },
+    "answer": "C",
+    "explanation": "Sorted data: [5, 24, 27, 31, 45, 55, 57]. The middle (4th) value is 31.",
+    "question_hi": "प्रेक्षणों की माध्यिका (median) ज्ञात कीजिए: [45, 57, 55, 24, 27, 31, 5]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "क्रमबद्ध डेटा: [5, 24, 27, 31, 45, 55, 57]। मध्य (चौथा) मान 31 है।"
+  },
+  {
+    "id": 132,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the mode of the following numbers: [34, 24, 26, 26, 26, 43, 16]",
+    "options": {
+      "A": "34",
+      "B": "16",
+      "C": "43",
+      "D": "26"
+    },
+    "answer": "D",
+    "explanation": "The number 26 occurs 3 times, which is more frequent than any other value.",
+    "question_hi": "निम्नलिखित संख्याओं का बहुलक (mode) ज्ञात कीजिए: [34, 24, 26, 26, 26, 43, 16]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "संख्या 26, 3 बार आती है, जो किसी भी अन्य मान की तुलना में अधिक बार है।"
+  },
+  {
+    "id": 133,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the range of the data set: [68, 27, 25, 90, 10, 11]",
+    "options": {
+      "A": "90",
+      "B": "80",
+      "C": "84",
+      "D": "77"
+    },
+    "answer": "B",
+    "explanation": "Range = Maximum − Minimum = 90 − 10 = 80.",
+    "question_hi": "डेटा सेट का परिसर (range) ज्ञात कीजिए: [68, 27, 25, 90, 10, 11]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "परिसर = अधिकतम − न्यूनतम = 90 − 10 = 80।"
+  },
+  {
+    "id": 134,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the population standard deviation of the data set: [19, 19, 27, 27]",
+    "options": {
+      "A": "16",
+      "B": "5",
+      "C": "3",
+      "D": "4"
+    },
+    "answer": "D",
+    "explanation": "Mean = 23. Squared deviations are all 4² = 16. Variance = 16, so SD = √16 = 4.",
+    "question_hi": "डेटा सेट का समष्टि मानक विचलन (population standard deviation) ज्ञात कीजिए: [19, 19, 27, 27]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = 23। वर्ग विचलन सभी 4² = 16 हैं। प्रसरण = 16, इसलिए मानक विचलन (SD) = √16 = 4।"
+  },
+  {
+    "id": 135,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the arithmetic mean of the data set: [44, 21, 20, 11, 44]",
+    "options": {
+      "A": "30",
+      "B": "26",
+      "C": "32",
+      "D": "28"
+    },
+    "answer": "D",
+    "explanation": "Mean = (44 + 21 + 20 + 11 + 44) / 5 = 140 / 5 = 28.",
+    "question_hi": "डेटा सेट का समान्तर माध्य (arithmetic mean) ज्ञात कीजिए: [44, 21, 20, 11, 44]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = (44 + 21 + 20 + 11 + 44) / 5 = 140 / 5 = 28।"
+  },
+  {
+    "id": 136,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the median of the observations: [51, 33, 42, 42, 25, 31, 17]",
+    "options": {
+      "A": "31",
+      "B": "34.4",
+      "C": "33",
+      "D": "42"
+    },
+    "answer": "C",
+    "explanation": "Sorted data: [17, 25, 31, 33, 42, 42, 51]. The middle (4th) value is 33.",
+    "question_hi": "प्रेक्षणों की माध्यिका (median) ज्ञात कीजिए: [51, 33, 42, 42, 25, 31, 17]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "क्रमबद्ध डेटा: [17, 25, 31, 33, 42, 42, 51]। मध्य (चौथा) मान 33 है।"
+  },
+  {
+    "id": 137,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the mode of the following numbers: [20, 16, 20, 26, 25, 20, 37]",
+    "options": {
+      "A": "16",
+      "B": "25",
+      "C": "20",
+      "D": "26"
+    },
+    "answer": "C",
+    "explanation": "The number 20 occurs 3 times, which is more frequent than any other value.",
+    "question_hi": "निम्नलिखित संख्याओं का बहुलक (mode) ज्ञात कीजिए: [20, 16, 20, 26, 25, 20, 37]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "संख्या 20, 3 बार आती है, जो किसी भी अन्य मान की तुलना में अधिक बार है।"
+  },
+  {
+    "id": 138,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the range of the data set: [23, 32, 83, 63, 27, 54]",
+    "options": {
+      "A": "83",
+      "B": "64",
+      "C": "60",
+      "D": "57"
+    },
+    "answer": "C",
+    "explanation": "Range = Maximum − Minimum = 83 − 23 = 60.",
+    "question_hi": "डेटा सेट का परिसर (range) ज्ञात कीजिए: [23, 32, 83, 63, 27, 54]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "परिसर = अधिकतम − न्यूनतम = 83 − 23 = 60।"
+  },
+  {
+    "id": 139,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the population standard deviation of the data set: [20, 12, 12, 20]",
+    "options": {
+      "A": "3",
+      "B": "5",
+      "C": "4",
+      "D": "16"
+    },
+    "answer": "C",
+    "explanation": "Mean = 16. Squared deviations are all 4² = 16. Variance = 16, so SD = √16 = 4.",
+    "question_hi": "डेटा सेट का समष्टि मानक विचलन (population standard deviation) ज्ञात कीजिए: [20, 12, 12, 20]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = 16। वर्ग विचलन सभी 4² = 16 हैं। प्रसरण = 16, इसलिए मानक विचलन (SD) = √16 = 4।"
+  },
+  {
+    "id": 140,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the arithmetic mean of the data set: [27, 18, 17, 39, 39]",
+    "options": {
+      "A": "26",
+      "B": "30",
+      "C": "28",
+      "D": "32"
+    },
+    "answer": "C",
+    "explanation": "Mean = (27 + 18 + 17 + 39 + 39) / 5 = 140 / 5 = 28.",
+    "question_hi": "डेटा सेट का समान्तर माध्य (arithmetic mean) ज्ञात कीजिए: [27, 18, 17, 39, 39]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = (27 + 18 + 17 + 39 + 39) / 5 = 140 / 5 = 28।"
+  },
+  {
+    "id": 141,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the median of the observations: [19, 23, 43, 15, 55, 55, 45]",
+    "options": {
+      "A": "36.4",
+      "B": "43",
+      "C": "45",
+      "D": "23"
+    },
+    "answer": "B",
+    "explanation": "Sorted data: [15, 19, 23, 43, 45, 55, 55]. The middle (4th) value is 43.",
+    "question_hi": "प्रेक्षणों की माध्यिका (median) ज्ञात कीजिए: [19, 23, 43, 15, 55, 55, 45]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "क्रमबद्ध डेटा: [15, 19, 23, 43, 45, 55, 55]। मध्य (चौथा) मान 43 है।"
+  },
+  {
+    "id": 142,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the mode of the following numbers: [24, 12, 12, 12, 42, 37, 44]",
+    "options": {
+      "A": "44",
+      "B": "42",
+      "C": "12",
+      "D": "37"
+    },
+    "answer": "C",
+    "explanation": "The number 12 occurs 3 times, which is more frequent than any other value.",
+    "question_hi": "निम्नलिखित संख्याओं का बहुलक (mode) ज्ञात कीजिए: [24, 12, 12, 12, 42, 37, 44]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "संख्या 12, 3 बार आती है, जो किसी भी अन्य मान की तुलना में अधिक बार है।"
+  },
+  {
+    "id": 143,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the range of the data set: [60, 79, 33, 80, 24, 78]",
+    "options": {
+      "A": "53",
+      "B": "80",
+      "C": "60",
+      "D": "56"
+    },
+    "answer": "D",
+    "explanation": "Range = Maximum − Minimum = 80 − 24 = 56.",
+    "question_hi": "डेटा सेट का परिसर (range) ज्ञात कीजिए: [60, 79, 33, 80, 24, 78]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "परिसर = अधिकतम − न्यूनतम = 80 − 24 = 56।"
+  },
+  {
+    "id": 144,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the population standard deviation of the data set: [16, 16, 6, 6]",
+    "options": {
+      "A": "25",
+      "B": "5",
+      "C": "6",
+      "D": "4"
+    },
+    "answer": "B",
+    "explanation": "Mean = 11. Squared deviations are all 5² = 25. Variance = 25, so SD = √25 = 5.",
+    "question_hi": "डेटा सेट का समष्टि मानक विचलन (population standard deviation) ज्ञात कीजिए: [16, 16, 6, 6]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = 11। वर्ग विचलन सभी 5² = 25 हैं। प्रसरण = 25, इसलिए मानक विचलन (SD) = √25 = 5।"
+  },
+  {
+    "id": 145,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the arithmetic mean of the data set: [38, 41, 25, 15, 46]",
+    "options": {
+      "A": "37",
+      "B": "35",
+      "C": "31",
+      "D": "33"
+    },
+    "answer": "D",
+    "explanation": "Mean = (38 + 41 + 25 + 15 + 46) / 5 = 165 / 5 = 33.",
+    "question_hi": "डेटा सेट का समान्तर माध्य (arithmetic mean) ज्ञात कीजिए: [38, 41, 25, 15, 46]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = (38 + 41 + 25 + 15 + 46) / 5 = 165 / 5 = 33।"
+  },
+  {
+    "id": 146,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the median of the observations: [18, 13, 27, 23, 20, 46, 10]",
+    "options": {
+      "A": "22.4",
+      "B": "23",
+      "C": "18",
+      "D": "20"
+    },
+    "answer": "D",
+    "explanation": "Sorted data: [10, 13, 18, 20, 23, 27, 46]. The middle (4th) value is 20.",
+    "question_hi": "प्रेक्षणों की माध्यिका (median) ज्ञात कीजिए: [18, 13, 27, 23, 20, 46, 10]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "क्रमबद्ध डेटा: [10, 13, 18, 20, 23, 27, 46]। मध्य (चौथा) मान 20 है।"
+  },
+  {
+    "id": 147,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the mode of the following numbers: [36, 11, 19, 15, 40, 15, 15]",
+    "options": {
+      "A": "15",
+      "B": "40",
+      "C": "11",
+      "D": "19"
+    },
+    "answer": "A",
+    "explanation": "The number 15 occurs 3 times, which is more frequent than any other value.",
+    "question_hi": "निम्नलिखित संख्याओं का बहुलक (mode) ज्ञात कीजिए: [36, 11, 19, 15, 40, 15, 15]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "संख्या 15, 3 बार आती है, जो किसी भी अन्य मान की तुलना में अधिक बार है।"
+  },
+  {
+    "id": 148,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the range of the data set: [72, 9, 42, 59, 39, 94]",
+    "options": {
+      "A": "94",
+      "B": "85",
+      "C": "82",
+      "D": "89"
+    },
+    "answer": "B",
+    "explanation": "Range = Maximum − Minimum = 94 − 9 = 85.",
+    "question_hi": "डेटा सेट का परिसर (range) ज्ञात कीजिए: [72, 9, 42, 59, 39, 94]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "परिसर = अधिकतम − न्यूनतम = 94 − 9 = 85।"
+  },
+  {
+    "id": 149,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the population standard deviation of the data set: [33, 25, 33, 25]",
+    "options": {
+      "A": "5",
+      "B": "16",
+      "C": "3",
+      "D": "4"
+    },
+    "answer": "D",
+    "explanation": "Mean = 29. Squared deviations are all 4² = 16. Variance = 16, so SD = √16 = 4.",
+    "question_hi": "डेटा सेट का समष्टि मानक विचलन (population standard deviation) ज्ञात कीजिए: [33, 25, 33, 25]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = 29। वर्ग विचलन सभी 4² = 16 हैं। प्रसरण = 16, इसलिए मानक विचलन (SD) = √16 = 4।"
+  },
+  {
+    "id": 150,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the arithmetic mean of the data set: [33, 39, 49, 12, 37]",
+    "options": {
+      "A": "36",
+      "B": "38",
+      "C": "34",
+      "D": "32"
+    },
+    "answer": "C",
+    "explanation": "Mean = (33 + 39 + 49 + 12 + 37) / 5 = 170 / 5 = 34.",
+    "question_hi": "डेटा सेट का समान्तर माध्य (arithmetic mean) ज्ञात कीजिए: [33, 39, 49, 12, 37]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = (33 + 39 + 49 + 12 + 37) / 5 = 170 / 5 = 34।"
+  },
+  {
+    "id": 151,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the median of the observations: [40, 50, 54, 18, 13, 26, 20]",
+    "options": {
+      "A": "31.6",
+      "B": "20",
+      "C": "40",
+      "D": "26"
+    },
+    "answer": "D",
+    "explanation": "Sorted data: [13, 18, 20, 26, 40, 50, 54]. The middle (4th) value is 26.",
+    "question_hi": "प्रेक्षणों की माध्यिका (Median) ज्ञात कीजिए: [40, 50, 54, 18, 13, 26, 20]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "आरोही क्रम में व्यवस्थित आँकड़े: [13, 18, 20, 26, 40, 50, 54]। मध्य (चौथा) मान 26 है।"
+  },
+  {
+    "id": 152,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the mode of the following numbers: [33, 30, 33, 32, 23, 24, 33]",
+    "options": {
+      "A": "33",
+      "B": "30",
+      "C": "23",
+      "D": "24"
+    },
+    "answer": "A",
+    "explanation": "The number 33 occurs 3 times, which is more frequent than any other value.",
+    "question_hi": "निम्नलिखित संख्याओं का बहुलक (Mode) ज्ञात कीजिए: [33, 30, 33, 32, 23, 24, 33]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "संख्या 33, 3 बार आती है, जो किसी भी अन्य मान की तुलना में अधिक बार है।"
+  },
+  {
+    "id": 153,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the range of the data set: [67, 69, 72, 20, 65, 73]",
+    "options": {
+      "A": "53",
+      "B": "73",
+      "C": "57",
+      "D": "50"
+    },
+    "answer": "A",
+    "explanation": "Range = Maximum − Minimum = 73 − 20 = 53.",
+    "question_hi": "आँकड़ा समुच्चय का परिसर (Range) ज्ञात कीजिए: [67, 69, 72, 20, 65, 73]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "परिसर = अधिकतम − न्यूनतम = 73 − 20 = 53।"
+  },
+  {
+    "id": 154,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the population standard deviation of the data set: [9, 15, 9, 15]",
+    "options": {
+      "A": "4",
+      "B": "9",
+      "C": "3",
+      "D": "2"
+    },
+    "answer": "C",
+    "explanation": "Mean = 12. Squared deviations are all 3² = 9. Variance = 9, so SD = √9 = 3.",
+    "question_hi": "आँकड़ा समुच्चय का समष्टि मानक विचलन (Population Standard Deviation) ज्ञात कीजिए: [9, 15, 9, 15]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = 12। विचलन के वर्ग सभी 3² = 9 हैं। प्रसरण (Variance) = 9, इसलिए मानक विचलन (SD) = √9 = 3।"
+  },
+  {
+    "id": 155,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the arithmetic mean of the data set: [14, 16, 20, 27, 18]",
+    "options": {
+      "A": "17",
+      "B": "19",
+      "C": "23",
+      "D": "21"
+    },
+    "answer": "B",
+    "explanation": "Mean = (14 + 16 + 20 + 27 + 18) / 5 = 95 / 5 = 19.",
+    "question_hi": "आँकड़ा समुच्चय का समान्तर माध्य (Arithmetic Mean) ज्ञात कीजिए: [14, 16, 20, 27, 18]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = (14 + 16 + 20 + 27 + 18) / 5 = 95 / 5 = 19।"
+  },
+  {
+    "id": 156,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the median of the observations: [60, 18, 38, 45, 6, 23, 31]",
+    "options": {
+      "A": "31",
+      "B": "38",
+      "C": "31.6",
+      "D": "23"
+    },
+    "answer": "A",
+    "explanation": "Sorted data: [6, 18, 23, 31, 38, 45, 60]. The middle (4th) value is 31.",
+    "question_hi": "प्रेक्षणों की माध्यिका (Median) ज्ञात कीजिए: [60, 18, 38, 45, 6, 23, 31]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "आरोही क्रम में व्यवस्थित आँकड़े: [6, 18, 23, 31, 38, 45, 60]। मध्य (चौथा) मान 31 है।"
+  },
+  {
+    "id": 157,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the mode of the following numbers: [29, 39, 11, 23, 23, 22, 23]",
+    "options": {
+      "A": "23",
+      "B": "29",
+      "C": "39",
+      "D": "11"
+    },
+    "answer": "A",
+    "explanation": "The number 23 occurs 3 times, which is more frequent than any other value.",
+    "question_hi": "निम्नलिखित संख्याओं का बहुलक (Mode) ज्ञात कीजिए: [29, 39, 11, 23, 23, 22, 23]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "संख्या 23, 3 बार आती है, जो किसी भी अन्य मान की तुलना में अधिक बार है।"
+  },
+  {
+    "id": 158,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the range of the data set: [63, 43, 77, 21, 44, 26]",
+    "options": {
+      "A": "77",
+      "B": "60",
+      "C": "56",
+      "D": "53"
+    },
+    "answer": "C",
+    "explanation": "Range = Maximum − Minimum = 77 − 21 = 56.",
+    "question_hi": "आँकड़ा समुच्चय का परिसर (Range) ज्ञात कीजिए: [63, 43, 77, 21, 44, 26]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "परिसर = अधिकतम − न्यूनतम = 77 − 21 = 56।"
+  },
+  {
+    "id": 159,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the population standard deviation of the data set: [25, 17, 25, 17]",
+    "options": {
+      "A": "3",
+      "B": "4",
+      "C": "16",
+      "D": "5"
+    },
+    "answer": "B",
+    "explanation": "Mean = 21. Squared deviations are all 4² = 16. Variance = 16, so SD = √16 = 4.",
+    "question_hi": "आँकड़ा समुच्चय का समष्टि मानक विचलन (Population Standard Deviation) ज्ञात कीजिए: [25, 17, 25, 17]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = 21। विचलन के वर्ग सभी 4² = 16 हैं। प्रसरण (Variance) = 16, इसलिए मानक विचलन (SD) = √16 = 4।"
+  },
+  {
+    "id": 160,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the arithmetic mean of the data set: [49, 20, 44, 28, 24]",
+    "options": {
+      "A": "37",
+      "B": "33",
+      "C": "31",
+      "D": "35"
+    },
+    "answer": "B",
+    "explanation": "Mean = (49 + 20 + 44 + 28 + 24) / 5 = 165 / 5 = 33.",
+    "question_hi": "आँकड़ा समुच्चय का समान्तर माध्य (Arithmetic Mean) ज्ञात कीजिए: [49, 20, 44, 28, 24]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = (49 + 20 + 44 + 28 + 24) / 5 = 165 / 5 = 33।"
+  },
+  {
+    "id": 161,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the median of the observations: [15, 20, 12, 7, 25, 41, 13]",
+    "options": {
+      "A": "15",
+      "B": "20",
+      "C": "13",
+      "D": "19.0"
+    },
+    "answer": "A",
+    "explanation": "Sorted data: [7, 12, 13, 15, 20, 25, 41]. The middle (4th) value is 15.",
+    "question_hi": "प्रेक्षणों की माध्यिका (Median) ज्ञात कीजिए: [15, 20, 12, 7, 25, 41, 13]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "आरोही क्रम में व्यवस्थित आँकड़े: [7, 12, 13, 15, 20, 25, 41]। मध्य (चौथा) मान 15 है।"
+  },
+  {
+    "id": 162,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the mode of the following numbers: [15, 12, 31, 33, 24, 15, 15]",
+    "options": {
+      "A": "12",
+      "B": "24",
+      "C": "31",
+      "D": "15"
+    },
+    "answer": "D",
+    "explanation": "The number 15 occurs 3 times, which is more frequent than any other value.",
+    "question_hi": "निम्नलिखित संख्याओं का बहुलक (Mode) ज्ञात कीजिए: [15, 12, 31, 33, 24, 15, 15]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "संख्या 15, 3 बार आती है, जो किसी भी अन्य मान की तुलना में अधिक बार है।"
+  },
+  {
+    "id": 163,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the range of the data set: [68, 23, 63, 45, 24, 5]",
+    "options": {
+      "A": "63",
+      "B": "67",
+      "C": "68",
+      "D": "60"
+    },
+    "answer": "A",
+    "explanation": "Range = Maximum − Minimum = 68 − 5 = 63.",
+    "question_hi": "आँकड़ा समुच्चय का परिसर (Range) ज्ञात कीजिए: [68, 23, 63, 45, 24, 5]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "परिसर = अधिकतम − न्यूनतम = 68 − 5 = 63।"
+  },
+  {
+    "id": 164,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the population standard deviation of the data set: [21, 29, 29, 21]",
+    "options": {
+      "A": "16",
+      "B": "4",
+      "C": "3",
+      "D": "5"
+    },
+    "answer": "B",
+    "explanation": "Mean = 25. Squared deviations are all 4² = 16. Variance = 16, so SD = √16 = 4.",
+    "question_hi": "आँकड़ा समुच्चय का समष्टि मानक विचलन (Population Standard Deviation) ज्ञात कीजिए: [21, 29, 29, 21]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = 25। विचलन के वर्ग सभी 4² = 16 हैं। प्रसरण (Variance) = 16, इसलिए मानक विचलन (SD) = √16 = 4।"
+  },
+  {
+    "id": 165,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the arithmetic mean of the data set: [40, 12, 18, 45, 20]",
+    "options": {
+      "A": "31",
+      "B": "29",
+      "C": "27",
+      "D": "25"
+    },
+    "answer": "C",
+    "explanation": "Mean = (40 + 12 + 18 + 45 + 20) / 5 = 135 / 5 = 27.",
+    "question_hi": "आँकड़ा समुच्चय का समान्तर माध्य (Arithmetic Mean) ज्ञात कीजिए: [40, 12, 18, 45, 20]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = (40 + 12 + 18 + 45 + 20) / 5 = 135 / 5 = 27।"
+  },
+  {
+    "id": 166,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the median of the observations: [44, 58, 19, 33, 27, 10, 25]",
+    "options": {
+      "A": "25",
+      "B": "30.9",
+      "C": "33",
+      "D": "27"
+    },
+    "answer": "D",
+    "explanation": "Sorted data: [10, 19, 25, 27, 33, 44, 58]. The middle (4th) value is 27.",
+    "question_hi": "प्रेक्षणों की माध्यिका (Median) ज्ञात कीजिए: [44, 58, 19, 33, 27, 10, 25]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "आरोही क्रम में व्यवस्थित आँकड़े: [10, 19, 25, 27, 33, 44, 58]। मध्य (चौथा) मान 27 है।"
+  },
+  {
+    "id": 167,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the mode of the following numbers: [28, 27, 28, 44, 24, 22, 28]",
+    "options": {
+      "A": "24",
+      "B": "44",
+      "C": "28",
+      "D": "27"
+    },
+    "answer": "C",
+    "explanation": "The number 28 occurs 3 times, which is more frequent than any other value.",
+    "question_hi": "निम्नलिखित संख्याओं का बहुलक (Mode) ज्ञात कीजिए: [28, 27, 28, 44, 24, 22, 28]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "संख्या 28, 3 बार आती है, जो किसी भी अन्य मान की तुलना में अधिक बार है।"
+  },
+  {
+    "id": 168,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the range of the data set: [45, 82, 70, 12, 90, 51]",
+    "options": {
+      "A": "75",
+      "B": "82",
+      "C": "78",
+      "D": "90"
+    },
+    "answer": "C",
+    "explanation": "Range = Maximum − Minimum = 90 − 12 = 78.",
+    "question_hi": "आँकड़ा समुच्चय का परिसर (Range) ज्ञात कीजिए: [45, 82, 70, 12, 90, 51]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "परिसर = अधिकतम − न्यूनतम = 90 − 12 = 78।"
+  },
+  {
+    "id": 169,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the population standard deviation of the data set: [26, 16, 16, 26]",
+    "options": {
+      "A": "5",
+      "B": "4",
+      "C": "25",
+      "D": "6"
+    },
+    "answer": "A",
+    "explanation": "Mean = 21. Squared deviations are all 5² = 25. Variance = 25, so SD = √25 = 5.",
+    "question_hi": "आँकड़ा समुच्चय का समष्टि मानक विचलन (Population Standard Deviation) ज्ञात कीजिए: [26, 16, 16, 26]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = 21। विचलन के वर्ग सभी 5² = 25 हैं। प्रसरण (Variance) = 25, इसलिए मानक विचलन (SD) = √25 = 5।"
+  },
+  {
+    "id": 170,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the arithmetic mean of the data set: [38, 45, 15, 23, 39]",
+    "options": {
+      "A": "32",
+      "B": "30",
+      "C": "34",
+      "D": "36"
+    },
+    "answer": "A",
+    "explanation": "Mean = (38 + 45 + 15 + 23 + 39) / 5 = 160 / 5 = 32.",
+    "question_hi": "आँकड़ा समुच्चय का समान्तर माध्य (Arithmetic Mean) ज्ञात कीजिए: [38, 45, 15, 23, 39]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = (38 + 45 + 15 + 23 + 39) / 5 = 160 / 5 = 32।"
+  },
+  {
+    "id": 171,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the median of the observations: [15, 56, 51, 32, 51, 31, 13]",
+    "options": {
+      "A": "31",
+      "B": "51",
+      "C": "35.6",
+      "D": "32"
+    },
+    "answer": "D",
+    "explanation": "Sorted data: [13, 15, 31, 32, 51, 51, 56]. The middle (4th) value is 32.",
+    "question_hi": "प्रेक्षणों की माध्यिका (Median) ज्ञात कीजिए: [15, 56, 51, 32, 51, 31, 13]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "आरोही क्रम में व्यवस्थित आँकड़े: [13, 15, 31, 32, 51, 51, 56]। मध्य (चौथा) मान 32 है।"
+  },
+  {
+    "id": 172,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the mode of the following numbers: [32, 19, 19, 14, 19, 41, 44]",
+    "options": {
+      "A": "44",
+      "B": "41",
+      "C": "19",
+      "D": "32"
+    },
+    "answer": "C",
+    "explanation": "The number 19 occurs 3 times, which is more frequent than any other value.",
+    "question_hi": "निम्नलिखित संख्याओं का बहुलक (Mode) ज्ञात कीजिए: [32, 19, 19, 14, 19, 41, 44]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "संख्या 19, 3 बार आती है, जो किसी भी अन्य मान की तुलना में अधिक बार है।"
+  },
+  {
+    "id": 173,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the range of the data set: [77, 22, 30, 28, 53, 42]",
+    "options": {
+      "A": "52",
+      "B": "59",
+      "C": "55",
+      "D": "77"
+    },
+    "answer": "C",
+    "explanation": "Range = Maximum − Minimum = 77 − 22 = 55.",
+    "question_hi": "आँकड़ा समुच्चय का परिसर (Range) ज्ञात कीजिए: [77, 22, 30, 28, 53, 42]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "परिसर = अधिकतम − न्यूनतम = 77 − 22 = 55।"
+  },
+  {
+    "id": 174,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the population standard deviation of the data set: [24, 24, 32, 32]",
+    "options": {
+      "A": "3",
+      "B": "5",
+      "C": "4",
+      "D": "16"
+    },
+    "answer": "C",
+    "explanation": "Mean = 28. Squared deviations are all 4² = 16. Variance = 16, so SD = √16 = 4.",
+    "question_hi": "आँकड़ा समुच्चय का समष्टि मानक विचलन (Population Standard Deviation) ज्ञात कीजिए: [24, 24, 32, 32]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = 28। विचलन के वर्ग सभी 4² = 16 हैं। प्रसरण (Variance) = 16, इसलिए मानक विचलन (SD) = √16 = 4।"
+  },
+  {
+    "id": 175,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the arithmetic mean of the data set: [19, 26, 29, 50, 51]",
+    "options": {
+      "A": "33",
+      "B": "37",
+      "C": "35",
+      "D": "39"
+    },
+    "answer": "C",
+    "explanation": "Mean = (19 + 26 + 29 + 50 + 51) / 5 = 175 / 5 = 35.",
+    "question_hi": "आँकड़ा समुच्चय का समान्तर माध्य (Arithmetic Mean) ज्ञात कीजिए: [19, 26, 29, 50, 51]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = (19 + 26 + 29 + 50 + 51) / 5 = 175 / 5 = 35।"
+  },
+  {
+    "id": 176,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the median of the observations: [31, 16, 36, 49, 46, 20, 6]",
+    "options": {
+      "A": "29.1",
+      "B": "36",
+      "C": "20",
+      "D": "31"
+    },
+    "answer": "D",
+    "explanation": "Sorted data: [6, 16, 20, 31, 36, 46, 49]. The middle (4th) value is 31.",
+    "question_hi": "दिए गए प्रेक्षणों की माध्यिका (median) ज्ञात कीजिए: [31, 16, 36, 49, 46, 20, 6]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "क्रमबद्ध डेटा: [6, 16, 20, 31, 36, 46, 49]। मध्य (चौथा) मान 31 है।"
+  },
+  {
+    "id": 177,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the mode of the following numbers: [12, 41, 12, 12, 34, 27, 38]",
+    "options": {
+      "A": "34",
+      "B": "38",
+      "C": "12",
+      "D": "41"
+    },
+    "answer": "C",
+    "explanation": "The number 12 occurs 3 times, which is more frequent than any other value.",
+    "question_hi": "निम्नलिखित संख्याओं का बहुलक (mode) ज्ञात कीजिए: [12, 41, 12, 12, 34, 27, 38]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "संख्या 12, 3 बार आती है, जो किसी भी अन्य मान की तुलना में अधिक बार है।"
+  },
+  {
+    "id": 178,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the range of the data set: [23, 45, 64, 93, 22, 50]",
+    "options": {
+      "A": "68",
+      "B": "93",
+      "C": "71",
+      "D": "75"
+    },
+    "answer": "C",
+    "explanation": "Range = Maximum − Minimum = 93 − 22 = 71.",
+    "question_hi": "डेटा सेट का परिसर (range) ज्ञात कीजिए: [23, 45, 64, 93, 22, 50]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "परिसर = अधिकतम − न्यूनतम = 93 − 22 = 71।"
+  },
+  {
+    "id": 179,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the population standard deviation of the data set: [26, 16, 16, 26]",
+    "options": {
+      "A": "25",
+      "B": "5",
+      "C": "4",
+      "D": "6"
+    },
+    "answer": "B",
+    "explanation": "Mean = 21. Squared deviations are all 5² = 25. Variance = 25, so SD = √25 = 5.",
+    "question_hi": "डेटा सेट का जनसंख्या मानक विचलन (population standard deviation) ज्ञात कीजिए: [26, 16, 16, 26]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = 21। विचलनों के वर्ग सभी 5² = 25 हैं। प्रसरण (Variance) = 25, अतः मानक विचलन (SD) = √25 = 5।"
+  },
+  {
+    "id": 180,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the arithmetic mean of the data set: [42, 22, 50, 21, 20]",
+    "options": {
+      "A": "31",
+      "B": "35",
+      "C": "29",
+      "D": "33"
+    },
+    "answer": "A",
+    "explanation": "Mean = (42 + 22 + 50 + 21 + 20) / 5 = 155 / 5 = 31.",
+    "question_hi": "डेटा सेट का समान्तर माध्य (arithmetic mean) ज्ञात कीजिए: [42, 22, 50, 21, 20]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = (42 + 22 + 50 + 21 + 20) / 5 = 155 / 5 = 31।"
+  },
+  {
+    "id": 181,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the median of the observations: [60, 25, 57, 59, 48, 56, 24]",
+    "options": {
+      "A": "56",
+      "B": "48",
+      "C": "47.0",
+      "D": "57"
+    },
+    "answer": "A",
+    "explanation": "Sorted data: [24, 25, 48, 56, 57, 59, 60]. The middle (4th) value is 56.",
+    "question_hi": "दिए गए प्रेक्षणों की माध्यिका ज्ञात कीजिए: [60, 25, 57, 59, 48, 56, 24]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "क्रमबद्ध डेटा: [24, 25, 48, 56, 57, 59, 60]। मध्य (चौथा) मान 56 है।"
+  },
+  {
+    "id": 182,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the mode of the following numbers: [13, 19, 13, 33, 10, 13, 20]",
+    "options": {
+      "A": "10",
+      "B": "20",
+      "C": "13",
+      "D": "33"
+    },
+    "answer": "C",
+    "explanation": "The number 13 occurs 3 times, which is more frequent than any other value.",
+    "question_hi": "निम्नलिखित संख्याओं का बहुलक ज्ञात कीजिए: [13, 19, 13, 33, 10, 13, 20]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "संख्या 13, 3 बार आती है, जो किसी भी अन्य मान की तुलना में अधिक बार है।"
+  },
+  {
+    "id": 183,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the range of the data set: [24, 69, 33, 29, 76, 83]",
+    "options": {
+      "A": "83",
+      "B": "56",
+      "C": "63",
+      "D": "59"
+    },
+    "answer": "D",
+    "explanation": "Range = Maximum − Minimum = 83 − 24 = 59.",
+    "question_hi": "डेटा सेट का परिसर ज्ञात कीजिए: [24, 69, 33, 29, 76, 83]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "परिसर = अधिकतम − न्यूनतम = 83 − 24 = 59।"
+  },
+  {
+    "id": 184,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the population standard deviation of the data set: [14, 14, 10, 10]",
+    "options": {
+      "A": "2",
+      "B": "1",
+      "C": "4",
+      "D": "3"
+    },
+    "answer": "A",
+    "explanation": "Mean = 12. Squared deviations are all 2² = 4. Variance = 4, so SD = √4 = 2.",
+    "question_hi": "डेटा सेट का जनसंख्या मानक विचलन ज्ञात कीजिए: [14, 14, 10, 10]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = 12। विचलनों के वर्ग सभी 2² = 4 हैं। प्रसरण = 4, अतः मानक विचलन (SD) = √4 = 2।"
+  },
+  {
+    "id": 185,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the arithmetic mean of the data set: [18, 38, 48, 43, 33]",
+    "options": {
+      "A": "36",
+      "B": "40",
+      "C": "34",
+      "D": "38"
+    },
+    "answer": "A",
+    "explanation": "Mean = (18 + 38 + 48 + 43 + 33) / 5 = 180 / 5 = 36.",
+    "question_hi": "डेटा सेट का समान्तर माध्य ज्ञात कीजिए: [18, 38, 48, 43, 33]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = (18 + 38 + 48 + 43 + 33) / 5 = 180 / 5 = 36।"
+  },
+  {
+    "id": 186,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the median of the observations: [6, 52, 57, 12, 19, 13, 59]",
+    "options": {
+      "A": "31.1",
+      "B": "19",
+      "C": "52",
+      "D": "13"
+    },
+    "answer": "B",
+    "explanation": "Sorted data: [6, 12, 13, 19, 52, 57, 59]. The middle (4th) value is 19.",
+    "question_hi": "दिए गए प्रेक्षणों की माध्यिका ज्ञात कीजिए: [6, 52, 57, 12, 19, 13, 59]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "क्रमबद्ध डेटा: [6, 12, 13, 19, 52, 57, 59]। मध्य (चौथा) मान 19 है।"
+  },
+  {
+    "id": 187,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the mode of the following numbers: [18, 19, 19, 24, 38, 19, 15]",
+    "options": {
+      "A": "18",
+      "B": "24",
+      "C": "15",
+      "D": "19"
+    },
+    "answer": "D",
+    "explanation": "The number 19 occurs 3 times, which is more frequent than any other value.",
+    "question_hi": "निम्नलिखित संख्याओं का बहुलक ज्ञात कीजिए: [18, 19, 19, 24, 38, 19, 15]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "संख्या 19, 3 बार आती है, जो किसी भी अन्य मान की तुलना में अधिक बार है।"
+  },
+  {
+    "id": 188,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the range of the data set: [9, 89, 70, 80, 12, 65]",
+    "options": {
+      "A": "77",
+      "B": "89",
+      "C": "84",
+      "D": "80"
+    },
+    "answer": "D",
+    "explanation": "Range = Maximum − Minimum = 89 − 9 = 80.",
+    "question_hi": "डेटा सेट का परिसर ज्ञात कीजिए: [9, 89, 70, 80, 12, 65]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "परिसर = अधिकतम − न्यूनतम = 89 − 9 = 80।"
+  },
+  {
+    "id": 189,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the population standard deviation of the data set: [8, 16, 16, 8]",
+    "options": {
+      "A": "3",
+      "B": "4",
+      "C": "5",
+      "D": "16"
+    },
+    "answer": "B",
+    "explanation": "Mean = 12. Squared deviations are all 4² = 16. Variance = 16, so SD = √16 = 4.",
+    "question_hi": "डेटा सेट का जनसंख्या मानक विचलन ज्ञात कीजिए: [8, 16, 16, 8]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = 12। विचलनों के वर्ग सभी 4² = 16 हैं। प्रसरण = 16, अतः मानक विचलन (SD) = √16 = 4।"
+  },
+  {
+    "id": 190,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the arithmetic mean of the data set: [21, 32, 11, 15, 21]",
+    "options": {
+      "A": "20",
+      "B": "22",
+      "C": "24",
+      "D": "18"
+    },
+    "answer": "A",
+    "explanation": "Mean = (21 + 32 + 11 + 15 + 21) / 5 = 100 / 5 = 20.",
+    "question_hi": "डेटा सेट का समान्तर माध्य ज्ञात कीजिए: [21, 32, 11, 15, 21]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = (21 + 32 + 11 + 15 + 21) / 5 = 100 / 5 = 20।"
+  },
+  {
+    "id": 191,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the median of the observations: [27, 15, 59, 37, 54, 51, 44]",
+    "options": {
+      "A": "41.0",
+      "B": "44",
+      "C": "51",
+      "D": "37"
+    },
+    "answer": "B",
+    "explanation": "Sorted data: [15, 27, 37, 44, 51, 54, 59]. The middle (4th) value is 44.",
+    "question_hi": "दिए गए प्रेक्षणों की माध्यिका ज्ञात कीजिए: [27, 15, 59, 37, 54, 51, 44]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "क्रमबद्ध डेटा: [15, 27, 37, 44, 51, 54, 59]। मध्य (चौथा) मान 44 है।"
+  },
+  {
+    "id": 192,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the mode of the following numbers: [24, 10, 23, 13, 44, 13, 13]",
+    "options": {
+      "A": "13",
+      "B": "24",
+      "C": "44",
+      "D": "10"
+    },
+    "answer": "A",
+    "explanation": "The number 13 occurs 3 times, which is more frequent than any other value.",
+    "question_hi": "निम्नलिखित संख्याओं का बहुलक ज्ञात कीजिए: [24, 10, 23, 13, 44, 13, 13]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "संख्या 13, 3 बार आती है, जो किसी भी अन्य मान की तुलना में अधिक बार है।"
+  },
+  {
+    "id": 193,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the range of the data set: [51, 94, 80, 28, 61, 91]",
+    "options": {
+      "A": "63",
+      "B": "70",
+      "C": "94",
+      "D": "66"
+    },
+    "answer": "D",
+    "explanation": "Range = Maximum − Minimum = 94 − 28 = 66.",
+    "question_hi": "डेटा सेट का परिसर ज्ञात कीजिए: [51, 94, 80, 28, 61, 91]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "परिसर = अधिकतम − न्यूनतम = 94 − 28 = 66।"
+  },
+  {
+    "id": 194,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the population standard deviation of the data set: [27, 17, 27, 17]",
+    "options": {
+      "A": "6",
+      "B": "25",
+      "C": "5",
+      "D": "4"
+    },
+    "answer": "C",
+    "explanation": "Mean = 22. Squared deviations are all 5² = 25. Variance = 25, so SD = √25 = 5.",
+    "question_hi": "डेटा सेट का जनसंख्या मानक विचलन ज्ञात कीजिए: [27, 17, 27, 17]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = 22। विचलनों के वर्ग सभी 5² = 25 हैं। प्रसरण = 25, अतः मानक विचलन (SD) = √25 = 5।"
+  },
+  {
+    "id": 195,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the arithmetic mean of the data set: [17, 39, 17, 43, 19]",
+    "options": {
+      "A": "27",
+      "B": "25",
+      "C": "29",
+      "D": "31"
+    },
+    "answer": "A",
+    "explanation": "Mean = (17 + 39 + 17 + 43 + 19) / 5 = 135 / 5 = 27.",
+    "question_hi": "डेटा सेट का समान्तर माध्य ज्ञात कीजिए: [17, 39, 17, 43, 19]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = (17 + 39 + 17 + 43 + 19) / 5 = 135 / 5 = 27।"
+  },
+  {
+    "id": 196,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the median of the observations: [40, 51, 7, 10, 25, 36, 12]",
+    "options": {
+      "A": "25",
+      "B": "36",
+      "C": "12",
+      "D": "25.9"
+    },
+    "answer": "A",
+    "explanation": "Sorted data: [7, 10, 12, 25, 36, 40, 51]. The middle (4th) value is 25.",
+    "question_hi": "दिए गए प्रेक्षणों की माध्यिका ज्ञात कीजिए: [40, 51, 7, 10, 25, 36, 12]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "क्रमबद्ध डेटा: [7, 10, 12, 25, 36, 40, 51]। मध्य (चौथा) मान 25 है।"
+  },
+  {
+    "id": 197,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the mode of the following numbers: [24, 37, 39, 29, 29, 30, 29]",
+    "options": {
+      "A": "39",
+      "B": "24",
+      "C": "29",
+      "D": "30"
+    },
+    "answer": "C",
+    "explanation": "The number 29 occurs 3 times, which is more frequent than any other value.",
+    "question_hi": "निम्नलिखित संख्याओं का बहुलक ज्ञात कीजिए: [24, 37, 39, 29, 29, 30, 29]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "संख्या 29, 3 बार आती है, जो किसी भी अन्य मान की तुलना में अधिक बार है।"
+  },
+  {
+    "id": 198,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the range of the data set: [91, 18, 55, 61, 71, 89]",
+    "options": {
+      "A": "77",
+      "B": "70",
+      "C": "91",
+      "D": "73"
+    },
+    "answer": "D",
+    "explanation": "Range = Maximum − Minimum = 91 − 18 = 73.",
+    "question_hi": "डेटा सेट का परिसर ज्ञात कीजिए: [91, 18, 55, 61, 71, 89]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "परिसर = अधिकतम − न्यूनतम = 91 − 18 = 73।"
+  },
+  {
+    "id": 199,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the population standard deviation of the data set: [17, 27, 27, 17]",
+    "options": {
+      "A": "6",
+      "B": "4",
+      "C": "25",
+      "D": "5"
+    },
+    "answer": "D",
+    "explanation": "Mean = 22. Squared deviations are all 5² = 25. Variance = 25, so SD = √25 = 5.",
+    "question_hi": "डेटा सेट का जनसंख्या मानक विचलन ज्ञात कीजिए: [17, 27, 27, 17]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = 22। विचलनों के वर्ग सभी 5² = 25 हैं। प्रसरण = 25, अतः मानक विचलन (SD) = √25 = 5।"
+  },
+  {
+    "id": 200,
+    "section": "Quantitative Aptitude",
+    "topic": "Statistics (Mean, Median, Mode, Range, SD)",
+    "question": "Find the arithmetic mean of the data set: [31, 22, 48, 35, 19]",
+    "options": {
+      "A": "31",
+      "B": "29",
+      "C": "35",
+      "D": "33"
+    },
+    "answer": "A",
+    "explanation": "Mean = (31 + 22 + 48 + 35 + 19) / 5 = 155 / 5 = 31.",
+    "question_hi": "डेटा सेट का समान्तर माध्य ज्ञात कीजिए: [31, 22, 48, 35, 19]",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "माध्य = (31 + 22 + 48 + 35 + 19) / 5 = 155 / 5 = 31।"
+  }
+]

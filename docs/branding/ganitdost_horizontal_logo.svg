@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 140" width="460" height="140">
+  <g transform="translate(10, 10) scale(0.6)">
+    <path d="M 152 68 A 62 62 0 1 0 158 118 L 122 118" fill="none" stroke="#1769D2" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 152 68 A 62 62 0 0 0 42 82" fill="none" stroke="#071B3A" stroke-width="18" stroke-linecap="round"/>
+    <polygon points="100,18 142,34 100,50 58,34" fill="#071B3A"/>
+    <rect x="80" y="42" width="40" height="10" rx="4" fill="#1769D2"/>
+    <line x1="138" y1="36" x2="138" y2="56" stroke="#FF922B" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="138" cy="58" r="4" fill="#FF922B"/>
+    <circle cx="80" cy="84" r="13" fill="#FF922B"/>
+    <path d="M 60 116 C 60 101, 100 101, 100 116 Z" fill="#1769D2"/>
+    <circle cx="120" cy="84" r="13" fill="#071B3A"/>
+    <path d="M 100 116 C 100 101, 140 101, 140 116 Z" fill="#FF922B"/>
+    <path d="M 54 114 Q 77 106 100 118 Q 123 106 146 114 L 146 146 Q 123 138 100 150 Q 77 138 54 146 Z" fill="#FFFFFF" stroke="#071B3A" stroke-width="5" stroke-linejoin="round"/>
+    <line x1="100" y1="118" x2="100" y2="150" stroke="#1769D2" stroke-width="4"/>
+  </g>
+  <text x="150" y="86" font-family="sans-serif" font-size="48" font-weight="800">
+    <tspan fill="#071B3A">Ganit</tspan><tspan fill="#FF922B">Dost</tspan>
+  </text>
+</svg>

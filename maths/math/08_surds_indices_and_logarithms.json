@@ -1,0 +1,4002 @@
+[
+  {
+    "id": 1,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_2(8) + log_2(8)",
+    "options": {
+      "A": "7",
+      "B": "9",
+      "C": "6",
+      "D": "0"
+    },
+    "answer": "C",
+    "explanation": "log_2(8) = 3 and log_2(8) = 3. Their sum is 3 + 3 = 6.",
+    "question_hi": "मान ज्ञात करें: log_2(8) + log_2(8)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_2(8) = 3 और log_2(8) = 3 है। उनका योग 3 + 3 = 6 है।"
+  },
+  {
+    "id": 2,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√27 + √15)(√27 − √15)",
+    "options": {
+      "A": "14",
+      "B": "10",
+      "C": "12",
+      "D": "42"
+    },
+    "answer": "C",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√27)² − (√15)² = 27 − 15 = 12.",
+    "question_hi": "सरल कीजिए: (√27 + √15)(√27 − √15)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "(x + y)(x − y) = x² − y² का उपयोग करने पर: (√27)² − (√15)² = 27 − 15 = 12।"
+  },
+  {
+    "id": 3,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (5^3 × 5^4) ÷ 5^4 = 5^k, find the value of k.",
+    "options": {
+      "A": "11",
+      "B": "2",
+      "C": "3",
+      "D": "4"
+    },
+    "answer": "C",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 3 + 4 − 4 = 3.",
+    "question_hi": "यदि (5^3 × 5^4) ÷ 5^4 = 5^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 3 + 4 − 4 = 3।"
+  },
+  {
+    "id": 4,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_10(100) + log_10(100)",
+    "options": {
+      "A": "5",
+      "B": "0",
+      "C": "4",
+      "D": "5.5"
+    },
+    "answer": "C",
+    "explanation": "log_10(100) = 2 and log_10(100) = 2. Their sum is 2 + 2 = 4.",
+    "question_hi": "मान ज्ञात करें: log_10(100) + log_10(100)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_10(100) = 2 और log_10(100) = 2 है। उनका योग 2 + 2 = 4 है।"
+  },
+  {
+    "id": 5,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√20 + √12)(√20 − √12)",
+    "options": {
+      "A": "32",
+      "B": "6",
+      "C": "10",
+      "D": "8"
+    },
+    "answer": "D",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√20)² − (√12)² = 20 − 12 = 8.",
+    "question_hi": "सरल कीजिए: (√20 + √12)(√20 − √12)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "(x + y)(x − y) = x² − y² का उपयोग करने पर: (√20)² − (√12)² = 20 − 12 = 8।"
+  },
+  {
+    "id": 6,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (2^4 × 2^4) ÷ 2^5 = 2^k, find the value of k.",
+    "options": {
+      "A": "3",
+      "B": "13",
+      "C": "2",
+      "D": "4"
+    },
+    "answer": "A",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 4 + 4 − 5 = 3.",
+    "question_hi": "यदि (2^4 × 2^4) ÷ 2^5 = 2^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 4 + 4 − 5 = 3।"
+  },
+  {
+    "id": 7,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_3(81) + log_3(3)",
+    "options": {
+      "A": "5",
+      "B": "6",
+      "C": "4",
+      "D": "3"
+    },
+    "answer": "A",
+    "explanation": "log_3(81) = 4 and log_3(3) = 1. Their sum is 4 + 1 = 5.",
+    "question_hi": "मान ज्ञात करें: log_3(81) + log_3(3)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_3(81) = 4 और log_3(3) = 1 है। उनका योग 4 + 1 = 5 है।"
+  },
+  {
+    "id": 8,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√18 + √2)(√18 − √2)",
+    "options": {
+      "A": "14",
+      "B": "18",
+      "C": "20",
+      "D": "16"
+    },
+    "answer": "D",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√18)² − (√2)² = 18 − 2 = 16.",
+    "question_hi": "सरल कीजिए: (√18 + √2)(√18 − √2)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "(x + y)(x − y) = x² − y² का उपयोग करने पर: (√18)² − (√2)² = 18 − 2 = 16।"
+  },
+  {
+    "id": 9,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (7^5 × 7^2) ÷ 7^6 = 7^k, find the value of k.",
+    "options": {
+      "A": "1",
+      "B": "0",
+      "C": "2",
+      "D": "13"
+    },
+    "answer": "A",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 5 + 2 − 6 = 1.",
+    "question_hi": "यदि (7^5 × 7^2) ÷ 7^6 = 7^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 5 + 2 − 6 = 1।"
+  },
+  {
+    "id": 10,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_2(16) + log_2(2)",
+    "options": {
+      "A": "4",
+      "B": "3",
+      "C": "6",
+      "D": "5"
+    },
+    "answer": "D",
+    "explanation": "log_2(16) = 4 and log_2(2) = 1. Their sum is 4 + 1 = 5.",
+    "question_hi": "मान ज्ञात करें: log_2(16) + log_2(2)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_2(16) = 4 और log_2(2) = 1 है। उनका योग 4 + 1 = 5 है।"
+  },
+  {
+    "id": 11,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√27 + √10)(√27 − √10)",
+    "options": {
+      "A": "15",
+      "B": "37",
+      "C": "17",
+      "D": "19"
+    },
+    "answer": "C",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√27)² − (√10)² = 27 − 10 = 17.",
+    "question_hi": "सरल कीजिए: (√27 + √10)(√27 − √10)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "(x + y)(x − y) = x² − y² का उपयोग करने पर: (√27)² − (√10)² = 27 − 10 = 17।"
+  },
+  {
+    "id": 12,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (3^5 × 3^2) ÷ 3^5 = 3^k, find the value of k.",
+    "options": {
+      "A": "3",
+      "B": "12",
+      "C": "1",
+      "D": "2"
+    },
+    "answer": "D",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 5 + 2 − 5 = 2.",
+    "question_hi": "यदि (3^5 × 3^2) ÷ 3^5 = 3^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 5 + 2 − 5 = 2।"
+  },
+  {
+    "id": 13,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_10(100) + log_10(10)",
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4"
+    },
+    "answer": "C",
+    "explanation": "log_10(100) = 2 and log_10(10) = 1. Their sum is 2 + 1 = 3.",
+    "question_hi": "मान ज्ञात करें: log_10(100) + log_10(10)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_10(100) = 2 और log_10(10) = 1 है। उनका योग 2 + 1 = 3 है।"
+  },
+  {
+    "id": 14,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√11 + √6)(√11 − √6)",
+    "options": {
+      "A": "7",
+      "B": "17",
+      "C": "3",
+      "D": "5"
+    },
+    "answer": "D",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√11)² − (√6)² = 11 − 6 = 5.",
+    "question_hi": "सरल कीजिए: (√11 + √6)(√11 − √6)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "(x + y)(x − y) = x² − y² का उपयोग करने पर: (√11)² − (√6)² = 11 − 6 = 5।"
+  },
+  {
+    "id": 15,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (7^9 × 7^2) ÷ 7^10 = 7^k, find the value of k.",
+    "options": {
+      "A": "21",
+      "B": "1",
+      "C": "2",
+      "D": "0"
+    },
+    "answer": "B",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 9 + 2 − 10 = 1.",
+    "question_hi": "यदि (7^9 × 7^2) ÷ 7^10 = 7^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 9 + 2 − 10 = 1।"
+  },
+  {
+    "id": 16,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_2(8) + log_2(2)",
+    "options": {
+      "A": "3",
+      "B": "5",
+      "C": "4",
+      "D": "2"
+    },
+    "answer": "C",
+    "explanation": "log_2(8) = 3 and log_2(2) = 1. Their sum is 3 + 1 = 4.",
+    "question_hi": "मान ज्ञात करें: log_2(8) + log_2(2)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_2(8) = 3 और log_2(2) = 1 है। उनका योग 3 + 1 = 4 है।"
+  },
+  {
+    "id": 17,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√20 + √10)(√20 − √10)",
+    "options": {
+      "A": "8",
+      "B": "30",
+      "C": "12",
+      "D": "10"
+    },
+    "answer": "D",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√20)² − (√10)² = 20 − 10 = 10.",
+    "question_hi": "सरल कीजिए: (√20 + √10)(√20 − √10)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "(x + y)(x − y) = x² − y² का उपयोग करने पर: (√20)² − (√10)² = 20 − 10 = 10।"
+  },
+  {
+    "id": 18,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (2^8 × 2^5) ÷ 2^10 = 2^k, find the value of k.",
+    "options": {
+      "A": "4",
+      "B": "2",
+      "C": "23",
+      "D": "3"
+    },
+    "answer": "D",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 8 + 5 − 10 = 3.",
+    "question_hi": "यदि (2^8 × 2^5) ÷ 2^10 = 2^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 8 + 5 − 10 = 3।"
+  },
+  {
+    "id": 19,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_2(8) + log_2(4)",
+    "options": {
+      "A": "6",
+      "B": "1",
+      "C": "6.5",
+      "D": "5"
+    },
+    "answer": "D",
+    "explanation": "log_2(8) = 3 and log_2(4) = 2. Their sum is 3 + 2 = 5.",
+    "question_hi": "मान ज्ञात करें: log_2(8) + log_2(4)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_2(8) = 3 और log_2(4) = 2 है। उनका योग 3 + 2 = 5 है।"
+  },
+  {
+    "id": 20,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√31 + √14)(√31 − √14)",
+    "options": {
+      "A": "15",
+      "B": "19",
+      "C": "45",
+      "D": "17"
+    },
+    "answer": "D",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√31)² − (√14)² = 31 − 14 = 17.",
+    "question_hi": "सरल कीजिए: (√31 + √14)(√31 − √14)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "(x + y)(x − y) = x² − y² का उपयोग करने पर: (√31)² − (√14)² = 31 − 14 = 17।"
+  },
+  {
+    "id": 21,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (2^3 × 2^7) ÷ 2^1 = 2^k, find the value of k.",
+    "options": {
+      "A": "11",
+      "B": "8",
+      "C": "10",
+      "D": "9"
+    },
+    "answer": "D",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 3 + 7 − 1 = 9.",
+    "question_hi": "यदि (2^3 × 2^7) ÷ 2^1 = 2^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 3 + 7 − 1 = 9।"
+  },
+  {
+    "id": 22,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_10(100) + log_10(1000)",
+    "options": {
+      "A": "6",
+      "B": "1",
+      "C": "5",
+      "D": "6.5"
+    },
+    "answer": "C",
+    "explanation": "log_10(100) = 2 and log_10(1000) = 3. Their sum is 2 + 3 = 5.",
+    "question_hi": "मान ज्ञात करें: log_10(100) + log_10(1000)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_10(100) = 2 और log_10(1000) = 3 है। उनका योग 2 + 3 = 5 है।"
+  },
+  {
+    "id": 23,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√24 + √9)(√24 − √9)",
+    "options": {
+      "A": "17",
+      "B": "15",
+      "C": "33",
+      "D": "13"
+    },
+    "answer": "B",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√24)² − (√9)² = 24 − 9 = 15.",
+    "question_hi": "सरल कीजिए: (√24 + √9)(√24 − √9)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "(x + y)(x − y) = x² − y² का उपयोग करने पर: (√24)² − (√9)² = 24 − 9 = 15।"
+  },
+  {
+    "id": 24,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (5^8 × 5^7) ÷ 5^13 = 5^k, find the value of k.",
+    "options": {
+      "A": "28",
+      "B": "1",
+      "C": "3",
+      "D": "2"
+    },
+    "answer": "D",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 8 + 7 − 13 = 2.",
+    "question_hi": "यदि (5^8 × 5^7) ÷ 5^13 = 5^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 8 + 7 − 13 = 2।"
+  },
+  {
+    "id": 25,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_3(9) + log_3(3)",
+    "options": {
+      "A": "4",
+      "B": "2",
+      "C": "1",
+      "D": "3"
+    },
+    "answer": "D",
+    "explanation": "log_3(9) = 2 and log_3(3) = 1. Their sum is 2 + 1 = 3.",
+    "question_hi": "मान ज्ञात करें: log_3(9) + log_3(3)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_3(9) = 2 और log_3(3) = 1 है। उनका योग 2 + 1 = 3 है।"
+  },
+  {
+    "id": 26,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√20 + √11)(√20 − √11)",
+    "options": {
+      "A": "9",
+      "B": "7",
+      "C": "11",
+      "D": "31"
+    },
+    "answer": "A",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√20)² − (√11)² = 20 − 11 = 9.",
+    "question_hi": "सरल कीजिए: (√20 + √11)(√20 − √11)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "(x + y)(x − y) = x² − y² का उपयोग करने पर: (√20)² − (√11)² = 20 − 11 = 9।"
+  },
+  {
+    "id": 27,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (5^6 × 5^5) ÷ 5^10 = 5^k, find the value of k.",
+    "options": {
+      "A": "2",
+      "B": "0",
+      "C": "1",
+      "D": "21"
+    },
+    "answer": "C",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 6 + 5 − 10 = 1.",
+    "question_hi": "यदि (5^6 × 5^5) ÷ 5^10 = 5^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 6 + 5 − 10 = 1।"
+  },
+  {
+    "id": 28,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_3(9) + log_3(3)",
+    "options": {
+      "A": "3",
+      "B": "1",
+      "C": "2",
+      "D": "4"
+    },
+    "answer": "A",
+    "explanation": "log_3(9) = 2 and log_3(3) = 1. Their sum is 2 + 1 = 3.",
+    "question_hi": "मान ज्ञात करें: log_3(9) + log_3(3)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_3(9) = 2 और log_3(3) = 1 है। उनका योग 2 + 1 = 3 है।"
+  },
+  {
+    "id": 29,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√24 + √10)(√24 − √10)",
+    "options": {
+      "A": "34",
+      "B": "14",
+      "C": "12",
+      "D": "16"
+    },
+    "answer": "B",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√24)² − (√10)² = 24 − 10 = 14.",
+    "question_hi": "सरल कीजिए: (√24 + √10)(√24 − √10)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "(x + y)(x − y) = x² − y² का उपयोग करने पर: (√24)² − (√10)² = 24 − 10 = 14।"
+  },
+  {
+    "id": 30,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (3^6 × 3^4) ÷ 3^6 = 3^k, find the value of k.",
+    "options": {
+      "A": "16",
+      "B": "4",
+      "C": "5",
+      "D": "3"
+    },
+    "answer": "B",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 6 + 4 − 6 = 4.",
+    "question_hi": "यदि (3^6 × 3^4) ÷ 3^6 = 3^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 6 + 4 − 6 = 4।"
+  },
+  {
+    "id": 31,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_3(9) + log_3(3)",
+    "options": {
+      "A": "2",
+      "B": "1",
+      "C": "4",
+      "D": "3"
+    },
+    "answer": "D",
+    "explanation": "log_3(9) = 2 and log_3(3) = 1. Their sum is 2 + 1 = 3.",
+    "question_hi": "मान ज्ञात करें: log_3(9) + log_3(3)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_3(9) = 2 और log_3(3) = 1 है। उनका योग 2 + 1 = 3 है।"
+  },
+  {
+    "id": 32,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√14 + √5)(√14 − √5)",
+    "options": {
+      "A": "11",
+      "B": "7",
+      "C": "9",
+      "D": "19"
+    },
+    "answer": "C",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√14)² − (√5)² = 14 − 5 = 9.",
+    "question_hi": "सरल कीजिए: (√14 + √5)(√14 − √5)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "(x + y)(x − y) = x² − y² का उपयोग करने पर: (√14)² − (√5)² = 14 − 5 = 9।"
+  },
+  {
+    "id": 33,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (3^8 × 3^5) ÷ 3^12 = 3^k, find the value of k.",
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "0",
+      "D": "25"
+    },
+    "answer": "A",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 8 + 5 − 12 = 1.",
+    "question_hi": "यदि (3^8 × 3^5) ÷ 3^12 = 3^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 8 + 5 − 12 = 1।"
+  },
+  {
+    "id": 34,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_5(625) + log_5(25)",
+    "options": {
+      "A": "2",
+      "B": "6",
+      "C": "7",
+      "D": "8"
+    },
+    "answer": "B",
+    "explanation": "log_5(625) = 4 and log_5(25) = 2. Their sum is 4 + 2 = 6.",
+    "question_hi": "मान ज्ञात करें: log_5(625) + log_5(25)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_5(625) = 4 और log_5(25) = 2 है। उनका योग 4 + 2 = 6 है।"
+  },
+  {
+    "id": 35,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√20 + √3)(√20 − √3)",
+    "options": {
+      "A": "19",
+      "B": "15",
+      "C": "23",
+      "D": "17"
+    },
+    "answer": "D",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√20)² − (√3)² = 20 − 3 = 17.",
+    "question_hi": "सरल कीजिए: (√20 + √3)(√20 − √3)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "(x + y)(x − y) = x² − y² का उपयोग करने पर: (√20)² − (√3)² = 20 − 3 = 17।"
+  },
+  {
+    "id": 36,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (2^8 × 2^3) ÷ 2^4 = 2^k, find the value of k.",
+    "options": {
+      "A": "8",
+      "B": "7",
+      "C": "6",
+      "D": "15"
+    },
+    "answer": "B",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 8 + 3 − 4 = 7.",
+    "question_hi": "यदि (2^8 × 2^3) ÷ 2^4 = 2^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 8 + 3 − 4 = 7।"
+  },
+  {
+    "id": 37,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_3(27) + log_3(27)",
+    "options": {
+      "A": "6",
+      "B": "7",
+      "C": "9",
+      "D": "0"
+    },
+    "answer": "A",
+    "explanation": "log_3(27) = 3 and log_3(27) = 3. Their sum is 3 + 3 = 6.",
+    "question_hi": "मान ज्ञात करें: log_3(27) + log_3(27)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_3(27) = 3 और log_3(27) = 3 है। उनका योग 3 + 3 = 6 है।"
+  },
+  {
+    "id": 38,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√20 + √5)(√20 − √5)",
+    "options": {
+      "A": "17",
+      "B": "13",
+      "C": "15",
+      "D": "25"
+    },
+    "answer": "C",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√20)² − (√5)² = 20 − 5 = 15.",
+    "question_hi": "सरल कीजिए: (√20 + √5)(√20 − √5)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "(x + y)(x − y) = x² − y² का उपयोग करने पर: (√20)² − (√5)² = 20 − 5 = 15।"
+  },
+  {
+    "id": 39,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (2^3 × 2^4) ÷ 2^1 = 2^k, find the value of k.",
+    "options": {
+      "A": "5",
+      "B": "7",
+      "C": "8",
+      "D": "6"
+    },
+    "answer": "D",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 3 + 4 − 1 = 6.",
+    "question_hi": "यदि (2^3 × 2^4) ÷ 2^1 = 2^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 3 + 4 − 1 = 6।"
+  },
+  {
+    "id": 40,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_10(100) + log_10(1000)",
+    "options": {
+      "A": "6",
+      "B": "6.5",
+      "C": "5",
+      "D": "1"
+    },
+    "answer": "C",
+    "explanation": "log_10(100) = 2 and log_10(1000) = 3. Their sum is 2 + 3 = 5.",
+    "question_hi": "मान ज्ञात करें: log_10(100) + log_10(1000)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_10(100) = 2 और log_10(1000) = 3 है। उनका योग 2 + 3 = 5 है।"
+  },
+  {
+    "id": 41,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√14 + √5)(√14 − √5)",
+    "options": {
+      "A": "19",
+      "B": "7",
+      "C": "9",
+      "D": "11"
+    },
+    "answer": "C",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√14)² − (√5)² = 14 − 5 = 9.",
+    "question_hi": "सरल कीजिए: (√14 + √5)(√14 − √5)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "(x + y)(x − y) = x² − y² का उपयोग करने पर: (√14)² − (√5)² = 14 − 5 = 9।"
+  },
+  {
+    "id": 42,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (5^8 × 5^3) ÷ 5^6 = 5^k, find the value of k.",
+    "options": {
+      "A": "17",
+      "B": "4",
+      "C": "5",
+      "D": "6"
+    },
+    "answer": "C",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 8 + 3 − 6 = 5.",
+    "question_hi": "यदि (5^8 × 5^3) ÷ 5^6 = 5^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 8 + 3 − 6 = 5।"
+  },
+  {
+    "id": 43,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_2(4) + log_2(4)",
+    "options": {
+      "A": "5",
+      "B": "0",
+      "C": "5.5",
+      "D": "4"
+    },
+    "answer": "D",
+    "explanation": "log_2(4) = 2 and log_2(4) = 2. Their sum is 2 + 2 = 4.",
+    "question_hi": "मान निकालें: log_2(4) + log_2(4)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_2(4) = 2 और log_2(4) = 2। इनका योग 2 + 2 = 4 है।"
+  },
+  {
+    "id": 44,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√14 + √8)(√14 − √8)",
+    "options": {
+      "A": "4",
+      "B": "22",
+      "C": "6",
+      "D": "8"
+    },
+    "answer": "C",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√14)² − (√8)² = 14 − 8 = 6.",
+    "question_hi": "सरल कीजिए: (√14 + √8)(√14 − √8)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "(x + y)(x − y) = x² − y² का उपयोग करने पर: (√14)² − (√8)² = 14 − 8 = 6।"
+  },
+  {
+    "id": 45,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (7^4 × 7^4) ÷ 7^7 = 7^k, find the value of k.",
+    "options": {
+      "A": "2",
+      "B": "1",
+      "C": "15",
+      "D": "0"
+    },
+    "answer": "B",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 4 + 4 − 7 = 1.",
+    "question_hi": "यदि (7^4 × 7^4) ÷ 7^7 = 7^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 4 + 4 − 7 = 1।"
+  },
+  {
+    "id": 46,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_10(10000) + log_10(10)",
+    "options": {
+      "A": "6",
+      "B": "3",
+      "C": "4",
+      "D": "5"
+    },
+    "answer": "D",
+    "explanation": "log_10(10000) = 4 and log_10(10) = 1. Their sum is 4 + 1 = 5.",
+    "question_hi": "मान निकालें: log_10(10000) + log_10(10)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_10(10000) = 4 और log_10(10) = 1। इनका योग 4 + 1 = 5 है।"
+  },
+  {
+    "id": 47,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√23 + √14)(√23 − √14)",
+    "options": {
+      "A": "9",
+      "B": "7",
+      "C": "11",
+      "D": "37"
+    },
+    "answer": "A",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√23)² − (√14)² = 23 − 14 = 9.",
+    "question_hi": "सरल कीजिए: (√23 + √14)(√23 − √14)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "(x + y)(x − y) = x² − y² का उपयोग करने पर: (√23)² − (√14)² = 23 − 14 = 9।"
+  },
+  {
+    "id": 48,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (5^5 × 5^6) ÷ 5^7 = 5^k, find the value of k.",
+    "options": {
+      "A": "18",
+      "B": "3",
+      "C": "4",
+      "D": "5"
+    },
+    "answer": "C",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 5 + 6 − 7 = 4.",
+    "question_hi": "यदि (5^5 × 5^6) ÷ 5^7 = 5^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 5 + 6 − 7 = 4।"
+  },
+  {
+    "id": 49,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_5(25) + log_5(25)",
+    "options": {
+      "A": "0",
+      "B": "5.5",
+      "C": "4",
+      "D": "5"
+    },
+    "answer": "C",
+    "explanation": "log_5(25) = 2 and log_5(25) = 2. Their sum is 2 + 2 = 4.",
+    "question_hi": "मान निकालें: log_5(25) + log_5(25)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_5(25) = 2 और log_5(25) = 2। इनका योग 2 + 2 = 4 है।"
+  },
+  {
+    "id": 50,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√22 + √15)(√22 − √15)",
+    "options": {
+      "A": "37",
+      "B": "9",
+      "C": "7",
+      "D": "5"
+    },
+    "answer": "C",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√22)² − (√15)² = 22 − 15 = 7.",
+    "question_hi": "सरल कीजिए: (√22 + √15)(√22 − √15)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "(x + y)(x − y) = x² − y² का उपयोग करने पर: (√22)² − (√15)² = 22 − 15 = 7।"
+  },
+  {
+    "id": 51,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (7^9 × 7^7) ÷ 7^10 = 7^k, find the value of k.",
+    "options": {
+      "A": "5",
+      "B": "7",
+      "C": "26",
+      "D": "6"
+    },
+    "answer": "D",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 9 + 7 − 10 = 6.",
+    "question_hi": "यदि (7^9 × 7^7) ÷ 7^10 = 7^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 9 + 7 − 10 = 6।"
+  },
+  {
+    "id": 52,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_5(125) + log_5(125)",
+    "options": {
+      "A": "0",
+      "B": "7",
+      "C": "6",
+      "D": "9"
+    },
+    "answer": "C",
+    "explanation": "log_5(125) = 3 and log_5(125) = 3. Their sum is 3 + 3 = 6.",
+    "question_hi": "मान निकालें: log_5(125) + log_5(125)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_5(125) = 3 और log_5(125) = 3। इनका योग 3 + 3 = 6 है।"
+  },
+  {
+    "id": 53,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√27 + √13)(√27 − √13)",
+    "options": {
+      "A": "14",
+      "B": "40",
+      "C": "16",
+      "D": "12"
+    },
+    "answer": "A",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√27)² − (√13)² = 27 − 13 = 14.",
+    "question_hi": "सरल कीजिए: (√27 + √13)(√27 − √13)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "(x + y)(x − y) = x² − y² का उपयोग करने पर: (√27)² − (√13)² = 27 − 13 = 14।"
+  },
+  {
+    "id": 54,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (7^5 × 7^6) ÷ 7^7 = 7^k, find the value of k.",
+    "options": {
+      "A": "5",
+      "B": "3",
+      "C": "18",
+      "D": "4"
+    },
+    "answer": "D",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 5 + 6 − 7 = 4.",
+    "question_hi": "यदि (7^5 × 7^6) ÷ 7^7 = 7^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 5 + 6 − 7 = 4।"
+  },
+  {
+    "id": 55,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_3(27) + log_3(3)",
+    "options": {
+      "A": "2",
+      "B": "5",
+      "C": "4",
+      "D": "3"
+    },
+    "answer": "C",
+    "explanation": "log_3(27) = 3 and log_3(3) = 1. Their sum is 3 + 1 = 4.",
+    "question_hi": "मान निकालें: log_3(27) + log_3(3)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_3(27) = 3 और log_3(3) = 1। इनका योग 3 + 1 = 4 है।"
+  },
+  {
+    "id": 56,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√23 + √8)(√23 − √8)",
+    "options": {
+      "A": "15",
+      "B": "17",
+      "C": "13",
+      "D": "31"
+    },
+    "answer": "A",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√23)² − (√8)² = 23 − 8 = 15.",
+    "question_hi": "सरल कीजिए: (√23 + √8)(√23 − √8)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "(x + y)(x − y) = x² − y² का उपयोग करने पर: (√23)² − (√8)² = 23 − 8 = 15।"
+  },
+  {
+    "id": 57,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (2^4 × 2^2) ÷ 2^3 = 2^k, find the value of k.",
+    "options": {
+      "A": "3",
+      "B": "4",
+      "C": "2",
+      "D": "9"
+    },
+    "answer": "A",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 4 + 2 − 3 = 3.",
+    "question_hi": "यदि (2^4 × 2^2) ÷ 2^3 = 2^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 4 + 2 − 3 = 3।"
+  },
+  {
+    "id": 58,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_3(81) + log_3(3)",
+    "options": {
+      "A": "5",
+      "B": "6",
+      "C": "3",
+      "D": "4"
+    },
+    "answer": "A",
+    "explanation": "log_3(81) = 4 and log_3(3) = 1. Their sum is 4 + 1 = 5.",
+    "question_hi": "मान निकालें: log_3(81) + log_3(3)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_3(81) = 4 और log_3(3) = 1। इनका योग 4 + 1 = 5 है।"
+  },
+  {
+    "id": 59,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√25 + √8)(√25 − √8)",
+    "options": {
+      "A": "17",
+      "B": "19",
+      "C": "33",
+      "D": "15"
+    },
+    "answer": "A",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√25)² − (√8)² = 25 − 8 = 17.",
+    "question_hi": "सरल कीजिए: (√25 + √8)(√25 − √8)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "(x + y)(x − y) = x² − y² का उपयोग करने पर: (√25)² − (√8)² = 25 − 8 = 17।"
+  },
+  {
+    "id": 60,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (5^9 × 5^5) ÷ 5^6 = 5^k, find the value of k.",
+    "options": {
+      "A": "20",
+      "B": "8",
+      "C": "9",
+      "D": "7"
+    },
+    "answer": "B",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 9 + 5 − 6 = 8.",
+    "question_hi": "यदि (5^9 × 5^5) ÷ 5^6 = 5^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 9 + 5 − 6 = 8।"
+  },
+  {
+    "id": 61,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_3(27) + log_3(3)",
+    "options": {
+      "A": "5",
+      "B": "4",
+      "C": "3",
+      "D": "2"
+    },
+    "answer": "B",
+    "explanation": "log_3(27) = 3 and log_3(3) = 1. Their sum is 3 + 1 = 4.",
+    "question_hi": "मान निकालें: log_3(27) + log_3(3)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_3(27) = 3 और log_3(3) = 1। इनका योग 3 + 1 = 4 है।"
+  },
+  {
+    "id": 62,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√12 + √7)(√12 − √7)",
+    "options": {
+      "A": "19",
+      "B": "5",
+      "C": "3",
+      "D": "7"
+    },
+    "answer": "B",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√12)² − (√7)² = 12 − 7 = 5.",
+    "question_hi": "सरल कीजिए: (√12 + √7)(√12 − √7)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "(x + y)(x − y) = x² − y² का उपयोग करने पर: (√12)² − (√7)² = 12 − 7 = 5।"
+  },
+  {
+    "id": 63,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (5^4 × 5^2) ÷ 5^1 = 5^k, find the value of k.",
+    "options": {
+      "A": "4",
+      "B": "7",
+      "C": "6",
+      "D": "5"
+    },
+    "answer": "D",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 4 + 2 − 1 = 5.",
+    "question_hi": "यदि (5^4 × 5^2) ÷ 5^1 = 5^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 4 + 2 − 1 = 5।"
+  },
+  {
+    "id": 64,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_3(27) + log_3(3)",
+    "options": {
+      "A": "4",
+      "B": "3",
+      "C": "5",
+      "D": "2"
+    },
+    "answer": "A",
+    "explanation": "log_3(27) = 3 and log_3(3) = 1. Their sum is 3 + 1 = 4.",
+    "question_hi": "मान निकालें: log_3(27) + log_3(3)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_3(27) = 3 और log_3(3) = 1। इनका योग 3 + 1 = 4 है।"
+  },
+  {
+    "id": 65,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√24 + √13)(√24 − √13)",
+    "options": {
+      "A": "9",
+      "B": "11",
+      "C": "13",
+      "D": "37"
+    },
+    "answer": "B",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√24)² − (√13)² = 24 − 13 = 11.",
+    "question_hi": "सरल कीजिए: (√24 + √13)(√24 − √13)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "(x + y)(x − y) = x² − y² का उपयोग करने पर: (√24)² − (√13)² = 24 − 13 = 11।"
+  },
+  {
+    "id": 66,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (5^3 × 5^4) ÷ 5^3 = 5^k, find the value of k.",
+    "options": {
+      "A": "4",
+      "B": "10",
+      "C": "5",
+      "D": "3"
+    },
+    "answer": "A",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 3 + 4 − 3 = 4.",
+    "question_hi": "यदि (5^3 × 5^4) ÷ 5^3 = 5^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 3 + 4 − 3 = 4।"
+  },
+  {
+    "id": 67,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_2(8) + log_2(8)",
+    "options": {
+      "A": "0",
+      "B": "6",
+      "C": "9",
+      "D": "7"
+    },
+    "answer": "B",
+    "explanation": "log_2(8) = 3 and log_2(8) = 3. Their sum is 3 + 3 = 6.",
+    "question_hi": "मान निकालें: log_2(8) + log_2(8)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_2(8) = 3 और log_2(8) = 3। इनका योग 3 + 3 = 6 है।"
+  },
+  {
+    "id": 68,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√14 + √5)(√14 − √5)",
+    "options": {
+      "A": "11",
+      "B": "19",
+      "C": "9",
+      "D": "7"
+    },
+    "answer": "C",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√14)² − (√5)² = 14 − 5 = 9.",
+    "question_hi": "सरल कीजिए: (√14 + √5)(√14 − √5)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "(x + y)(x − y) = x² − y² का उपयोग करने पर: (√14)² − (√5)² = 14 − 5 = 9।"
+  },
+  {
+    "id": 69,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (7^5 × 7^2) ÷ 7^3 = 7^k, find the value of k.",
+    "options": {
+      "A": "4",
+      "B": "3",
+      "C": "10",
+      "D": "5"
+    },
+    "answer": "A",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 5 + 2 − 3 = 4.",
+    "question_hi": "यदि (7^5 × 7^2) ÷ 7^3 = 7^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 5 + 2 − 3 = 4।"
+  },
+  {
+    "id": 70,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_3(27) + log_3(9)",
+    "options": {
+      "A": "1",
+      "B": "6.5",
+      "C": "6",
+      "D": "5"
+    },
+    "answer": "D",
+    "explanation": "log_3(27) = 3 and log_3(9) = 2. Their sum is 3 + 2 = 5.",
+    "question_hi": "मान निकालें: log_3(27) + log_3(9)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_3(27) = 3 और log_3(9) = 2। इनका योग 3 + 2 = 5 है।"
+  },
+  {
+    "id": 71,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√18 + √11)(√18 − √11)",
+    "options": {
+      "A": "29",
+      "B": "7",
+      "C": "5",
+      "D": "9"
+    },
+    "answer": "B",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√18)² − (√11)² = 18 − 11 = 7.",
+    "question_hi": "सरल कीजिए: (√18 + √11)(√18 − √11)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "(x + y)(x − y) = x² − y² का उपयोग करने पर: (√18)² − (√11)² = 18 − 11 = 7।"
+  },
+  {
+    "id": 72,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (7^9 × 7^7) ÷ 7^14 = 7^k, find the value of k.",
+    "options": {
+      "A": "30",
+      "B": "2",
+      "C": "3",
+      "D": "1"
+    },
+    "answer": "B",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 9 + 7 − 14 = 2.",
+    "question_hi": "यदि (7^9 × 7^7) ÷ 7^14 = 7^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 9 + 7 − 14 = 2।"
+  },
+  {
+    "id": 73,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_10(1000) + log_10(1000)",
+    "options": {
+      "A": "6",
+      "B": "7",
+      "C": "0",
+      "D": "9"
+    },
+    "answer": "A",
+    "explanation": "log_10(1000) = 3 and log_10(1000) = 3. Their sum is 3 + 3 = 6.",
+    "question_hi": "मान निकालें: log_10(1000) + log_10(1000)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_10(1000) = 3 और log_10(1000) = 3। इनका योग 3 + 3 = 6 है।"
+  },
+  {
+    "id": 74,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√10 + √7)(√10 − √7)",
+    "options": {
+      "A": "17",
+      "B": "5",
+      "C": "1",
+      "D": "3"
+    },
+    "answer": "D",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√10)² − (√7)² = 10 − 7 = 3.",
+    "question_hi": "सरल कीजिए: (√10 + √7)(√10 − √7)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "(x + y)(x − y) = x² − y² का उपयोग करने पर: (√10)² − (√7)² = 10 − 7 = 3।"
+  },
+  {
+    "id": 75,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (5^7 × 5^7) ÷ 5^13 = 5^k, find the value of k.",
+    "options": {
+      "A": "0",
+      "B": "1",
+      "C": "2",
+      "D": "27"
+    },
+    "answer": "B",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 7 + 7 − 13 = 1.",
+    "question_hi": "यदि (5^7 × 5^7) ÷ 5^13 = 5^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 7 + 7 − 13 = 1।"
+  },
+  {
+    "id": 76,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_10(100) + log_10(1000)",
+    "options": {
+      "A": "1",
+      "B": "6",
+      "C": "5",
+      "D": "6.5"
+    },
+    "answer": "C",
+    "explanation": "log_10(100) = 2 and log_10(1000) = 3. Their sum is 2 + 3 = 5.",
+    "question_hi": "मान निकालें: log_10(100) + log_10(1000)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_10(100) = 2 और log_10(1000) = 3। इनका योग 2 + 3 = 5 है।"
+  },
+  {
+    "id": 77,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√16 + √3)(√16 − √3)",
+    "options": {
+      "A": "13",
+      "B": "19",
+      "C": "15",
+      "D": "11"
+    },
+    "answer": "A",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√16)² − (√3)² = 16 − 3 = 13.",
+    "question_hi": "सरल कीजिए: (√16 + √3)(√16 − √3)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "(x + y)(x − y) = x² − y² का उपयोग करने पर: (√16)² − (√3)² = 16 − 3 = 13।"
+  },
+  {
+    "id": 78,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (2^4 × 2^2) ÷ 2^5 = 2^k, find the value of k.",
+    "options": {
+      "A": "0",
+      "B": "11",
+      "C": "1",
+      "D": "2"
+    },
+    "answer": "C",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 4 + 2 − 5 = 1.",
+    "question_hi": "यदि (2^4 × 2^2) ÷ 2^5 = 2^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 4 + 2 − 5 = 1।"
+  },
+  {
+    "id": 79,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_2(4) + log_2(2)",
+    "options": {
+      "A": "2",
+      "B": "1",
+      "C": "4",
+      "D": "3"
+    },
+    "answer": "D",
+    "explanation": "log_2(4) = 2 and log_2(2) = 1. Their sum is 2 + 1 = 3.",
+    "question_hi": "मान निकालें: log_2(4) + log_2(2)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_2(4) = 2 और log_2(2) = 1। इनका योग 2 + 1 = 3 है।"
+  },
+  {
+    "id": 80,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√15 + √5)(√15 − √5)",
+    "options": {
+      "A": "20",
+      "B": "10",
+      "C": "8",
+      "D": "12"
+    },
+    "answer": "B",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√15)² − (√5)² = 15 − 5 = 10.",
+    "question_hi": "सरल कीजिए: (√15 + √5)(√15 − √5)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "(x + y)(x − y) = x² − y² का उपयोग करने पर: (√15)² − (√5)² = 15 − 5 = 10।"
+  },
+  {
+    "id": 81,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (7^3 × 7^4) ÷ 7^5 = 7^k, find the value of k.",
+    "options": {
+      "A": "1",
+      "B": "3",
+      "C": "12",
+      "D": "2"
+    },
+    "answer": "D",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 3 + 4 − 5 = 2.",
+    "question_hi": "यदि (7^3 × 7^4) ÷ 7^5 = 7^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सूत्र a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 3 + 4 − 5 = 2."
+  },
+  {
+    "id": 82,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_10(1000) + log_10(10)",
+    "options": {
+      "A": "2",
+      "B": "5",
+      "C": "3",
+      "D": "4"
+    },
+    "answer": "D",
+    "explanation": "log_10(1000) = 3 and log_10(10) = 1. Their sum is 3 + 1 = 4.",
+    "question_hi": "मान ज्ञात कीजिए: log_10(1000) + log_10(10)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_10(1000) = 3 और log_10(10) = 1. इनका योग 3 + 1 = 4 है।"
+  },
+  {
+    "id": 83,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√14 + √9)(√14 − √9)",
+    "options": {
+      "A": "23",
+      "B": "7",
+      "C": "5",
+      "D": "3"
+    },
+    "answer": "C",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√14)² − (√9)² = 14 − 9 = 5.",
+    "question_hi": "सरल कीजिए: (√14 + √9)(√14 − √9)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सूत्र (x + y)(x − y) = x² − y² का उपयोग करने पर: (√14)² − (√9)² = 14 − 9 = 5."
+  },
+  {
+    "id": 84,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (3^5 × 3^5) ÷ 3^8 = 3^k, find the value of k.",
+    "options": {
+      "A": "2",
+      "B": "18",
+      "C": "1",
+      "D": "3"
+    },
+    "answer": "A",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 5 + 5 − 8 = 2.",
+    "question_hi": "यदि (3^5 × 3^5) ÷ 3^8 = 3^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सूत्र a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 5 + 5 − 8 = 2."
+  },
+  {
+    "id": 85,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_3(81) + log_3(27)",
+    "options": {
+      "A": "1",
+      "B": "7",
+      "C": "8",
+      "D": "12"
+    },
+    "answer": "B",
+    "explanation": "log_3(81) = 4 and log_3(27) = 3. Their sum is 4 + 3 = 7.",
+    "question_hi": "मान ज्ञात कीजिए: log_3(81) + log_3(27)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_3(81) = 4 और log_3(27) = 3. इनका योग 4 + 3 = 7 है।"
+  },
+  {
+    "id": 86,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√9 + √2)(√9 − √2)",
+    "options": {
+      "A": "9",
+      "B": "11",
+      "C": "7",
+      "D": "5"
+    },
+    "answer": "C",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√9)² − (√2)² = 9 − 2 = 7.",
+    "question_hi": "सरल कीजिए: (√9 + √2)(√9 − √2)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सूत्र (x + y)(x − y) = x² − y² का उपयोग करने पर: (√9)² − (√2)² = 9 − 2 = 7."
+  },
+  {
+    "id": 87,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (3^7 × 3^4) ÷ 3^10 = 3^k, find the value of k.",
+    "options": {
+      "A": "1",
+      "B": "0",
+      "C": "2",
+      "D": "21"
+    },
+    "answer": "A",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 7 + 4 − 10 = 1.",
+    "question_hi": "यदि (3^7 × 3^4) ÷ 3^10 = 3^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सूत्र a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 7 + 4 − 10 = 1."
+  },
+  {
+    "id": 88,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_2(16) + log_2(2)",
+    "options": {
+      "A": "5",
+      "B": "6",
+      "C": "4",
+      "D": "3"
+    },
+    "answer": "A",
+    "explanation": "log_2(16) = 4 and log_2(2) = 1. Their sum is 4 + 1 = 5.",
+    "question_hi": "मान ज्ञात कीजिए: log_2(16) + log_2(2)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_2(16) = 4 और log_2(2) = 1. इनका योग 4 + 1 = 5 है।"
+  },
+  {
+    "id": 89,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√19 + √7)(√19 − √7)",
+    "options": {
+      "A": "26",
+      "B": "12",
+      "C": "14",
+      "D": "10"
+    },
+    "answer": "B",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√19)² − (√7)² = 19 − 7 = 12.",
+    "question_hi": "सरल कीजिए: (√19 + √7)(√19 − √7)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सूत्र (x + y)(x − y) = x² − y² का उपयोग करने पर: (√19)² − (√7)² = 19 − 7 = 12."
+  },
+  {
+    "id": 90,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (7^4 × 7^3) ÷ 7^5 = 7^k, find the value of k.",
+    "options": {
+      "A": "2",
+      "B": "1",
+      "C": "3",
+      "D": "12"
+    },
+    "answer": "A",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 4 + 3 − 5 = 2.",
+    "question_hi": "यदि (7^4 × 7^3) ÷ 7^5 = 7^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सूत्र a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 4 + 3 − 5 = 2."
+  },
+  {
+    "id": 91,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_3(81) + log_3(27)",
+    "options": {
+      "A": "1",
+      "B": "12",
+      "C": "8",
+      "D": "7"
+    },
+    "answer": "D",
+    "explanation": "log_3(81) = 4 and log_3(27) = 3. Their sum is 4 + 3 = 7.",
+    "question_hi": "मान ज्ञात कीजिए: log_3(81) + log_3(27)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_3(81) = 4 और log_3(27) = 3. इनका योग 4 + 3 = 7 है।"
+  },
+  {
+    "id": 92,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√13 + √5)(√13 − √5)",
+    "options": {
+      "A": "8",
+      "B": "18",
+      "C": "6",
+      "D": "10"
+    },
+    "answer": "A",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√13)² − (√5)² = 13 − 5 = 8.",
+    "question_hi": "सरल कीजिए: (√13 + √5)(√13 − √5)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सूत्र (x + y)(x − y) = x² − y² का उपयोग करने पर: (√13)² − (√5)² = 13 − 5 = 8."
+  },
+  {
+    "id": 93,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (2^8 × 2^7) ÷ 2^12 = 2^k, find the value of k.",
+    "options": {
+      "A": "3",
+      "B": "2",
+      "C": "27",
+      "D": "4"
+    },
+    "answer": "A",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 8 + 7 − 12 = 3.",
+    "question_hi": "यदि (2^8 × 2^7) ÷ 2^12 = 2^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सूत्र a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 8 + 7 − 12 = 3."
+  },
+  {
+    "id": 94,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_2(8) + log_2(2)",
+    "options": {
+      "A": "3",
+      "B": "5",
+      "C": "2",
+      "D": "4"
+    },
+    "answer": "D",
+    "explanation": "log_2(8) = 3 and log_2(2) = 1. Their sum is 3 + 1 = 4.",
+    "question_hi": "मान ज्ञात कीजिए: log_2(8) + log_2(2)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_2(8) = 3 और log_2(2) = 1. इनका योग 3 + 1 = 4 है।"
+  },
+  {
+    "id": 95,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√25 + √8)(√25 − √8)",
+    "options": {
+      "A": "19",
+      "B": "17",
+      "C": "15",
+      "D": "33"
+    },
+    "answer": "B",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√25)² − (√8)² = 25 − 8 = 17.",
+    "question_hi": "सरल कीजिए: (√25 + √8)(√25 − √8)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सूत्र (x + y)(x − y) = x² − y² का उपयोग करने पर: (√25)² − (√8)² = 25 − 8 = 17."
+  },
+  {
+    "id": 96,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (2^6 × 2^2) ÷ 2^1 = 2^k, find the value of k.",
+    "options": {
+      "A": "7",
+      "B": "6",
+      "C": "8",
+      "D": "9"
+    },
+    "answer": "A",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 6 + 2 − 1 = 7.",
+    "question_hi": "यदि (2^6 × 2^2) ÷ 2^1 = 2^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सूत्र a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 6 + 2 − 1 = 7."
+  },
+  {
+    "id": 97,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_10(100) + log_10(100)",
+    "options": {
+      "A": "0",
+      "B": "5",
+      "C": "5.5",
+      "D": "4"
+    },
+    "answer": "D",
+    "explanation": "log_10(100) = 2 and log_10(100) = 2. Their sum is 2 + 2 = 4.",
+    "question_hi": "मान ज्ञात कीजिए: log_10(100) + log_10(100)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_10(100) = 2 और log_10(100) = 2. इनका योग 2 + 2 = 4 है।"
+  },
+  {
+    "id": 98,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√10 + √3)(√10 − √3)",
+    "options": {
+      "A": "7",
+      "B": "13",
+      "C": "5",
+      "D": "9"
+    },
+    "answer": "A",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√10)² − (√3)² = 10 − 3 = 7.",
+    "question_hi": "सरल कीजिए: (√10 + √3)(√10 − √3)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सूत्र (x + y)(x − y) = x² − y² का उपयोग करने पर: (√10)² − (√3)² = 10 − 3 = 7."
+  },
+  {
+    "id": 99,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (7^6 × 7^2) ÷ 7^1 = 7^k, find the value of k.",
+    "options": {
+      "A": "7",
+      "B": "9",
+      "C": "6",
+      "D": "8"
+    },
+    "answer": "A",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 6 + 2 − 1 = 7.",
+    "question_hi": "यदि (7^6 × 7^2) ÷ 7^1 = 7^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सूत्र a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 6 + 2 − 1 = 7."
+  },
+  {
+    "id": 100,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_3(27) + log_3(9)",
+    "options": {
+      "A": "6.5",
+      "B": "1",
+      "C": "5",
+      "D": "6"
+    },
+    "answer": "C",
+    "explanation": "log_3(27) = 3 and log_3(9) = 2. Their sum is 3 + 2 = 5.",
+    "question_hi": "मान ज्ञात कीजिए: log_3(27) + log_3(9)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_3(27) = 3 और log_3(9) = 2. इनका योग 3 + 2 = 5 है।"
+  },
+  {
+    "id": 101,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√17 + √11)(√17 − √11)",
+    "options": {
+      "A": "8",
+      "B": "6",
+      "C": "4",
+      "D": "28"
+    },
+    "answer": "B",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√17)² − (√11)² = 17 − 11 = 6.",
+    "question_hi": "सरल कीजिए: (√17 + √11)(√17 − √11)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सूत्र (x + y)(x − y) = x² − y² का उपयोग करने पर: (√17)² − (√11)² = 17 − 11 = 6."
+  },
+  {
+    "id": 102,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (7^4 × 7^2) ÷ 7^1 = 7^k, find the value of k.",
+    "options": {
+      "A": "7",
+      "B": "6",
+      "C": "5",
+      "D": "4"
+    },
+    "answer": "C",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 4 + 2 − 1 = 5.",
+    "question_hi": "यदि (7^4 × 7^2) ÷ 7^1 = 7^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सूत्र a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 4 + 2 − 1 = 5."
+  },
+  {
+    "id": 103,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_5(25) + log_5(5)",
+    "options": {
+      "A": "4",
+      "B": "2",
+      "C": "1",
+      "D": "3"
+    },
+    "answer": "D",
+    "explanation": "log_5(25) = 2 and log_5(5) = 1. Their sum is 2 + 1 = 3.",
+    "question_hi": "मान ज्ञात कीजिए: log_5(25) + log_5(5)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_5(25) = 2 और log_5(5) = 1. इनका योग 2 + 1 = 3 है।"
+  },
+  {
+    "id": 104,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√13 + √9)(√13 − √9)",
+    "options": {
+      "A": "2",
+      "B": "6",
+      "C": "22",
+      "D": "4"
+    },
+    "answer": "D",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√13)² − (√9)² = 13 − 9 = 4.",
+    "question_hi": "सरल कीजिए: (√13 + √9)(√13 − √9)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सूत्र (x + y)(x − y) = x² − y² का उपयोग करने पर: (√13)² − (√9)² = 13 − 9 = 4."
+  },
+  {
+    "id": 105,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (7^3 × 7^6) ÷ 7^1 = 7^k, find the value of k.",
+    "options": {
+      "A": "7",
+      "B": "10",
+      "C": "9",
+      "D": "8"
+    },
+    "answer": "D",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 3 + 6 − 1 = 8.",
+    "question_hi": "यदि (7^3 × 7^6) ÷ 7^1 = 7^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सूत्र a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 3 + 6 − 1 = 8."
+  },
+  {
+    "id": 106,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_3(27) + log_3(3)",
+    "options": {
+      "A": "3",
+      "B": "2",
+      "C": "4",
+      "D": "5"
+    },
+    "answer": "C",
+    "explanation": "log_3(27) = 3 and log_3(3) = 1. Their sum is 3 + 1 = 4.",
+    "question_hi": "मान ज्ञात कीजिए: log_3(27) + log_3(3)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_3(27) = 3 और log_3(3) = 1. इनका योग 3 + 1 = 4 है।"
+  },
+  {
+    "id": 107,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√11 + √8)(√11 − √8)",
+    "options": {
+      "A": "5",
+      "B": "1",
+      "C": "19",
+      "D": "3"
+    },
+    "answer": "D",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√11)² − (√8)² = 11 − 8 = 3.",
+    "question_hi": "सरल कीजिए: (√11 + √8)(√11 − √8)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सूत्र (x + y)(x − y) = x² − y² का उपयोग करने पर: (√11)² − (√8)² = 11 − 8 = 3."
+  },
+  {
+    "id": 108,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (2^4 × 2^2) ÷ 2^2 = 2^k, find the value of k.",
+    "options": {
+      "A": "3",
+      "B": "8",
+      "C": "4",
+      "D": "5"
+    },
+    "answer": "C",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 4 + 2 − 2 = 4.",
+    "question_hi": "यदि (2^4 × 2^2) ÷ 2^2 = 2^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सूत्र a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 4 + 2 − 2 = 4."
+  },
+  {
+    "id": 109,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_2(8) + log_2(4)",
+    "options": {
+      "A": "6.5",
+      "B": "5",
+      "C": "1",
+      "D": "6"
+    },
+    "answer": "B",
+    "explanation": "log_2(8) = 3 and log_2(4) = 2. Their sum is 3 + 2 = 5.",
+    "question_hi": "मान ज्ञात कीजिए: log_2(8) + log_2(4)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_2(8) = 3 और log_2(4) = 2. इनका योग 3 + 2 = 5 है।"
+  },
+  {
+    "id": 110,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√25 + √10)(√25 − √10)",
+    "options": {
+      "A": "35",
+      "B": "17",
+      "C": "15",
+      "D": "13"
+    },
+    "answer": "C",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√25)² − (√10)² = 25 − 10 = 15.",
+    "question_hi": "सरल कीजिए: (√25 + √10)(√25 − √10)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सूत्र (x + y)(x − y) = x² − y² का उपयोग करने पर: (√25)² − (√10)² = 25 − 10 = 15."
+  },
+  {
+    "id": 111,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (3^3 × 3^4) ÷ 3^3 = 3^k, find the value of k.",
+    "options": {
+      "A": "3",
+      "B": "10",
+      "C": "4",
+      "D": "5"
+    },
+    "answer": "C",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 3 + 4 − 3 = 4.",
+    "question_hi": "यदि (3^3 × 3^4) ÷ 3^3 = 3^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सूत्र a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 3 + 4 − 3 = 4."
+  },
+  {
+    "id": 112,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_5(25) + log_5(25)",
+    "options": {
+      "A": "0",
+      "B": "4",
+      "C": "5.5",
+      "D": "5"
+    },
+    "answer": "B",
+    "explanation": "log_5(25) = 2 and log_5(25) = 2. Their sum is 2 + 2 = 4.",
+    "question_hi": "मान ज्ञात कीजिए: log_5(25) + log_5(25)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_5(25) = 2 और log_5(25) = 2. इनका योग 2 + 2 = 4 है।"
+  },
+  {
+    "id": 113,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√14 + √3)(√14 − √3)",
+    "options": {
+      "A": "17",
+      "B": "9",
+      "C": "11",
+      "D": "13"
+    },
+    "answer": "C",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√14)² − (√3)² = 14 − 3 = 11.",
+    "question_hi": "सरल कीजिए: (√14 + √3)(√14 − √3)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सूत्र (x + y)(x − y) = x² − y² का उपयोग करने पर: (√14)² − (√3)² = 14 − 3 = 11."
+  },
+  {
+    "id": 114,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (3^6 × 3^4) ÷ 3^8 = 3^k, find the value of k.",
+    "options": {
+      "A": "3",
+      "B": "18",
+      "C": "1",
+      "D": "2"
+    },
+    "answer": "D",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 6 + 4 − 8 = 2.",
+    "question_hi": "यदि (3^6 × 3^4) ÷ 3^8 = 3^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सूत्र a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 6 + 4 − 8 = 2."
+  },
+  {
+    "id": 115,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_5(25) + log_5(125)",
+    "options": {
+      "A": "5",
+      "B": "6",
+      "C": "6.5",
+      "D": "1"
+    },
+    "answer": "A",
+    "explanation": "log_5(25) = 2 and log_5(125) = 3. Their sum is 2 + 3 = 5.",
+    "question_hi": "मान ज्ञात कीजिए: log_5(25) + log_5(125)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_5(25) = 2 और log_5(125) = 3. इनका योग 2 + 3 = 5 है।"
+  },
+  {
+    "id": 116,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√19 + √12)(√19 − √12)",
+    "options": {
+      "A": "5",
+      "B": "31",
+      "C": "7",
+      "D": "9"
+    },
+    "answer": "C",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√19)² − (√12)² = 19 − 12 = 7.",
+    "question_hi": "सरल कीजिए: (√19 + √12)(√19 − √12)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सूत्र (x + y)(x − y) = x² − y² का उपयोग करने पर: (√19)² − (√12)² = 19 − 12 = 7."
+  },
+  {
+    "id": 117,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (7^3 × 7^4) ÷ 7^1 = 7^k, find the value of k.",
+    "options": {
+      "A": "5",
+      "B": "6",
+      "C": "7",
+      "D": "8"
+    },
+    "answer": "B",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 3 + 4 − 1 = 6.",
+    "question_hi": "यदि (7^3 × 7^4) ÷ 7^1 = 7^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सूत्र a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 3 + 4 − 1 = 6."
+  },
+  {
+    "id": 118,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_2(4) + log_2(2)",
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "4",
+      "D": "3"
+    },
+    "answer": "D",
+    "explanation": "log_2(4) = 2 and log_2(2) = 1. Their sum is 2 + 1 = 3.",
+    "question_hi": "मान ज्ञात कीजिए: log_2(4) + log_2(2)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_2(4) = 2 और log_2(2) = 1. इनका योग 2 + 1 = 3 है।"
+  },
+  {
+    "id": 119,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√29 + √13)(√29 − √13)",
+    "options": {
+      "A": "14",
+      "B": "16",
+      "C": "18",
+      "D": "42"
+    },
+    "answer": "B",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√29)² − (√13)² = 29 − 13 = 16.",
+    "question_hi": "सरल कीजिए: (√29 + √13)(√29 − √13)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सूत्र (x + y)(x − y) = x² − y² का उपयोग करने पर: (√29)² − (√13)² = 29 − 13 = 16."
+  },
+  {
+    "id": 120,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (2^4 × 2^4) ÷ 2^4 = 2^k, find the value of k.",
+    "options": {
+      "A": "5",
+      "B": "12",
+      "C": "4",
+      "D": "3"
+    },
+    "answer": "C",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 4 + 4 − 4 = 4.",
+    "question_hi": "यदि (2^4 × 2^4) ÷ 2^4 = 2^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "सूत्र a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 4 + 4 − 4 = 4."
+  },
+  {
+    "id": 121,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_10(100) + log_10(1000)",
+    "options": {
+      "A": "1",
+      "B": "6",
+      "C": "6.5",
+      "D": "5"
+    },
+    "answer": "D",
+    "explanation": "log_10(100) = 2 and log_10(1000) = 3. Their sum is 2 + 3 = 5.",
+    "question_hi": "मान ज्ञात करें: log_10(100) + log_10(1000)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_10(100) = 2 और log_10(1000) = 3। इनका योग 2 + 3 = 5 है।"
+  },
+  {
+    "id": 122,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√26 + √13)(√26 − √13)",
+    "options": {
+      "A": "13",
+      "B": "15",
+      "C": "11",
+      "D": "39"
+    },
+    "answer": "A",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√26)² − (√13)² = 26 − 13 = 13.",
+    "question_hi": "सरल करें: (√26 + √13)(√26 − √13)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "(x + y)(x − y) = x² − y² का उपयोग करने पर: (√26)² − (√13)² = 26 − 13 = 13।"
+  },
+  {
+    "id": 123,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (2^7 × 2^5) ÷ 2^11 = 2^k, find the value of k.",
+    "options": {
+      "A": "2",
+      "B": "23",
+      "C": "1",
+      "D": "0"
+    },
+    "answer": "C",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 7 + 5 − 11 = 1.",
+    "question_hi": "यदि (2^7 × 2^5) ÷ 2^11 = 2^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 7 + 5 − 11 = 1।"
+  },
+  {
+    "id": 124,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_5(125) + log_5(5)",
+    "options": {
+      "A": "3",
+      "B": "4",
+      "C": "2",
+      "D": "5"
+    },
+    "answer": "B",
+    "explanation": "log_5(125) = 3 and log_5(5) = 1. Their sum is 3 + 1 = 4.",
+    "question_hi": "मान ज्ञात करें: log_5(125) + log_5(5)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_5(125) = 3 और log_5(5) = 1। इनका योग 3 + 1 = 4 है।"
+  },
+  {
+    "id": 125,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√22 + √12)(√22 − √12)",
+    "options": {
+      "A": "10",
+      "B": "8",
+      "C": "12",
+      "D": "34"
+    },
+    "answer": "A",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√22)² − (√12)² = 22 − 12 = 10.",
+    "question_hi": "सरल करें: (√22 + √12)(√22 − √12)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "(x + y)(x − y) = x² − y² का उपयोग करने पर: (√22)² − (√12)² = 22 − 12 = 10।"
+  },
+  {
+    "id": 126,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (5^4 × 5^5) ÷ 5^1 = 5^k, find the value of k.",
+    "options": {
+      "A": "7",
+      "B": "10",
+      "C": "9",
+      "D": "8"
+    },
+    "answer": "D",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 4 + 5 − 1 = 8.",
+    "question_hi": "यदि (5^4 × 5^5) ÷ 5^1 = 5^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 4 + 5 − 1 = 8।"
+  },
+  {
+    "id": 127,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_3(9) + log_3(27)",
+    "options": {
+      "A": "6.5",
+      "B": "1",
+      "C": "5",
+      "D": "6"
+    },
+    "answer": "C",
+    "explanation": "log_3(9) = 2 and log_3(27) = 3. Their sum is 2 + 3 = 5.",
+    "question_hi": "मान ज्ञात करें: log_3(9) + log_3(27)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_3(9) = 2 और log_3(27) = 3। इनका योग 2 + 3 = 5 है।"
+  },
+  {
+    "id": 128,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√11 + √3)(√11 − √3)",
+    "options": {
+      "A": "6",
+      "B": "10",
+      "C": "8",
+      "D": "14"
+    },
+    "answer": "C",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√11)² − (√3)² = 11 − 3 = 8.",
+    "question_hi": "सरल करें: (√11 + √3)(√11 − √3)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "(x + y)(x − y) = x² − y² का उपयोग करने पर: (√11)² − (√3)² = 11 − 3 = 8।"
+  },
+  {
+    "id": 129,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (7^8 × 7^5) ÷ 7^5 = 7^k, find the value of k.",
+    "options": {
+      "A": "18",
+      "B": "8",
+      "C": "7",
+      "D": "9"
+    },
+    "answer": "B",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 8 + 5 − 5 = 8.",
+    "question_hi": "यदि (7^8 × 7^5) ÷ 7^5 = 7^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 8 + 5 − 5 = 8।"
+  },
+  {
+    "id": 130,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_3(27) + log_3(3)",
+    "options": {
+      "A": "4",
+      "B": "2",
+      "C": "3",
+      "D": "5"
+    },
+    "answer": "A",
+    "explanation": "log_3(27) = 3 and log_3(3) = 1. Their sum is 3 + 1 = 4.",
+    "question_hi": "मान ज्ञात करें: log_3(27) + log_3(3)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_3(27) = 3 और log_3(3) = 1। इनका योग 3 + 1 = 4 है।"
+  },
+  {
+    "id": 131,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√28 + √11)(√28 − √11)",
+    "options": {
+      "A": "17",
+      "B": "19",
+      "C": "15",
+      "D": "39"
+    },
+    "answer": "A",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√28)² − (√11)² = 28 − 11 = 17.",
+    "question_hi": "सरल करें: (√28 + √11)(√28 − √11)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "(x + y)(x − y) = x² − y² का उपयोग करने पर: (√28)² − (√11)² = 28 − 11 = 17।"
+  },
+  {
+    "id": 132,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (2^5 × 2^5) ÷ 2^7 = 2^k, find the value of k.",
+    "options": {
+      "A": "3",
+      "B": "2",
+      "C": "17",
+      "D": "4"
+    },
+    "answer": "A",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 5 + 5 − 7 = 3.",
+    "question_hi": "यदि (2^5 × 2^5) ÷ 2^7 = 2^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 5 + 5 − 7 = 3।"
+  },
+  {
+    "id": 133,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_10(10000) + log_10(1000)",
+    "options": {
+      "A": "1",
+      "B": "8",
+      "C": "7",
+      "D": "12"
+    },
+    "answer": "C",
+    "explanation": "log_10(10000) = 4 and log_10(1000) = 3. Their sum is 4 + 3 = 7.",
+    "question_hi": "मान ज्ञात करें: log_10(10000) + log_10(1000)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_10(10000) = 4 और log_10(1000) = 3। इनका योग 4 + 3 = 7 है।"
+  },
+  {
+    "id": 134,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√17 + √2)(√17 − √2)",
+    "options": {
+      "A": "17",
+      "B": "19",
+      "C": "15",
+      "D": "13"
+    },
+    "answer": "C",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√17)² − (√2)² = 17 − 2 = 15.",
+    "question_hi": "सरल करें: (√17 + √2)(√17 − √2)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "(x + y)(x − y) = x² − y² का उपयोग करने पर: (√17)² − (√2)² = 17 − 2 = 15।"
+  },
+  {
+    "id": 135,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (3^7 × 3^7) ÷ 3^3 = 3^k, find the value of k.",
+    "options": {
+      "A": "11",
+      "B": "17",
+      "C": "12",
+      "D": "10"
+    },
+    "answer": "A",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 7 + 7 − 3 = 11.",
+    "question_hi": "यदि (3^7 × 3^7) ÷ 3^3 = 3^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 7 + 7 − 3 = 11।"
+  },
+  {
+    "id": 136,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_5(125) + log_5(25)",
+    "options": {
+      "A": "5",
+      "B": "6",
+      "C": "1",
+      "D": "6.5"
+    },
+    "answer": "A",
+    "explanation": "log_5(125) = 3 and log_5(25) = 2. Their sum is 3 + 2 = 5.",
+    "question_hi": "मान ज्ञात करें: log_5(125) + log_5(25)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_5(125) = 3 और log_5(25) = 2। इनका योग 3 + 2 = 5 है।"
+  },
+  {
+    "id": 137,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√16 + √3)(√16 − √3)",
+    "options": {
+      "A": "13",
+      "B": "11",
+      "C": "15",
+      "D": "19"
+    },
+    "answer": "A",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√16)² − (√3)² = 16 − 3 = 13.",
+    "question_hi": "सरल करें: (√16 + √3)(√16 − √3)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "(x + y)(x − y) = x² − y² का उपयोग करने पर: (√16)² − (√3)² = 16 − 3 = 13।"
+  },
+  {
+    "id": 138,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (3^4 × 3^3) ÷ 3^1 = 3^k, find the value of k.",
+    "options": {
+      "A": "8",
+      "B": "7",
+      "C": "5",
+      "D": "6"
+    },
+    "answer": "D",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 4 + 3 − 1 = 6.",
+    "question_hi": "यदि (3^4 × 3^3) ÷ 3^1 = 3^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 4 + 3 − 1 = 6।"
+  },
+  {
+    "id": 139,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_10(1000) + log_10(100)",
+    "options": {
+      "A": "5",
+      "B": "6",
+      "C": "1",
+      "D": "6.5"
+    },
+    "answer": "A",
+    "explanation": "log_10(1000) = 3 and log_10(100) = 2. Their sum is 3 + 2 = 5.",
+    "question_hi": "मान ज्ञात करें: log_10(1000) + log_10(100)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_10(1000) = 3 और log_10(100) = 2। इनका योग 3 + 2 = 5 है।"
+  },
+  {
+    "id": 140,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√26 + √8)(√26 − √8)",
+    "options": {
+      "A": "34",
+      "B": "18",
+      "C": "16",
+      "D": "20"
+    },
+    "answer": "B",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√26)² − (√8)² = 26 − 8 = 18.",
+    "question_hi": "सरल करें: (√26 + √8)(√26 − √8)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "(x + y)(x − y) = x² − y² का उपयोग करने पर: (√26)² − (√8)² = 26 − 8 = 18।"
+  },
+  {
+    "id": 141,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (7^3 × 7^2) ÷ 7^4 = 7^k, find the value of k.",
+    "options": {
+      "A": "0",
+      "B": "9",
+      "C": "1",
+      "D": "2"
+    },
+    "answer": "C",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 3 + 2 − 4 = 1.",
+    "question_hi": "यदि (7^3 × 7^2) ÷ 7^4 = 7^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 3 + 2 − 4 = 1।"
+  },
+  {
+    "id": 142,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_5(625) + log_5(25)",
+    "options": {
+      "A": "6",
+      "B": "7",
+      "C": "2",
+      "D": "8"
+    },
+    "answer": "A",
+    "explanation": "log_5(625) = 4 and log_5(25) = 2. Their sum is 4 + 2 = 6.",
+    "question_hi": "मान ज्ञात करें: log_5(625) + log_5(25)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_5(625) = 4 और log_5(25) = 2। इनका योग 4 + 2 = 6 है।"
+  },
+  {
+    "id": 143,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√17 + √13)(√17 − √13)",
+    "options": {
+      "A": "6",
+      "B": "4",
+      "C": "30",
+      "D": "2"
+    },
+    "answer": "B",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√17)² − (√13)² = 17 − 13 = 4.",
+    "question_hi": "सरल करें: (√17 + √13)(√17 − √13)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "(x + y)(x − y) = x² − y² का उपयोग करने पर: (√17)² − (√13)² = 17 − 13 = 4।"
+  },
+  {
+    "id": 144,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (3^6 × 3^2) ÷ 3^7 = 3^k, find the value of k.",
+    "options": {
+      "A": "2",
+      "B": "1",
+      "C": "15",
+      "D": "0"
+    },
+    "answer": "B",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 6 + 2 − 7 = 1.",
+    "question_hi": "यदि (3^6 × 3^2) ÷ 3^7 = 3^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 6 + 2 − 7 = 1।"
+  },
+  {
+    "id": 145,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_3(27) + log_3(27)",
+    "options": {
+      "A": "7",
+      "B": "6",
+      "C": "0",
+      "D": "9"
+    },
+    "answer": "B",
+    "explanation": "log_3(27) = 3 and log_3(27) = 3. Their sum is 3 + 3 = 6.",
+    "question_hi": "मान ज्ञात करें: log_3(27) + log_3(27)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_3(27) = 3 और log_3(27) = 3। इनका योग 3 + 3 = 6 है।"
+  },
+  {
+    "id": 146,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√16 + √6)(√16 − √6)",
+    "options": {
+      "A": "8",
+      "B": "12",
+      "C": "10",
+      "D": "22"
+    },
+    "answer": "C",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√16)² − (√6)² = 16 − 6 = 10.",
+    "question_hi": "सरल करें: (√16 + √6)(√16 − √6)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "(x + y)(x − y) = x² − y² का उपयोग करने पर: (√16)² − (√6)² = 16 − 6 = 10।"
+  },
+  {
+    "id": 147,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (2^8 × 2^7) ÷ 2^7 = 2^k, find the value of k.",
+    "options": {
+      "A": "9",
+      "B": "8",
+      "C": "7",
+      "D": "22"
+    },
+    "answer": "B",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 8 + 7 − 7 = 8.",
+    "question_hi": "यदि (2^8 × 2^7) ÷ 2^7 = 2^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 8 + 7 − 7 = 8।"
+  },
+  {
+    "id": 148,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_3(27) + log_3(3)",
+    "options": {
+      "A": "4",
+      "B": "2",
+      "C": "5",
+      "D": "3"
+    },
+    "answer": "A",
+    "explanation": "log_3(27) = 3 and log_3(3) = 1. Their sum is 3 + 1 = 4.",
+    "question_hi": "मान ज्ञात करें: log_3(27) + log_3(3)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_3(27) = 3 और log_3(3) = 1। इनका योग 3 + 1 = 4 है।"
+  },
+  {
+    "id": 149,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√30 + √10)(√30 − √10)",
+    "options": {
+      "A": "20",
+      "B": "40",
+      "C": "22",
+      "D": "18"
+    },
+    "answer": "A",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√30)² − (√10)² = 30 − 10 = 20.",
+    "question_hi": "सरल करें: (√30 + √10)(√30 − √10)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "(x + y)(x − y) = x² − y² का उपयोग करने पर: (√30)² − (√10)² = 30 − 10 = 20।"
+  },
+  {
+    "id": 150,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (7^9 × 7^7) ÷ 7^14 = 7^k, find the value of k.",
+    "options": {
+      "A": "1",
+      "B": "3",
+      "C": "30",
+      "D": "2"
+    },
+    "answer": "D",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 9 + 7 − 14 = 2.",
+    "question_hi": "यदि (7^9 × 7^7) ÷ 7^14 = 7^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 9 + 7 − 14 = 2।"
+  },
+  {
+    "id": 151,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_3(27) + log_3(27)",
+    "options": {
+      "A": "6",
+      "B": "9",
+      "C": "0",
+      "D": "7"
+    },
+    "answer": "A",
+    "explanation": "log_3(27) = 3 and log_3(27) = 3. Their sum is 3 + 3 = 6.",
+    "question_hi": "मान ज्ञात करें: log_3(27) + log_3(27)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_3(27) = 3 और log_3(27) = 3। इनका योग 3 + 3 = 6 है।"
+  },
+  {
+    "id": 152,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√25 + √13)(√25 − √13)",
+    "options": {
+      "A": "14",
+      "B": "38",
+      "C": "10",
+      "D": "12"
+    },
+    "answer": "D",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√25)² − (√13)² = 25 − 13 = 12.",
+    "question_hi": "सरल करें: (√25 + √13)(√25 − √13)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "(x + y)(x − y) = x² − y² का उपयोग करने पर: (√25)² − (√13)² = 25 − 13 = 12।"
+  },
+  {
+    "id": 153,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (2^3 × 2^2) ÷ 2^4 = 2^k, find the value of k.",
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "0",
+      "D": "9"
+    },
+    "answer": "A",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 3 + 2 − 4 = 1.",
+    "question_hi": "यदि (2^3 × 2^2) ÷ 2^4 = 2^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 3 + 2 − 4 = 1।"
+  },
+  {
+    "id": 154,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_10(100) + log_10(10)",
+    "options": {
+      "A": "4",
+      "B": "2",
+      "C": "3",
+      "D": "1"
+    },
+    "answer": "C",
+    "explanation": "log_10(100) = 2 and log_10(10) = 1. Their sum is 2 + 1 = 3.",
+    "question_hi": "मान ज्ञात करें: log_10(100) + log_10(10)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_10(100) = 2 और log_10(10) = 1। इनका योग 2 + 1 = 3 है।"
+  },
+  {
+    "id": 155,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√23 + √5)(√23 − √5)",
+    "options": {
+      "A": "16",
+      "B": "18",
+      "C": "20",
+      "D": "28"
+    },
+    "answer": "B",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√23)² − (√5)² = 23 − 5 = 18.",
+    "question_hi": "सरल करें: (√23 + √5)(√23 − √5)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "(x + y)(x − y) = x² − y² का उपयोग करने पर: (√23)² − (√5)² = 23 − 5 = 18।"
+  },
+  {
+    "id": 156,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (7^7 × 7^3) ÷ 7^3 = 7^k, find the value of k.",
+    "options": {
+      "A": "13",
+      "B": "6",
+      "C": "7",
+      "D": "8"
+    },
+    "answer": "C",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 7 + 3 − 3 = 7.",
+    "question_hi": "यदि (7^7 × 7^3) ÷ 7^3 = 7^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 7 + 3 − 3 = 7।"
+  },
+  {
+    "id": 157,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_3(27) + log_3(9)",
+    "options": {
+      "A": "6",
+      "B": "5",
+      "C": "1",
+      "D": "6.5"
+    },
+    "answer": "B",
+    "explanation": "log_3(27) = 3 and log_3(9) = 2. Their sum is 3 + 2 = 5.",
+    "question_hi": "मान ज्ञात करें: log_3(27) + log_3(9)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_3(27) = 3 और log_3(9) = 2। इनका योग 3 + 2 = 5 है।"
+  },
+  {
+    "id": 158,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√23 + √15)(√23 − √15)",
+    "options": {
+      "A": "10",
+      "B": "6",
+      "C": "38",
+      "D": "8"
+    },
+    "answer": "D",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√23)² − (√15)² = 23 − 15 = 8.",
+    "question_hi": "सरल करें: (√23 + √15)(√23 − √15)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "(x + y)(x − y) = x² − y² का उपयोग करने पर: (√23)² − (√15)² = 23 − 15 = 8।"
+  },
+  {
+    "id": 159,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (7^3 × 7^4) ÷ 7^1 = 7^k, find the value of k.",
+    "options": {
+      "A": "7",
+      "B": "8",
+      "C": "6",
+      "D": "5"
+    },
+    "answer": "C",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 3 + 4 − 1 = 6.",
+    "question_hi": "यदि (7^3 × 7^4) ÷ 7^1 = 7^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 3 + 4 − 1 = 6।"
+  },
+  {
+    "id": 160,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_10(1000) + log_10(1000)",
+    "options": {
+      "A": "7",
+      "B": "0",
+      "C": "9",
+      "D": "6"
+    },
+    "answer": "D",
+    "explanation": "log_10(1000) = 3 and log_10(1000) = 3. Their sum is 3 + 3 = 6.",
+    "question_hi": "मान ज्ञात करें: log_10(1000) + log_10(1000)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_10(1000) = 3 और log_10(1000) = 3। इनका योग 3 + 3 = 6 है।"
+  },
+  {
+    "id": 161,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√9 + √6)(√9 − √6)",
+    "options": {
+      "A": "15",
+      "B": "5",
+      "C": "1",
+      "D": "3"
+    },
+    "answer": "D",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√9)² − (√6)² = 9 − 6 = 3.",
+    "question_hi": "सरल कीजिए: (√9 + √6)(√9 − √6)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "(x + y)(x − y) = x² − y² का उपयोग करने पर: (√9)² − (√6)² = 9 − 6 = 3।"
+  },
+  {
+    "id": 162,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (2^6 × 2^6) ÷ 2^9 = 2^k, find the value of k.",
+    "options": {
+      "A": "3",
+      "B": "21",
+      "C": "4",
+      "D": "2"
+    },
+    "answer": "A",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 6 + 6 − 9 = 3.",
+    "question_hi": "यदि (2^6 × 2^6) ÷ 2^9 = 2^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 6 + 6 − 9 = 3।"
+  },
+  {
+    "id": 163,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_5(625) + log_5(25)",
+    "options": {
+      "A": "6",
+      "B": "8",
+      "C": "7",
+      "D": "2"
+    },
+    "answer": "A",
+    "explanation": "log_5(625) = 4 and log_5(25) = 2. Their sum is 4 + 2 = 6.",
+    "question_hi": "मान ज्ञात कीजिए: log_5(625) + log_5(25)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_5(625) = 4 और log_5(25) = 2 है। इनका योग 4 + 2 = 6 है।"
+  },
+  {
+    "id": 164,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√17 + √7)(√17 − √7)",
+    "options": {
+      "A": "10",
+      "B": "24",
+      "C": "8",
+      "D": "12"
+    },
+    "answer": "A",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√17)² − (√7)² = 17 − 7 = 10.",
+    "question_hi": "सरल कीजिए: (√17 + √7)(√17 − √7)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "(x + y)(x − y) = x² − y² का उपयोग करने पर: (√17)² − (√7)² = 17 − 7 = 10।"
+  },
+  {
+    "id": 165,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (7^7 × 7^2) ÷ 7^6 = 7^k, find the value of k.",
+    "options": {
+      "A": "4",
+      "B": "15",
+      "C": "3",
+      "D": "2"
+    },
+    "answer": "C",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 7 + 2 − 6 = 3.",
+    "question_hi": "यदि (7^7 × 7^2) ÷ 7^6 = 7^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 7 + 2 − 6 = 3।"
+  },
+  {
+    "id": 166,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_10(10000) + log_10(100)",
+    "options": {
+      "A": "8",
+      "B": "2",
+      "C": "6",
+      "D": "7"
+    },
+    "answer": "C",
+    "explanation": "log_10(10000) = 4 and log_10(100) = 2. Their sum is 4 + 2 = 6.",
+    "question_hi": "मान ज्ञात कीजिए: log_10(10000) + log_10(100)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_10(10000) = 4 और log_10(100) = 2 है। इनका योग 4 + 2 = 6 है।"
+  },
+  {
+    "id": 167,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√34 + √15)(√34 − √15)",
+    "options": {
+      "A": "49",
+      "B": "19",
+      "C": "17",
+      "D": "21"
+    },
+    "answer": "B",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√34)² − (√15)² = 34 − 15 = 19.",
+    "question_hi": "सरल कीजिए: (√34 + √15)(√34 − √15)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "(x + y)(x − y) = x² − y² का उपयोग करने पर: (√34)² − (√15)² = 34 − 15 = 19।"
+  },
+  {
+    "id": 168,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (5^6 × 5^6) ÷ 5^11 = 5^k, find the value of k.",
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "0",
+      "D": "23"
+    },
+    "answer": "A",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 6 + 6 − 11 = 1.",
+    "question_hi": "यदि (5^6 × 5^6) ÷ 5^11 = 5^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 6 + 6 − 11 = 1।"
+  },
+  {
+    "id": 169,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_3(9) + log_3(27)",
+    "options": {
+      "A": "6.5",
+      "B": "6",
+      "C": "5",
+      "D": "1"
+    },
+    "answer": "C",
+    "explanation": "log_3(9) = 2 and log_3(27) = 3. Their sum is 2 + 3 = 5.",
+    "question_hi": "मान ज्ञात कीजिए: log_3(9) + log_3(27)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_3(9) = 2 और log_3(27) = 3 है। इनका योग 2 + 3 = 5 है।"
+  },
+  {
+    "id": 170,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√19 + √15)(√19 − √15)",
+    "options": {
+      "A": "4",
+      "B": "34",
+      "C": "2",
+      "D": "6"
+    },
+    "answer": "A",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√19)² − (√15)² = 19 − 15 = 4.",
+    "question_hi": "सरल कीजिए: (√19 + √15)(√19 − √15)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "(x + y)(x − y) = x² − y² का उपयोग करने पर: (√19)² − (√15)² = 19 − 15 = 4।"
+  },
+  {
+    "id": 171,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (3^7 × 3^5) ÷ 3^7 = 3^k, find the value of k.",
+    "options": {
+      "A": "19",
+      "B": "4",
+      "C": "6",
+      "D": "5"
+    },
+    "answer": "D",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 7 + 5 − 7 = 5.",
+    "question_hi": "यदि (3^7 × 3^5) ÷ 3^7 = 3^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 7 + 5 − 7 = 5।"
+  },
+  {
+    "id": 172,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_10(10000) + log_10(1000)",
+    "options": {
+      "A": "12",
+      "B": "8",
+      "C": "1",
+      "D": "7"
+    },
+    "answer": "D",
+    "explanation": "log_10(10000) = 4 and log_10(1000) = 3. Their sum is 4 + 3 = 7.",
+    "question_hi": "मान ज्ञात कीजिए: log_10(10000) + log_10(1000)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_10(10000) = 4 और log_10(1000) = 3 है। इनका योग 4 + 3 = 7 है।"
+  },
+  {
+    "id": 173,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√15 + √6)(√15 − √6)",
+    "options": {
+      "A": "7",
+      "B": "9",
+      "C": "11",
+      "D": "21"
+    },
+    "answer": "B",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√15)² − (√6)² = 15 − 6 = 9.",
+    "question_hi": "सरल कीजिए: (√15 + √6)(√15 − √6)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "(x + y)(x − y) = x² − y² का उपयोग करने पर: (√15)² − (√6)² = 15 − 6 = 9।"
+  },
+  {
+    "id": 174,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (3^6 × 3^2) ÷ 3^3 = 3^k, find the value of k.",
+    "options": {
+      "A": "4",
+      "B": "6",
+      "C": "5",
+      "D": "11"
+    },
+    "answer": "C",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 6 + 2 − 3 = 5.",
+    "question_hi": "यदि (3^6 × 3^2) ÷ 3^3 = 3^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 6 + 2 − 3 = 5।"
+  },
+  {
+    "id": 175,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_2(8) + log_2(8)",
+    "options": {
+      "A": "9",
+      "B": "0",
+      "C": "6",
+      "D": "7"
+    },
+    "answer": "C",
+    "explanation": "log_2(8) = 3 and log_2(8) = 3. Their sum is 3 + 3 = 6.",
+    "question_hi": "मान ज्ञात कीजिए: log_2(8) + log_2(8)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_2(8) = 3 और log_2(8) = 3 है। इनका योग 3 + 3 = 6 है।"
+  },
+  {
+    "id": 176,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√9 + √4)(√9 − √4)",
+    "options": {
+      "A": "7",
+      "B": "3",
+      "C": "13",
+      "D": "5"
+    },
+    "answer": "D",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√9)² − (√4)² = 9 − 4 = 5.",
+    "question_hi": "सरल कीजिए: (√9 + √4)(√9 − √4)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "(x + y)(x − y) = x² − y² का उपयोग करने पर: (√9)² − (√4)² = 9 − 4 = 5।"
+  },
+  {
+    "id": 177,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (3^5 × 3^5) ÷ 3^5 = 3^k, find the value of k.",
+    "options": {
+      "A": "5",
+      "B": "15",
+      "C": "4",
+      "D": "6"
+    },
+    "answer": "A",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 5 + 5 − 5 = 5.",
+    "question_hi": "यदि (3^5 × 3^5) ÷ 3^5 = 3^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 5 + 5 − 5 = 5।"
+  },
+  {
+    "id": 178,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_10(10000) + log_10(10)",
+    "options": {
+      "A": "5",
+      "B": "4",
+      "C": "3",
+      "D": "6"
+    },
+    "answer": "A",
+    "explanation": "log_10(10000) = 4 and log_10(10) = 1. Their sum is 4 + 1 = 5.",
+    "question_hi": "मान ज्ञात कीजिए: log_10(10000) + log_10(10)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_10(10000) = 4 और log_10(10) = 1 है। इनका योग 4 + 1 = 5 है।"
+  },
+  {
+    "id": 179,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√16 + √3)(√16 − √3)",
+    "options": {
+      "A": "11",
+      "B": "13",
+      "C": "15",
+      "D": "19"
+    },
+    "answer": "B",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√16)² − (√3)² = 16 − 3 = 13.",
+    "question_hi": "सरल कीजिए: (√16 + √3)(√16 − √3)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "(x + y)(x − y) = x² − y² का उपयोग करने पर: (√16)² − (√3)² = 16 − 3 = 13।"
+  },
+  {
+    "id": 180,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (5^6 × 5^7) ÷ 5^12 = 5^k, find the value of k.",
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "0",
+      "D": "25"
+    },
+    "answer": "A",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 6 + 7 − 12 = 1.",
+    "question_hi": "यदि (5^6 × 5^7) ÷ 5^12 = 5^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 6 + 7 − 12 = 1।"
+  },
+  {
+    "id": 181,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_3(9) + log_3(9)",
+    "options": {
+      "A": "0",
+      "B": "5.5",
+      "C": "5",
+      "D": "4"
+    },
+    "answer": "D",
+    "explanation": "log_3(9) = 2 and log_3(9) = 2. Their sum is 2 + 2 = 4.",
+    "question_hi": "मान ज्ञात कीजिए: log_3(9) + log_3(9)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_3(9) = 2 और log_3(9) = 2 है। इनका योग 2 + 2 = 4 है।"
+  },
+  {
+    "id": 182,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√8 + √3)(√8 − √3)",
+    "options": {
+      "A": "11",
+      "B": "5",
+      "C": "3",
+      "D": "7"
+    },
+    "answer": "B",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√8)² − (√3)² = 8 − 3 = 5.",
+    "question_hi": "सरल कीजिए: (√8 + √3)(√8 − √3)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "(x + y)(x − y) = x² − y² का उपयोग करने पर: (√8)² − (√3)² = 8 − 3 = 5।"
+  },
+  {
+    "id": 183,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (2^7 × 2^4) ÷ 2^3 = 2^k, find the value of k.",
+    "options": {
+      "A": "14",
+      "B": "8",
+      "C": "9",
+      "D": "7"
+    },
+    "answer": "B",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 7 + 4 − 3 = 8.",
+    "question_hi": "यदि (2^7 × 2^4) ÷ 2^3 = 2^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 7 + 4 − 3 = 8।"
+  },
+  {
+    "id": 184,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_5(25) + log_5(125)",
+    "options": {
+      "A": "5",
+      "B": "1",
+      "C": "6.5",
+      "D": "6"
+    },
+    "answer": "A",
+    "explanation": "log_5(25) = 2 and log_5(125) = 3. Their sum is 2 + 3 = 5.",
+    "question_hi": "मान ज्ञात कीजिए: log_5(25) + log_5(125)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_5(25) = 2 और log_5(125) = 3 है। इनका योग 2 + 3 = 5 है।"
+  },
+  {
+    "id": 185,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√21 + √7)(√21 − √7)",
+    "options": {
+      "A": "12",
+      "B": "14",
+      "C": "16",
+      "D": "28"
+    },
+    "answer": "B",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√21)² − (√7)² = 21 − 7 = 14.",
+    "question_hi": "सरल कीजिए: (√21 + √7)(√21 − √7)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "(x + y)(x − y) = x² − y² का उपयोग करने पर: (√21)² − (√7)² = 21 − 7 = 14।"
+  },
+  {
+    "id": 186,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (2^6 × 2^2) ÷ 2^5 = 2^k, find the value of k.",
+    "options": {
+      "A": "2",
+      "B": "3",
+      "C": "4",
+      "D": "13"
+    },
+    "answer": "B",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 6 + 2 − 5 = 3.",
+    "question_hi": "यदि (2^6 × 2^2) ÷ 2^5 = 2^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 6 + 2 − 5 = 3।"
+  },
+  {
+    "id": 187,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_5(25) + log_5(25)",
+    "options": {
+      "A": "0",
+      "B": "5",
+      "C": "4",
+      "D": "5.5"
+    },
+    "answer": "C",
+    "explanation": "log_5(25) = 2 and log_5(25) = 2. Their sum is 2 + 2 = 4.",
+    "question_hi": "मान ज्ञात कीजिए: log_5(25) + log_5(25)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_5(25) = 2 और log_5(25) = 2 है। इनका योग 2 + 2 = 4 है।"
+  },
+  {
+    "id": 188,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√8 + √4)(√8 − √4)",
+    "options": {
+      "A": "2",
+      "B": "4",
+      "C": "12",
+      "D": "6"
+    },
+    "answer": "B",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√8)² − (√4)² = 8 − 4 = 4.",
+    "question_hi": "सरल कीजिए: (√8 + √4)(√8 − √4)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "(x + y)(x − y) = x² − y² का उपयोग करने पर: (√8)² − (√4)² = 8 − 4 = 4।"
+  },
+  {
+    "id": 189,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (5^9 × 5^7) ÷ 5^10 = 5^k, find the value of k.",
+    "options": {
+      "A": "7",
+      "B": "6",
+      "C": "5",
+      "D": "26"
+    },
+    "answer": "B",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 9 + 7 − 10 = 6.",
+    "question_hi": "यदि (5^9 × 5^7) ÷ 5^10 = 5^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 9 + 7 − 10 = 6।"
+  },
+  {
+    "id": 190,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_10(1000) + log_10(1000)",
+    "options": {
+      "A": "0",
+      "B": "7",
+      "C": "6",
+      "D": "9"
+    },
+    "answer": "C",
+    "explanation": "log_10(1000) = 3 and log_10(1000) = 3. Their sum is 3 + 3 = 6.",
+    "question_hi": "मान ज्ञात कीजिए: log_10(1000) + log_10(1000)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_10(1000) = 3 और log_10(1000) = 3 है। इनका योग 3 + 3 = 6 है।"
+  },
+  {
+    "id": 191,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√13 + √4)(√13 − √4)",
+    "options": {
+      "A": "7",
+      "B": "9",
+      "C": "11",
+      "D": "17"
+    },
+    "answer": "B",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√13)² − (√4)² = 13 − 4 = 9.",
+    "question_hi": "सरल कीजिए: (√13 + √4)(√13 − √4)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "(x + y)(x − y) = x² − y² का उपयोग करने पर: (√13)² − (√4)² = 13 − 4 = 9।"
+  },
+  {
+    "id": 192,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (3^9 × 3^5) ÷ 3^12 = 3^k, find the value of k.",
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "26"
+    },
+    "answer": "B",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 9 + 5 − 12 = 2.",
+    "question_hi": "यदि (3^9 × 3^5) ÷ 3^12 = 3^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 9 + 5 − 12 = 2।"
+  },
+  {
+    "id": 193,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_2(16) + log_2(4)",
+    "options": {
+      "A": "6",
+      "B": "8",
+      "C": "7",
+      "D": "2"
+    },
+    "answer": "A",
+    "explanation": "log_2(16) = 4 and log_2(4) = 2. Their sum is 4 + 2 = 6.",
+    "question_hi": "मान ज्ञात कीजिए: log_2(16) + log_2(4)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_2(16) = 4 और log_2(4) = 2 है। इनका योग 4 + 2 = 6 है।"
+  },
+  {
+    "id": 194,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√22 + √7)(√22 − √7)",
+    "options": {
+      "A": "17",
+      "B": "29",
+      "C": "15",
+      "D": "13"
+    },
+    "answer": "C",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√22)² − (√7)² = 22 − 7 = 15.",
+    "question_hi": "सरल कीजिए: (√22 + √7)(√22 − √7)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "(x + y)(x − y) = x² − y² का उपयोग करने पर: (√22)² − (√7)² = 22 − 7 = 15।"
+  },
+  {
+    "id": 195,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (5^8 × 5^3) ÷ 5^9 = 5^k, find the value of k.",
+    "options": {
+      "A": "3",
+      "B": "1",
+      "C": "2",
+      "D": "20"
+    },
+    "answer": "C",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 8 + 3 − 9 = 2.",
+    "question_hi": "यदि (5^8 × 5^3) ÷ 5^9 = 5^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 8 + 3 − 9 = 2।"
+  },
+  {
+    "id": 196,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_5(625) + log_5(5)",
+    "options": {
+      "A": "4",
+      "B": "5",
+      "C": "6",
+      "D": "3"
+    },
+    "answer": "B",
+    "explanation": "log_5(625) = 4 and log_5(5) = 1. Their sum is 4 + 1 = 5.",
+    "question_hi": "मान ज्ञात कीजिए: log_5(625) + log_5(5)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_5(625) = 4 और log_5(5) = 1 है। इनका योग 4 + 1 = 5 है।"
+  },
+  {
+    "id": 197,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√18 + √11)(√18 − √11)",
+    "options": {
+      "A": "7",
+      "B": "29",
+      "C": "9",
+      "D": "5"
+    },
+    "answer": "A",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√18)² − (√11)² = 18 − 11 = 7.",
+    "question_hi": "सरल कीजिए: (√18 + √11)(√18 − √11)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "(x + y)(x − y) = x² − y² का उपयोग करने पर: (√18)² − (√11)² = 18 − 11 = 7।"
+  },
+  {
+    "id": 198,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "If (5^4 × 5^3) ÷ 5^2 = 5^k, find the value of k.",
+    "options": {
+      "A": "9",
+      "B": "5",
+      "C": "4",
+      "D": "6"
+    },
+    "answer": "B",
+    "explanation": "Using a^m × a^n ÷ a^p = a^(m + n − p): k = 4 + 3 − 2 = 5.",
+    "question_hi": "यदि (5^4 × 5^3) ÷ 5^2 = 5^k है, तो k का मान ज्ञात कीजिए।",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "a^m × a^n ÷ a^p = a^(m + n − p) का उपयोग करने पर: k = 4 + 3 − 2 = 5।"
+  },
+  {
+    "id": 199,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Evaluate: log_5(625) + log_5(125)",
+    "options": {
+      "A": "8",
+      "B": "12",
+      "C": "1",
+      "D": "7"
+    },
+    "answer": "D",
+    "explanation": "log_5(625) = 4 and log_5(125) = 3. Their sum is 4 + 3 = 7.",
+    "question_hi": "मान ज्ञात कीजिए: log_5(625) + log_5(125)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "log_5(625) = 4 और log_5(125) = 3 है। इनका योग 4 + 3 = 7 है।"
+  },
+  {
+    "id": 200,
+    "section": "Quantitative Aptitude",
+    "topic": "Surds & Indices / Logarithms",
+    "question": "Simplify: (√24 + √8)(√24 − √8)",
+    "options": {
+      "A": "14",
+      "B": "18",
+      "C": "16",
+      "D": "32"
+    },
+    "answer": "C",
+    "explanation": "Using (x + y)(x − y) = x² − y²: (√24)² − (√8)² = 24 − 8 = 16.",
+    "question_hi": "सरल कीजिए: (√24 + √8)(√24 − √8)",
+    "option_a_hi": "",
+    "option_b_hi": "",
+    "option_c_hi": "",
+    "option_d_hi": "",
+    "explanation_hi": "(x + y)(x − y) = x² − y² का उपयोग करने पर: (√24)² − (√8)² = 24 − 8 = 16।"
+  }
+]
