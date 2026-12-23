@@ -81,7 +81,7 @@
 
   <main>
     <div class="card">
-      <span class="badge">Effective Date: December 18, 2026</span>
+      <span class="badge">Effective Date: December 22, 2026</span>
       <p>
         This Privacy Policy explains how <strong>GanitDost: Math &amp; Reasoning Test</strong>
         ("GanitDost", "we", "our") handles user information. GanitDost is designed as an
@@ -98,43 +98,55 @@
       <h2>2. Optional Cloud Backup &amp; Restore</h2>
       <p>
         GanitDost offers an <strong>optional</strong> Cloud Backup &amp; Restore feature. If you choose
-        to enter a Display Name and 10-digit Mobile Number (used solely as a Backup ID) and enable
-        Auto-Sync or tap <em>Sync Now</em> / <em>Restore Progress</em>:
+        to enter a Display Name, a 10-digit Mobile Number (used solely as a Backup ID), and a
+        <strong>4-digit Backup PIN</strong>, and enable Auto-Sync or tap <em>Sync Now</em> / <em>Restore Progress</em>:
       </p>
       <ul>
-        <li>Your Backup ID (mobile number), Display Name, streak/rank, test session scores, attempts, and Mistake Vault items are transmitted over HTTPS to our Google Apps Script / Google Sheets backup backend.</li>
+        <li>Your Backup ID (mobile number), Display Name, 4-digit Backup PIN, streak/rank, test session scores, attempts, and Mistake Vault items are transmitted over HTTPS to our Google Apps Script / Google Sheets backup backend.</li>
+        <li>Your 4-digit Backup PIN is used solely to protect your cloud backup and restore requests from unauthorized access and is stored only as a SHA-256 hash on our backup sheet.</li>
         <li>We do <strong>not</strong> use OTP verification, and we do <strong>not</strong> read your SMS, contacts, call logs, or location.</li>
         <li>This data is used strictly to back up and restore your own study progress across devices.</li>
       </ul>
 
-      <h2>3. Permissions We Request</h2>
+      <h2>3. Optional In-App Question Reporting</h2>
+      <p>
+        If you use the optional <em>Report Question</em> feature inside a quiz to flag a typo, wrong answer,
+        or translation issue, we send the following over HTTPS to our Google Sheets backend so we can review
+        and fix the question:
+      </p>
       <ul>
-        <li><strong>Internet &amp; Network State:</strong> Used only when you trigger or enable optional Google Sheets Cloud Sync/Restore.</li>
+        <li>Question ID, subcategory/topic, a short preview of the question, the reason you selected, and any optional note you enter.</li>
+        <li>Your Display Name and Backup ID (mobile number), if you have configured them in Settings.</li>
+      </ul>
+
+      <h2>4. Permissions We Request</h2>
+      <ul>
+        <li><strong>Internet &amp; Network State:</strong> Used only when you trigger or enable optional Google Sheets Cloud Sync/Restore or submit a question report.</li>
         <li><strong>Notifications (Optional):</strong> Used only for local daily study reminder alerts scheduled on your device.</li>
       </ul>
 
-      <h2>4. Third-Party Sharing &amp; Advertising</h2>
+      <h2>5. Third-Party Sharing &amp; Advertising</h2>
       <ul>
         <li>GanitDost contains <strong>no advertisements</strong> and no third-party ad SDKs.</li>
         <li>We do <strong>not</strong> sell, rent, or trade your personal information with any third parties.</li>
       </ul>
 
-      <h2>5. Data Retention &amp; Deletion</h2>
+      <h2>6. Data Retention &amp; Deletion</h2>
       <p>
         You can delete all local data at any time by clearing the app's storage or uninstalling GanitDost.
-        If you used the optional Cloud Backup feature and would like your backed-up records deleted from
-        Google Sheets, please email us with your Backup ID (mobile number) at
+        If you used the optional Cloud Backup or Question Reporting features and would like your records
+        deleted from Google Sheets, please email us with your Backup ID (mobile number) at
         <a href="mailto:sooryavanshi598@gmail.com">sooryavanshi598@gmail.com</a>, and we will delete
         your records promptly.
       </p>
 
-      <h2>6. Children's Privacy</h2>
+      <h2>7. Children's Privacy</h2>
       <p>
         GanitDost is an exam-preparation app for students and competitive exam aspirants. We do not
         knowingly collect personal information from children under 13 without parental consent.
       </p>
 
-      <h2>7. Contact Us</h2>
+      <h2>8. Contact Us</h2>
       <p>
         If you have any questions about this Privacy Policy, question doubts, or data deletion requests,
         contact us at:
